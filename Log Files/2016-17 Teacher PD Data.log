@@ -1,0 +1,306 @@
+----------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  /Users/Nathan/Dropbox/01_Research/0_Data/Log Files/2016-17 Teacher PD Data.log
+  log type:  text
+ opened on:   2 Apr 2017, 22:44:55
+
+. describe
+
+Contains data from /Users/Nathan/Dropbox/01_Research/0_Data/Raw/2016-17 Teacher PD Data.dta
+  obs:            38                          
+ vars:            57                          27 Feb 2017 16:38
+ size:        39,672                          
+----------------------------------------------------------------------------------------------------------------------------
+              storage   display    value
+variable name   type    format     label      variable label
+----------------------------------------------------------------------------------------------------------------------------
+Participant     str3    %9s                   Participant
+Q1Makeadecision str71   %71s                  Q1: Make a decision
+Q2Compareideas  byte    %10.0g                Q2: Compare ideas
+Q3Differentid~s byte    %10.0g                Q3: Different ideas
+Q4Handlingapr~m byte    %10.0g                Q4: Handling a problem
+Q5Confidentin~g byte    %10.0g                Q5: Confident in my teaching
+Q6Didwellinsc~l byte    %10.0g                Q6: Did well in school
+Q7Learnnewcon~s byte    %10.0g                Q7: Learn new concepts
+Q8Successful    byte    %10.0g                Q8: Successful
+Q9Confidentin~c byte    %10.0g                Q9: Confident in ability to succeed
+Q10Mathisabou~i byte    %10.0g                Q10: Math is about natural ability
+Q11Betterinma~t byte    %10.0g                Q11: Better in math than most
+Q12Scienceisa~b byte    %10.0g                Q12: Science is about natural ability
+Q13Betterinsc~t byte    %10.0g                Q13: Better in science than most
+Q14Sameracedo~h byte    %10.0g                Q14: Same race does well in math
+Q15Sameracedo~e byte    %10.0g                Q15: Same race does well in science
+Q16Samegender~a byte    %10.0g                Q16: Same gender does well in math
+Q17Samegender~c byte    %10.0g                Q17: Same gender does well in science
+Q18Generallyp~o byte    %10.0g                Q18: Generally people like me do well in math/science
+Q19Iknowwhati~a byte    %10.0g                Q19: I know what it takes for math/science major
+Q20Knowledgea~r byte    %10.0g                Q20: Knowledge about STEM careers
+Q21Curriculum~n byte    %10.0g                Q21: Curriculum is most important
+Q22Classroomm~s byte    %10.0g                Q22: Classroom management is most important
+Q23Resourcest~i byte    %10.0g                Q23: Resources to improve teaching
+Q24Iwillteach   str112  %112s                 Q24: I will teach…
+Q24AOtherlevel  str46   %46s                  Q24A: Other level
+Q25MathCourse   str111  %111s                 Q25: Math Course
+Q25AOthercourse str22   %22s                  Q25A: Other course
+Q26ScienceCou~e str106  %106s                 Q26: Science Course
+Q26AOthercourse str15   %15s                  Q26A: Other course
+Q27Collaborat~t str71   %71s                  Q27: Collaborate in my dept
+Q28Collaborat~t byte    %10.0g                Q28: Collaborate in other dept
+Q29Findhelp     byte    %10.0g                Q29: Find help
+Q30Positivere~t byte    %10.0g                Q30: Positive relationship w/ students
+Q31FeellikeIb~g byte    %10.0g                Q31: Feel like I belong
+Q32Talkwadmin   byte    %10.0g                Q32: Talk w/ admin
+Q33Workwcouns~s byte    %10.0g                Q33: Work w/ counselors
+Q34Advancedcl~s byte    %10.0g                Q34: Advanced classes
+Q35PD           byte    %10.0g                Q35: PD
+Q36Getneededr~s str71   %71s                  Q36: Get needed resources
+Q37Useownideas  byte    %10.0g                Q37: Use own ideas
+Q38Engagepare~s byte    %10.0g                Q38: Engage parents
+Q39Positivere~o byte    %10.0g                Q39: Positive relationship w/ colleagues
+Q40Feedbackto~n byte    %10.0g                Q40: Feedback to admin
+Q41Helpfulfee~n byte    %10.0g                Q41: Helpful feedback from admin
+Q42Raisestude~s byte    %10.0g                Q42: Raise student expectations
+Q43Differentf~e byte    %10.0g                Q43: Different forms of assessment
+Q44Interdisci~a byte    %10.0g                Q44: Interdisciplinary collaboration
+Q45Yearstaught  byte    %10.0g                Q45: Years taught
+Q46Gender       str32   %32s                  Q46: Gender
+Q47Hispanic     str54   %54s                  Q47: Hispanic?
+Q48Race         str121  %121s                 Q48: Race
+Q49TeachingLa~e str48   %48s                  Q49: Teaching Language
+Q49AOtherlang~e str9    %9s                   Q49A: Other language
+Q50USborn       str43   %43s                  Q50: US born?
+Q51Credential~e str55   %55s                  Q51: Credential type
+Q51ASingleSub~a str15   %15s                  Q51A: Single Subject Area
+----------------------------------------------------------------------------------------------------------------------------
+Sorted by: 
+
+. tab Q48Race
+
+                              Q48: Race |      Freq.     Percent        Cum.
+----------------------------------------+-----------------------------------
+                                      1 |          4       12.12       12.12
+                                   1, 5 |          2        6.06       18.18
+                                      2 |          1        3.03       21.21
+                                   4, 5 |          1        3.03       24.24
+                                      5 |         16       48.48       72.73
+                                      6 |          8       24.24       96.97
+KEY
+1 = Asian
+2 = Am. Indian or Alask.. |          1        3.03      100.00
+----------------------------------------+-----------------------------------
+                                  Total |         33      100.00
+
+. codebook Q48Race
+
+----------------------------------------------------------------------------------------------------------------------------
+Q48Race                                                                                                            Q48: Race
+----------------------------------------------------------------------------------------------------------------------------
+
+                  type:  string (str121)
+
+         unique values:  7                        missing "":  5/38
+
+            tabulation:  Freq.  Value
+                             5  ""
+                             4  "1"
+                             2  "1, 5"
+                             1  "2"
+                             1  "4, 5"
+                            16  "5"
+                             8  "6"
+                             1  "KEY
+1 = Asian
+2 = Am. Indian or Alaska
+                                Native
+3 = Black or African-Am
+4 =
+                                Native Hawaiian or other PI
+5 = White
+6
+                                = Other"
+
+               warning:  variable has embedded blanks
+
+. tab Q84Race
+variable Q84Race not found
+r(111);
+
+. tab Q48Race
+
+                              Q48: Race |      Freq.     Percent        Cum.
+----------------------------------------+-----------------------------------
+                                      1 |          4       12.12       12.12
+                                   1, 5 |          2        6.06       18.18
+                                      2 |          1        3.03       21.21
+                                   4, 5 |          1        3.03       24.24
+                                      5 |         16       48.48       72.73
+                                      6 |          8       24.24       96.97
+KEY
+1 = Asian
+2 = Am. Indian or Alask.. |          1        3.03      100.00
+----------------------------------------+-----------------------------------
+                                  Total |         33      100.00
+
+. destring all
+variable all not found
+r(111);
+
+. destring
+must specify either generate or replace option
+r(198);
+
+. destring Q*
+must specify either generate or replace option
+r(198);
+
+. destring Q*, replace
+Q1Makeadecision: contains nonnumeric characters; no replace
+Q2Compareideas already numeric; no replace
+Q3Differentideas already numeric; no replace
+Q4Handlingaproblem already numeric; no replace
+Q5Confidentinmyteaching already numeric; no replace
+Q6Didwellinschool already numeric; no replace
+Q7Learnnewconcepts already numeric; no replace
+Q8Successful already numeric; no replace
+Q9Confidentinabilitytosucc already numeric; no replace
+Q10Mathisaboutnaturalabili already numeric; no replace
+Q11Betterinmaththanmost already numeric; no replace
+Q12Scienceisaboutnaturalab already numeric; no replace
+Q13Betterinsciencethanmost already numeric; no replace
+Q14Sameracedoeswellinmath already numeric; no replace
+Q15Sameracedoeswellinscie already numeric; no replace
+Q16Samegenderdoeswellinma already numeric; no replace
+Q17Samegenderdoeswellinsc already numeric; no replace
+Q18Generallypeoplelikemedo already numeric; no replace
+Q19Iknowwhatittakesforma already numeric; no replace
+Q20KnowledgeaboutSTEMcareer already numeric; no replace
+Q21Curriculumismostimportan already numeric; no replace
+Q22Classroommanagementismos already numeric; no replace
+Q23Resourcestoimproveteachi already numeric; no replace
+Q24Iwillteach: contains nonnumeric characters; no replace
+Q24AOtherlevel: contains nonnumeric characters; no replace
+Q25MathCourse: contains nonnumeric characters; no replace
+Q25AOthercourse: contains nonnumeric characters; no replace
+Q26ScienceCourse: contains nonnumeric characters; no replace
+Q26AOthercourse: contains nonnumeric characters; no replace
+Q27Collaborateinmydept: contains nonnumeric characters; no replace
+Q28Collaborateinotherdept already numeric; no replace
+Q29Findhelp already numeric; no replace
+Q30Positiverelationshipwst already numeric; no replace
+Q31FeellikeIbelong already numeric; no replace
+Q32Talkwadmin already numeric; no replace
+Q33Workwcounselors already numeric; no replace
+Q34Advancedclasses already numeric; no replace
+Q35PD already numeric; no replace
+Q36Getneededresources: contains nonnumeric characters; no replace
+Q37Useownideas already numeric; no replace
+Q38Engageparents already numeric; no replace
+Q39Positiverelationshipwco already numeric; no replace
+Q40Feedbacktoadmin already numeric; no replace
+Q41Helpfulfeedbackfromadmin already numeric; no replace
+Q42Raisestudentexpectations already numeric; no replace
+Q43Differentformsofassessme already numeric; no replace
+Q44Interdisciplinarycollabora already numeric; no replace
+Q45Yearstaught already numeric; no replace
+Q46Gender: contains nonnumeric characters; no replace
+Q47Hispanic: contains nonnumeric characters; no replace
+Q48Race: contains nonnumeric characters; no replace
+Q49TeachingLanguage: contains nonnumeric characters; no replace
+Q49AOtherlanguage: contains nonnumeric characters; no replace
+Q50USborn: contains nonnumeric characters; no replace
+Q51Credentialtype: contains nonnumeric characters; no replace
+Q51ASingleSubjectArea: contains nonnumeric characters; no replace
+
+. tab Q51Credentialtype
+
+                   Q51: Credential type |      Freq.     Percent        Cum.
+----------------------------------------+-----------------------------------
+                                      1 |         10       27.78       27.78
+                                   1, 2 |         10       27.78       55.56
+                                      2 |         15       41.67       97.22
+KEY
+1 = Multiple Subjects
+2 = Single .. |          1        2.78      100.00
+----------------------------------------+-----------------------------------
+                                  Total |         36      100.00
+
+. tab Q48*
+
+                              Q48: Race |      Freq.     Percent        Cum.
+----------------------------------------+-----------------------------------
+                                      1 |          4       12.12       12.12
+                                   1, 5 |          2        6.06       18.18
+                                      2 |          1        3.03       21.21
+                                   4, 5 |          1        3.03       24.24
+                                      5 |         16       48.48       72.73
+                                      6 |          8       24.24       96.97
+KEY
+1 = Asian
+2 = Am. Indian or Alask.. |          1        3.03      100.00
+----------------------------------------+-----------------------------------
+                                  Total |         33      100.00
+
+. tab Q6Didwellinschool
+
+    Q6: Did |
+    well in |
+     school |      Freq.     Percent        Cum.
+------------+-----------------------------------
+          1 |          1        2.78        2.78
+          2 |          3        8.33       11.11
+          3 |         15       41.67       52.78
+          4 |         17       47.22      100.00
+------------+-----------------------------------
+      Total |         36      100.00
+
+. tab Q46*
+
+                     Q46: Gender |      Freq.     Percent        Cum.
+---------------------------------+-----------------------------------
+                               1 |          9       24.32       24.32
+                               2 |         27       72.97       97.30
+KEY
+1 = Male/boy
+2 = Female/girl |          1        2.70      100.00
+---------------------------------+-----------------------------------
+                           Total |         37      100.00
+
+. generate female = 1 if Q46Gender == 2
+type mismatch
+r(109);
+
+. generate female=1 if Q46Gender==2
+type mismatch
+r(109);
+
+. generate female==1 if Q46Gender=2
+== invalid name
+r(198);
+
+. generate female==1 if Q46Gender=+2
+== invalid name
+r(198);
+
+. generate female=1 if Q46Gender==2
+type mismatch
+r(109);
+
+. destring Q46*
+must specify either generate or replace option
+r(198);
+
+. destring Q46*, generate(female)
+Q46Gender: contains nonnumeric characters; no generate
+
+. femalte
+command femalte is unrecognized
+r(199);
+
+. tab femalte
+variable femalte not found
+r(111);
+
+. tab female
+variable female not found
+r(111);
+

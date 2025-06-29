@@ -1,0 +1,102 @@
+File Manifest for ICPSR 36423
+
+United States Department of Education. Institute of Education Sciences.
+National Center for Education Statistics. High School Longitudinal Study,
+2009-2013 [United States]. ICPSR36423-v1. Ann Arbor, MI: Inter-university
+Consortium for Political and Social Research [distributor], 2016-05-12.
+http://doi.org/10.3886/ICPSR36423.v1
+
+
+Study-level Documentation
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36423-descriptioncitation.pdf       -       -         -       2020-09-04  -
+
+    36423-related_literature.txt        -       -         -       daily       -
+
+    36423-manifest.txt                  -       -         -       daily       -
+
+    36423-Documentation-Dataset_Lead-in.pdf -       -         -       2016-05-12  1468a65bba501f3152a7d44e5030011d
+
+    36423-Documentation-PI_Codebooks.pdf -       -         -       2016-05-12  3a7b8015577572525893d3024728e5e1
+
+    36423-Documentation-variable_guide.xlsx -       -         -       2016-05-12  2e0c9bfb59c0834d37859b8bfb96e103
+
+    36423-Documentation.pdf             -       -         -       2016-05-12  df3ff5dd4975ebf78571cb66a1e2a7d5
+
+    36423-Questionnaire.pdf             -       -         -       2016-05-12  85eb6966a592cdaa991c2d41e2295664
+
+    36423-Report-Infographic.pdf        -       -         -       2016-05-12  b782af8933fb68bda0cd5681c254c0ed
+
+    36423-User_guide.pdf                -       -         -       2016-05-12  506f5182da2fb75b070e0ac1a40e72b2
+
+
+DS0001 Base Year School File
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36423-0001-Codebook.pdf             -       -         -       2016-05-12  aaccf580231028e38045b90294a539aa
+
+    36423-0001-Data.dta                 -       944       687     2016-05-12  3aac8f283d40cccb7cbdd10aababdaab
+
+    36423-0001-Data.rda                 -       944       687     2016-05-12  0906000c608481677d113775175bc2d0
+
+    36423-0001-Data.sav                 -       944       687     2016-05-12  0eb63a97d294223565d85d36d7fa63b2
+
+    36423-0001-Data.stc                 -       944       687     2016-05-12  d61094bc5998cba14a8fec5164172e7c
+
+    36423-0001-Data.tsv                 -       944       687     2016-05-12  d0707de027c4ac44896279a421e0ff2a
+
+    36423-0001-Data.txt                 3582    944       687     2016-05-12  9b883e33bbbc7825cfcaa598995ee813
+
+    36423-0001-Data.xlsx                -       944       687     2016-05-12  85dd728245d3965936635bc4f1dae7bc
+
+    36423-0001-Setup.dct                -       -         -       2016-05-12  463ae0bb25ed886474d57fbff9d6e14e
+
+    36423-0001-Setup.do                 -       -         -       2016-05-12  41a188055acf51061d6f512c5d0c9df7
+
+    36423-0001-Setup.sas                -       -         -       2016-05-12  290b0762c4f3c918e73d5de9189f5fa1
+
+    36423-0001-Setup.sps                -       -         -       2016-05-12  f7ea5de627287efe8e190b16f1cd5074
+
+    36423-0001-Supplemental_syntax.do   -       -         -       2016-05-12  01bc8b64fa760f44572b3693d5898d5e
+
+    36423-0001-Supplemental_syntax.sas  -       -         -       2016-05-12  04823eb2be02599ab98fa88dc314a513
+
+
+DS0002 Base Year, First Year Follow-up and 2013 Update Student File
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36423-0002-Codebook.pdf             -       -         -       2016-05-12  564ea10850773eb61a60f5b23c1da885
+
+    36423-0002-Data.dta                 -       23,503    6608    2016-05-12  8fc10f40f810dd773f2f19b3db5f6427
+
+    36423-0002-Data.rda                 -       23,503    6608    2016-05-12  0759a719ae149026c260627c1950eb94
+
+    36423-0002-Data.sav                 -       23,503    6608    2016-05-12  a809996a1848973196462af5b3890780
+
+    36423-0002-Data.stc                 -       23,503    6608    2016-05-12  b76ff27c4d8387f15ce55e6591575d44
+
+    36423-0002-Data.tsv                 -       23,503    6608    2016-05-12  37ead46bececa9668fba8600129735af
+
+    36423-0002-Data.txt                 54745   23,503    6608    2016-05-12  f822fc434e9be2d7edb136f5dd7b0ff2
+
+    36423-0002-Data.xlsx                -       23,503    6608    2016-05-12  aae0f0544cb00dc1de7cdd374d201aa9
+
+    36423-0002-Setup.dct                -       -         -       2016-05-12  8ca4dbca85b8caa5fecbcf9b8ba3b807
+
+    36423-0002-Setup.do                 -       -         -       2016-05-12  6bf380c0f6e5cbf1bd7497569f32aa77
+
+    36423-0002-Setup.sas                -       -         -       2016-05-12  c2f2793d37bf334611f9a3cd7bb60f06
+
+    36423-0002-Setup.sps                -       -         -       2016-05-12  9c43346fa16562836f9179e89afe748c
+
+    36423-0002-Supplemental_syntax.do   -       -         -       2016-05-12  cdd9d03625f4c97b0627a614520983d9
+
+    36423-0002-Supplemental_syntax.sas  -       -         -       2016-05-12  94c30d8f7c3e8ffc5f7ea29eef7ce443
+

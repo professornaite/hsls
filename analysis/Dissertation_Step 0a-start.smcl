@@ -1,0 +1,775 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}/Users/Nathan/Dropbox/01_Research/0000_Research Resources/Data/Analysis/Dissertation_Step 0a-start.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}23 Apr 2014, 21:19:50
+{txt}
+{com}. *log off
+. 
+. *********FUNCTION 1: BEGIN DATA CLEANING
+. 
+. /*      CHECKING SAMPLE FOR TOTAL NO. OF BLACK STUDENTS AND CREATING RACE VARIABLE (black)
+>         STUDENT MUST HAVE IDENTIFIED THEMSELVES AS BLACK IN WAVE 1 AND WAVE 2           */
+. drop if x1black==-9
+{txt}(534 observations deleted)
+
+{com}. drop if x2black==-9
+{txt}(0 observations deleted)
+
+{com}. generate blackw2 =.
+{txt}(22881 missing values generated)
+
+{com}. replace blackw2 = 1 if (x1black==1 & x2black==1)
+{txt}(3750 real changes made)
+
+{com}. replace blackw2 = 0 if ~(x1black==1) | ~(x2black==1) & ~(x1black==-9) & ~(x2black==-9)
+{txt}(19131 real changes made)
+
+{com}. drop if blackw2==0 & (x1black==1 | x2black==1)
+{txt}(28 observations deleted)
+
+{com}. *GENERATED ANALYTIC SAMPLE OF 3,750 BLACK STUDENTS & 19,103 NON-BLACK STUDENTS
+. 
+. 
+. /*      CHECKING SAMPLE FOR TOTAL NO. OF MALE AND FEMALE STUDENTS, CREATING DUMMY GENDER*RACE VARIABLES
+>         STUDENTS WILL BE TAGGED AS NON BLACK IF BLACK==0; FEMALE=1 MALE=0                       */
+. drop if x1sex==-9
+{txt}(2 observations deleted)
+
+{com}. drop if x2sex==-9
+{txt}(0 observations deleted)
+
+{com}. generate femalew2 =.
+{txt}(22851 missing values generated)
+
+{com}. replace femalew2 = 1 if (x1sex==2 & x2sex==2)
+{txt}(11216 real changes made)
+
+{com}. replace femalew2 = 0 if (x1sex==1 & x2sex==1) & ~(x1sex==-9) & ~(x2sex==-9)
+{txt}(11635 real changes made)
+
+{com}. drop if (femalew2==1) & (x1sex==1 | x2sex==1)
+{txt}(0 observations deleted)
+
+{com}. drop if (femalew2==0) & (x1sex==2 | x2sex==2)
+{txt}(0 observations deleted)
+
+{com}. *GENERATED ANALYTIC SAMPLE OF 3,749 BLACK STUDENTS & 19,102 NON-BLACK STUDENTS
+. 
+. 
+. /*      GENDER AND RACE DUMMY VARIABLES */
+. generate blackmalew2 =.
+{txt}(22851 missing values generated)
+
+{com}. replace blackmalew2 = 1 if (blackw2==1 & female==0)
+{txt}(1944 real changes made)
+
+{com}. replace blackmalew2 = 0 if (blackw2==1 & female==1) | (blackw2==0 & (female==1 | female==0))
+{txt}(20907 real changes made)
+
+{com}. 
+. generate blackfemalew2=.
+{txt}(22851 missing values generated)
+
+{com}. replace blackfemalew2 = 1 if (blackw2==1 & female==1)
+{txt}(1805 real changes made)
+
+{com}. replace blackfemalew2 = 0 if (blackw2==1 & female==0) | (blackw2==0 & (female==1 | female==0))
+{txt}(21046 real changes made)
+
+{com}. 
+. /*      GENERATING FLAG (var = sample) FOR BLACK YOUTH ENROLLED IN 9TH 11TH GRADE MATH IN PUBLIC SCHOOLS */
+. tab blackw2 if s1mfall09==1 & s2mspr12==1 & (x2control==1 & x1control==1)
+
+    {txt}blackw2 {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}      9,357       84.50       84.50
+{txt}          1 {c |}{res}      1,717       15.50      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     11,074      100.00
+{txt}
+{com}. generate sample=.
+{txt}(22851 missing values generated)
+
+{com}. replace sample = 1 if blackw2==1 & s2mspr12==1 & x2control==1 & x1control==1
+{txt}(2106 real changes made)
+
+{com}. replace sample = 0 if ~(blackw2==1 & s1mfall09==1 & s2mspr12==1 & x2control==1 & x1control==1)
+{txt}(21134 real changes made)
+
+{com}. *GENERATED ANALYTIC SAMPLE OF 2,106 BLACK PUBLIC SCHOOL STUDENTS ENROLLED IN 11TH GRADE MATH COURSES
+. 
+. /*      GENERATING VARIABLE TO EXAMINE EIGHTH GRADE COURSE ENROLLMENT */
+. generate course8=.
+{txt}(22851 missing values generated)
+
+{com}. replace course8 = 1 if s1m8==1 | s1m8==2                                /* Math 8 */
+{txt}(4613 real changes made)
+
+{com}. replace course8 = 2 if s1m8==3                                                  /* Pre Alg */
+{txt}(7504 real changes made)
+
+{com}. replace course8 = 3 if s1m8==4                                                  /* Alg 1 */
+{txt}(6625 real changes made)
+
+{com}. replace course8 = 4 if s1m8==5 | s1m8==6 | s1m8==7              /* Adv Math */
+{txt}(1312 real changes made)
+
+{com}. tab course8
+
+    {txt}course8 {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          1 {c |}{res}      4,613       23.00       23.00
+{txt}          2 {c |}{res}      7,504       37.42       60.42
+{txt}          3 {c |}{res}      6,625       33.04       93.46
+{txt}          4 {c |}{res}      1,312        6.54      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     20,054      100.00
+{txt}
+{com}. label variable course8 "8th grade math course"
+{txt}
+{com}. label define course8 1 "Math 8" 2 "Pre Algebra" 3 "Algebra 1" 4 "Adv Math"
+{txt}
+{com}. label values course8 course8
+{txt}
+{com}. tab course8 if sample==1
+
+  {txt}8th grade {c |}
+math course {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+     Math 8 {c |}{res}        431       26.52       26.52
+{txt}Pre Algebra {c |}{res}        724       44.55       71.08
+{txt}  Algebra 1 {c |}{res}        386       23.75       94.83
+{txt}   Adv Math {c |}{res}         84        5.17      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}      1,625      100.00
+{txt}
+{com}. 
+. tabulate course8, gen(course8_)
+
+  {txt}8th grade {c |}
+math course {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+     Math 8 {c |}{res}      4,613       23.00       23.00
+{txt}Pre Algebra {c |}{res}      7,504       37.42       60.42
+{txt}  Algebra 1 {c |}{res}      6,625       33.04       93.46
+{txt}   Adv Math {c |}{res}      1,312        6.54      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     20,054      100.00
+{txt}
+{com}. tab course8_1
+
+{txt}course8==Ma {c |}
+       th 8 {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     15,441       77.00       77.00
+{txt}          1 {c |}{res}      4,613       23.00      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     20,054      100.00
+{txt}
+{com}. tab course8_2
+
+{txt}course8==Pr {c |}
+  e Algebra {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     12,550       62.58       62.58
+{txt}          1 {c |}{res}      7,504       37.42      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     20,054      100.00
+{txt}
+{com}. tab course8_3
+
+{txt}course8==Al {c |}
+    gebra 1 {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     13,429       66.96       66.96
+{txt}          1 {c |}{res}      6,625       33.04      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     20,054      100.00
+{txt}
+{com}. tab course8_4
+
+{txt}course8==Ad {c |}
+     v Math {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     18,742       93.46       93.46
+{txt}          1 {c |}{res}      1,312        6.54      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     20,054      100.00
+{txt}
+{com}. 
+. *GENERATED ANALYTIC SAMPLE OF 1,843 BLACK PUBLIC SCHOOL STUDENTS ENROLLED IN 11TH GRADE MATH COURSES WHO ALSO HAVE INFORMATION FOR THEIR 8TH GRADE COURSE ENROLLMENT
+. *Dropped students who were missing and those students enrolled in "other 8th grade math"
+. 
+. /*      GENERATING VARIABLE TO EXAMINE NINTH GRADE COURSE ENROLLMENT */
+. generate course9=.
+{txt}(22851 missing values generated)
+
+{com}. replace course9 = 1 if s1revm09==1                                              /* Remedial Math */
+{txt}(127 real changes made)
+
+{com}. replace course9 = 2 if s1prealgm09==1                                   /* Pre Alg */
+{txt}(1145 real changes made)
+
+{com}. replace course9 = 3 if s1alg1m09==1                                             /* Alg 1 */
+{txt}(10721 real changes made)
+
+{com}. replace course9 = 4 if s1alg2m09==1                                             /* Alg 2 */
+{txt}(1472 real changes made)
+
+{com}. replace course9 = 5 if s1geom09==1 | s1angeom09==1              /* Geometry */
+{txt}(4613 real changes made)
+
+{com}. replace course9 = 6 if s1trigm09==1                                             /* Trigonometry */
+{txt}(96 real changes made)
+
+{com}. replace course9 = 7 if  s1advm09==1                                             /* Adv Math */
+{txt}(91 real changes made)
+
+{com}. tab course9
+
+    {txt}course9 {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          1 {c |}{res}         89        0.51        0.51
+{txt}          2 {c |}{res}        926        5.29        5.80
+{txt}          3 {c |}{res}     10,454       59.69       65.48
+{txt}          4 {c |}{res}      1,293        7.38       72.87
+{txt}          5 {c |}{res}      4,577       26.13       99.00
+{txt}          6 {c |}{res}         84        0.48       99.48
+{txt}          7 {c |}{res}         91        0.52      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     17,514      100.00
+{txt}
+{com}. label variable course9 "9th grade math course"
+{txt}
+{com}. label define course9 1 "Remedial Math" 2 "Pre Alg" 3 "Alg 1" 4 "Alg 2" 5 "Geometry" 6 "Trig" 7 "Adv Math"
+{txt}
+{com}. label values course9 course9
+{txt}
+{com}. tab course9 if sample==1
+
+    {txt}9th grade {c |}
+  math course {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+Remedial Math {c |}{res}         12        0.77        0.77
+{txt}      Pre Alg {c |}{res}        117        7.52        8.30
+{txt}        Alg 1 {c |}{res}      1,034       66.50       74.79
+{txt}        Alg 2 {c |}{res}         88        5.66       80.45
+{txt}     Geometry {c |}{res}        295       18.97       99.42
+{txt}         Trig {c |}{res}          7        0.45       99.87
+{txt}     Adv Math {c |}{res}          2        0.13      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}      1,555      100.00
+{txt}
+{com}. 
+. tabulate course9, gen(course9_)
+
+    {txt}9th grade {c |}
+  math course {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+Remedial Math {c |}{res}         89        0.51        0.51
+{txt}      Pre Alg {c |}{res}        926        5.29        5.80
+{txt}        Alg 1 {c |}{res}     10,454       59.69       65.48
+{txt}        Alg 2 {c |}{res}      1,293        7.38       72.87
+{txt}     Geometry {c |}{res}      4,577       26.13       99.00
+{txt}         Trig {c |}{res}         84        0.48       99.48
+{txt}     Adv Math {c |}{res}         91        0.52      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}     17,514      100.00
+{txt}
+{com}. tab course9_1
+
+{txt}course9==Re {c |}
+medial Math {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     17,425       99.49       99.49
+{txt}          1 {c |}{res}         89        0.51      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     17,514      100.00
+{txt}
+{com}. tab course9_2
+
+{txt}course9==Pr {c |}
+      e Alg {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     16,588       94.71       94.71
+{txt}          1 {c |}{res}        926        5.29      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     17,514      100.00
+{txt}
+{com}. tab course9_3
+
+{txt}course9==Al {c |}
+        g 1 {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}      7,060       40.31       40.31
+{txt}          1 {c |}{res}     10,454       59.69      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     17,514      100.00
+{txt}
+{com}. tab course9_4
+
+{txt}course9==Al {c |}
+        g 2 {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     16,221       92.62       92.62
+{txt}          1 {c |}{res}      1,293        7.38      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     17,514      100.00
+{txt}
+{com}. tab course9_5
+
+{txt}course9==Ge {c |}
+     ometry {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     12,937       73.87       73.87
+{txt}          1 {c |}{res}      4,577       26.13      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     17,514      100.00
+{txt}
+{com}. tab course9_6
+
+{txt}course9==Tr {c |}
+         ig {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     17,430       99.52       99.52
+{txt}          1 {c |}{res}         84        0.48      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     17,514      100.00
+{txt}
+{com}. tab course9_7
+
+{txt}course9==Ad {c |}
+     v Math {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     17,423       99.48       99.48
+{txt}          1 {c |}{res}         91        0.52      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     17,514      100.00
+{txt}
+{com}. 
+. /*      GENERATING VARIABLE TO EXAMINE ELEVENTH GRADE COURSE ENROLLMENT */
+. generate course11=.
+{txt}(22851 missing values generated)
+
+{com}. replace course11 = 1 if s2reviewm12==1                                  /* Remedial Math */
+{txt}(613 real changes made)
+
+{com}. replace course11 = 2 if s2prealgm12==1                                  /* Pre Alg */
+{txt}(323 real changes made)
+
+{com}. replace course11 = 3 if s2alg1m12==1                                            /* Alg 1 */
+{txt}(1009 real changes made)
+
+{com}. replace course11 = 4 if s2alg2m12==1                                            /* Alg 2 */
+{txt}(6985 real changes made)
+
+{com}. replace course11 = 5 if s2geom12==1 | s2angeom12==1             /* Geometry */
+{txt}(2563 real changes made)
+
+{com}. replace course11 = 6 if s2alg3m==1 | s2trigm12==1                       /* Trigonometry */
+{txt}(2561 real changes made)
+
+{com}. replace course11 = 7 if s2precalc12==1                                  /* Pre Cal */
+{txt}(3969 real changes made)
+
+{com}. replace course11 = 8 if s2apcalc12==1 | s2calc12==1             /* Calculus */
+{txt}(839 real changes made)
+
+{com}. replace course11 = 9 if s2apstat12==1 | s2stat12==1 | s2ibmathstd12==1 | s2ibmathhi12==1        /* Adv Math */
+{txt}(740 real changes made)
+
+{com}. tab course11
+
+   {txt}course11 {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          1 {c |}{res}        340        2.09        2.09
+{txt}          2 {c |}{res}         81        0.50        2.58
+{txt}          3 {c |}{res}        548        3.36        5.95
+{txt}          4 {c |}{res}      5,939       36.45       42.40
+{txt}          5 {c |}{res}      2,131       13.08       55.48
+{txt}          6 {c |}{res}      1,981       12.16       67.64
+{txt}          7 {c |}{res}      3,763       23.10       90.73
+{txt}          8 {c |}{res}        770        4.73       95.46
+{txt}          9 {c |}{res}        740        4.54      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     16,293      100.00
+{txt}
+{com}. label variable course11 "11th grade math course"
+{txt}
+{com}. label define course11 1 "Remedial Math" 2 "Pre Alg" 3 "Alg 1" 4 "Alg 2" 5 "Geometry" 6 "Trig" 7 "Pre Cal" 8 "Calculus" 9 "Adv Math"
+{txt}
+{com}. label values course11 course11
+{txt}
+{com}. tab course11 if sample==1
+
+   {txt}11th grade {c |}
+  math course {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+Remedial Math {c |}{res}         33        2.05        2.05
+{txt}      Pre Alg {c |}{res}         11        0.68        2.73
+{txt}        Alg 1 {c |}{res}         92        5.71        8.45
+{txt}        Alg 2 {c |}{res}        632       39.25       47.70
+{txt}     Geometry {c |}{res}        317       19.69       67.39
+{txt}         Trig {c |}{res}        223       13.85       81.24
+{txt}      Pre Cal {c |}{res}        219       13.60       94.84
+{txt}     Calculus {c |}{res}         26        1.61       96.46
+{txt}     Adv Math {c |}{res}         57        3.54      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}      1,610      100.00
+{txt}
+{com}. 
+. tabulate course11, gen(course11_)
+
+   {txt}11th grade {c |}
+  math course {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+Remedial Math {c |}{res}        340        2.09        2.09
+{txt}      Pre Alg {c |}{res}         81        0.50        2.58
+{txt}        Alg 1 {c |}{res}        548        3.36        5.95
+{txt}        Alg 2 {c |}{res}      5,939       36.45       42.40
+{txt}     Geometry {c |}{res}      2,131       13.08       55.48
+{txt}         Trig {c |}{res}      1,981       12.16       67.64
+{txt}      Pre Cal {c |}{res}      3,763       23.10       90.73
+{txt}     Calculus {c |}{res}        770        4.73       95.46
+{txt}     Adv Math {c |}{res}        740        4.54      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}     16,293      100.00
+{txt}
+{com}. tab course11_1
+
+{txt}course11==R {c |}
+    emedial {c |}
+       Math {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     15,953       97.91       97.91
+{txt}          1 {c |}{res}        340        2.09      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     16,293      100.00
+{txt}
+{com}. tab course11_2
+
+{txt}course11==P {c |}
+     re Alg {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     16,212       99.50       99.50
+{txt}          1 {c |}{res}         81        0.50      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     16,293      100.00
+{txt}
+{com}. tab course11_3
+
+{txt}course11==A {c |}
+       lg 1 {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     15,745       96.64       96.64
+{txt}          1 {c |}{res}        548        3.36      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     16,293      100.00
+{txt}
+{com}. tab course11_4
+
+{txt}course11==A {c |}
+       lg 2 {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     10,354       63.55       63.55
+{txt}          1 {c |}{res}      5,939       36.45      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     16,293      100.00
+{txt}
+{com}. tab course11_5
+
+{txt}course11==G {c |}
+    eometry {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     14,162       86.92       86.92
+{txt}          1 {c |}{res}      2,131       13.08      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     16,293      100.00
+{txt}
+{com}. tab course11_6
+
+{txt}course11==T {c |}
+        rig {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     14,312       87.84       87.84
+{txt}          1 {c |}{res}      1,981       12.16      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     16,293      100.00
+{txt}
+{com}. tab course11_7
+
+{txt}course11==P {c |}
+     re Cal {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     12,530       76.90       76.90
+{txt}          1 {c |}{res}      3,763       23.10      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     16,293      100.00
+{txt}
+{com}. tab course11_8
+
+{txt}course11==C {c |}
+    alculus {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     15,523       95.27       95.27
+{txt}          1 {c |}{res}        770        4.73      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     16,293      100.00
+{txt}
+{com}. tab course11_9
+
+{txt}course11==A {c |}
+    dv Math {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     15,553       95.46       95.46
+{txt}          1 {c |}{res}        740        4.54      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     16,293      100.00
+{txt}
+{com}. 
+. /*      REVIEWING VARIABLES FOR COURSE ENROLLMENT USING SAMPLE (var = sample) */
+. tab sample if blackw2==1
+
+     {txt}sample {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}      2,032       54.20       54.20
+{txt}          1 {c |}{res}      1,717       45.80      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}      3,749      100.00
+{txt}
+{com}. tab blackw2 if sample==1 /*these should be identical */
+
+    {txt}blackw2 {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          1 {c |}{res}      1,717      100.00      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}      1,717      100.00
+{txt}
+{com}. 
+. tab course8 if blackw2==1
+
+  {txt}8th grade {c |}
+math course {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+     Math 8 {c |}{res}        805       24.53       24.53
+{txt}Pre Algebra {c |}{res}      1,514       46.13       70.66
+{txt}  Algebra 1 {c |}{res}        783       23.86       94.52
+{txt}   Adv Math {c |}{res}        180        5.48      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}      3,282      100.00
+{txt}
+{com}. tab course9 if blackw2==1
+
+    {txt}9th grade {c |}
+  math course {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+Remedial Math {c |}{res}         16        0.58        0.58
+{txt}      Pre Alg {c |}{res}        201        7.24        7.81
+{txt}        Alg 1 {c |}{res}      1,890       68.06       75.87
+{txt}        Alg 2 {c |}{res}        163        5.87       81.74
+{txt}     Geometry {c |}{res}        481       17.32       99.06
+{txt}         Trig {c |}{res}         15        0.54       99.60
+{txt}     Adv Math {c |}{res}         11        0.40      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}      2,777      100.00
+{txt}
+{com}. tab course11 if blackw2==1
+
+   {txt}11th grade {c |}
+  math course {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+Remedial Math {c |}{res}         58        2.33        2.33
+{txt}      Pre Alg {c |}{res}         16        0.64        2.97
+{txt}        Alg 1 {c |}{res}        136        5.46        8.42
+{txt}        Alg 2 {c |}{res}        989       39.67       48.09
+{txt}     Geometry {c |}{res}        458       18.37       66.47
+{txt}         Trig {c |}{res}        334       13.40       79.86
+{txt}      Pre Cal {c |}{res}        353       14.16       94.02
+{txt}     Calculus {c |}{res}         45        1.81       95.83
+{txt}     Adv Math {c |}{res}        104        4.17      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}      2,493      100.00
+{txt}
+{com}. 
+. tab course8 if sample==1
+
+  {txt}8th grade {c |}
+math course {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+     Math 8 {c |}{res}        431       26.52       26.52
+{txt}Pre Algebra {c |}{res}        724       44.55       71.08
+{txt}  Algebra 1 {c |}{res}        386       23.75       94.83
+{txt}   Adv Math {c |}{res}         84        5.17      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}      1,625      100.00
+{txt}
+{com}. tab course9 if sample==1
+
+    {txt}9th grade {c |}
+  math course {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+Remedial Math {c |}{res}         12        0.77        0.77
+{txt}      Pre Alg {c |}{res}        117        7.52        8.30
+{txt}        Alg 1 {c |}{res}      1,034       66.50       74.79
+{txt}        Alg 2 {c |}{res}         88        5.66       80.45
+{txt}     Geometry {c |}{res}        295       18.97       99.42
+{txt}         Trig {c |}{res}          7        0.45       99.87
+{txt}     Adv Math {c |}{res}          2        0.13      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}      1,555      100.00
+{txt}
+{com}. tab course11 if sample==1 /*these should be identical */
+
+   {txt}11th grade {c |}
+  math course {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+Remedial Math {c |}{res}         33        2.05        2.05
+{txt}      Pre Alg {c |}{res}         11        0.68        2.73
+{txt}        Alg 1 {c |}{res}         92        5.71        8.45
+{txt}        Alg 2 {c |}{res}        632       39.25       47.70
+{txt}     Geometry {c |}{res}        317       19.69       67.39
+{txt}         Trig {c |}{res}        223       13.85       81.24
+{txt}      Pre Cal {c |}{res}        219       13.60       94.84
+{txt}     Calculus {c |}{res}         26        1.61       96.46
+{txt}     Adv Math {c |}{res}         57        3.54      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}      1,610      100.00
+{txt}
+{com}. 
+. tab sample if ~(course8==.) & ~(course9==.) & ~(course11==.)
+
+     {txt}sample {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     11,081       88.65       88.65
+{txt}          1 {c |}{res}      1,419       11.35      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     12,500      100.00
+{txt}
+{com}. *GENERATED A FINAL ANALYTIC SAMPLE OF 1,419 BLACK PUBLIC HIGH SCHOOL STUDENTS WITH ENROLLMENT DATA FOR 8TH, 9TH AND 11TH GRADES
+. 
+. *creating SES variable for regression analyses*
+. recode x1ses (-8 -7 -6=.), gen(sesx2)
+{txt}(1620 differences between x1ses and sesx2)
+
+{com}. 
+. /*      RANDOM REGRESSION */
+. reg scorew2 i.blackw2 sesx2 
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}   18463
+{txt}{hline 13}{char +}{hline 30}           F(  2, 18460) ={res} 2388.39
+    {txt}   Model {char |} {res} 388319.996     2  194159.998           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 1500672.23 18460  81.2931866           {txt}R-squared     = {res} 0.2056
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2055
+    {txt}   Total {char |} {res} 1888992.22 18462  102.317854           {txt}Root MSE      = {res} 9.0163
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}     scorew2{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 3}1.blackw2 {c |}{col 14}{res}{space 2}-3.304616{col 26}{space 2} .1824521{col 37}{space 1}  -18.11{col 46}{space 3}0.000{col 54}{space 4}-3.662239{col 67}{space 3}-2.946993
+{txt}{space 7}sesx2 {c |}{col 14}{res}{space 2} 5.431665{col 26}{space 2} .0854586{col 37}{space 1}   63.56{col 46}{space 3}0.000{col 54}{space 4} 5.264158{col 67}{space 3} 5.599172
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}  51.8079{col 26}{space 2} .0733624{col 37}{space 1}  706.19{col 46}{space 3}0.000{col 54}{space 4} 51.66411{col 67}{space 3}  51.9517
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. reg scorew2 i.course8 i.course9 i.course11 [w=w2w1stu]
+{txt}(analytic weights assumed)
+(sum of wgt is   2.6437e+06)
+
+      Source {c |}       SS       df       MS              Number of obs ={res}   12500
+{txt}{hline 13}{char +}{hline 30}           F( 17, 12482) ={res}  384.03
+    {txt}   Model {char |} {res} 400852.272    17  23579.5454           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res}  766397.78 12482  61.4002387           {txt}R-squared     = {res} 0.3434
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.3425
+    {txt}   Total {char |} {res} 1167250.05 12499  93.3874751           {txt}Root MSE      = {res} 7.8358
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}     scorew2{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}course8 {c |}
+Pre Algebra  {c |}{col 14}{res}{space 2}-.6276791{col 26}{space 2} .1892742{col 37}{space 1}   -3.32{col 46}{space 3}0.001{col 54}{space 4}-.9986857{col 67}{space 3}-.2566725
+{txt}{space 2}Algebra 1  {c |}{col 14}{res}{space 2} 1.920672{col 26}{space 2} .2305809{col 37}{space 1}    8.33{col 46}{space 3}0.000{col 54}{space 4} 1.468698{col 67}{space 3} 2.372646
+{txt}{space 3}Adv Math  {c |}{col 14}{res}{space 2} 3.006753{col 26}{space 2} .3998487{col 37}{space 1}    7.52{col 46}{space 3}0.000{col 54}{space 4} 2.222988{col 67}{space 3} 3.790518
+{txt}{space 12} {c |}
+{space 5}course9 {c |}
+{space 4}Pre Alg  {c |}{col 14}{res}{space 2} .8873423{col 26}{space 2} 1.115596{col 37}{space 1}    0.80{col 46}{space 3}0.426{col 54}{space 4}-1.299398{col 67}{space 3} 3.074082
+{txt}{space 6}Alg 1  {c |}{col 14}{res}{space 2} 2.255634{col 26}{space 2} 1.075844{col 37}{space 1}    2.10{col 46}{space 3}0.036{col 54}{space 4} .1468128{col 67}{space 3} 4.364454
+{txt}{space 6}Alg 2  {c |}{col 14}{res}{space 2} 4.638229{col 26}{space 2} 1.127132{col 37}{space 1}    4.12{col 46}{space 3}0.000{col 54}{space 4} 2.428876{col 67}{space 3} 6.847581
+{txt}{space 3}Geometry  {c |}{col 14}{res}{space 2} 3.772129{col 26}{space 2} 1.100287{col 37}{space 1}    3.43{col 46}{space 3}0.001{col 54}{space 4} 1.615397{col 67}{space 3} 5.928862
+{txt}{space 7}Trig  {c |}{col 14}{res}{space 2} 2.250652{col 26}{space 2} 1.534076{col 37}{space 1}    1.47{col 46}{space 3}0.142{col 54}{space 4}-.7563723{col 67}{space 3} 5.257676
+{txt}{space 3}Adv Math  {c |}{col 14}{res}{space 2} 8.522993{col 26}{space 2} 1.779548{col 37}{space 1}    4.79{col 46}{space 3}0.000{col 54}{space 4} 5.034806{col 67}{space 3} 12.01118
+{txt}{space 12} {c |}
+{space 4}course11 {c |}
+{space 4}Pre Alg  {c |}{col 14}{res}{space 2}-.9226304{col 26}{space 2} 1.356265{col 37}{space 1}   -0.68{col 46}{space 3}0.496{col 54}{space 4} -3.58112{col 67}{space 3} 1.735859
+{txt}{space 6}Alg 1  {c |}{col 14}{res}{space 2}-1.939716{col 26}{space 2} .5823417{col 37}{space 1}   -3.33{col 46}{space 3}0.001{col 54}{space 4}-3.081196{col 67}{space 3}-.7982366
+{txt}{space 6}Alg 2  {c |}{col 14}{res}{space 2}   4.5928{col 26}{space 2} .4686818{col 37}{space 1}    9.80{col 46}{space 3}0.000{col 54}{space 4} 3.674111{col 67}{space 3} 5.511488
+{txt}{space 3}Geometry  {c |}{col 14}{res}{space 2}  .238528{col 26}{space 2}  .491029{col 37}{space 1}    0.49{col 46}{space 3}0.627{col 54}{space 4}-.7239645{col 67}{space 3} 1.201021
+{txt}{space 7}Trig  {c |}{col 14}{res}{space 2} 6.061577{col 26}{space 2} .5007326{col 37}{space 1}   12.11{col 46}{space 3}0.000{col 54}{space 4} 5.080064{col 67}{space 3}  7.04309
+{txt}{space 4}Pre Cal  {c |}{col 14}{res}{space 2} 10.93605{col 26}{space 2} .4912358{col 37}{space 1}   22.26{col 46}{space 3}0.000{col 54}{space 4} 9.973157{col 67}{space 3} 11.89895
+{txt}{space 3}Calculus  {c |}{col 14}{res}{space 2} 15.89933{col 26}{space 2} .6099961{col 37}{space 1}   26.06{col 46}{space 3}0.000{col 54}{space 4} 14.70365{col 67}{space 3} 17.09502
+{txt}{space 3}Adv Math  {c |}{col 14}{res}{space 2} 5.940577{col 26}{space 2} .5640931{col 37}{space 1}   10.53{col 46}{space 3}0.000{col 54}{space 4} 4.834868{col 67}{space 3} 7.046286
+{txt}{space 12} {c |}
+{space 7}_cons {c |}{col 14}{res}{space 2} 42.98564{col 26}{space 2} 1.161633{col 37}{space 1}   37.00{col 46}{space 3}0.000{col 54}{space 4} 40.70866{col 67}{space 3} 45.26262
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. reg scorew2 i.course8 i.course9 i.course11 if sample==1 [w=w2w1stu]
+{txt}(analytic weights assumed)
+(sum of wgt is   4.3322e+05)
+
+      Source {c |}       SS       df       MS              Number of obs ={res}    1419
+{txt}{hline 13}{char +}{hline 30}           F( 17,  1401) ={res}   21.91
+    {txt}   Model {char |} {res} 19623.1805    17  1154.30473           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 73808.5643  1401  52.6827725           {txt}R-squared     = {res} 0.2100
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2004
+    {txt}   Total {char |} {res} 93431.7447  1418  65.8898059           {txt}Root MSE      = {res} 7.2583
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}     scorew2{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}course8 {c |}
+Pre Algebra  {c |}{col 14}{res}{space 2} .5078606{col 26}{space 2} .4872964{col 37}{space 1}    1.04{col 46}{space 3}0.297{col 54}{space 4}-.4480486{col 67}{space 3}  1.46377
+{txt}{space 2}Algebra 1  {c |}{col 14}{res}{space 2} 1.507204{col 26}{space 2} .6755009{col 37}{space 1}    2.23{col 46}{space 3}0.026{col 54}{space 4} .1821021{col 67}{space 3} 2.832307
+{txt}{space 3}Adv Math  {c |}{col 14}{res}{space 2} 4.797687{col 26}{space 2} 1.093903{col 37}{space 1}    4.39{col 46}{space 3}0.000{col 54}{space 4} 2.651823{col 67}{space 3} 6.943551
+{txt}{space 12} {c |}
+{space 5}course9 {c |}
+{space 4}Pre Alg  {c |}{col 14}{res}{space 2}-.3157229{col 26}{space 2} 2.570473{col 37}{space 1}   -0.12{col 46}{space 3}0.902{col 54}{space 4}-5.358115{col 67}{space 3} 4.726669
+{txt}{space 6}Alg 1  {c |}{col 14}{res}{space 2}-.8726513{col 26}{space 2} 2.472305{col 37}{space 1}   -0.35{col 46}{space 3}0.724{col 54}{space 4}-5.722471{col 67}{space 3} 3.977168
+{txt}{space 6}Alg 2  {c |}{col 14}{res}{space 2} 3.521799{col 26}{space 2} 2.668477{col 37}{space 1}    1.32{col 46}{space 3}0.187{col 54}{space 4}-1.712841{col 67}{space 3}  8.75644
+{txt}{space 3}Geometry  {c |}{col 14}{res}{space 2} 1.383004{col 26}{space 2} 2.564458{col 37}{space 1}    0.54{col 46}{space 3}0.590{col 54}{space 4}-3.647586{col 67}{space 3} 6.413595
+{txt}{space 7}Trig  {c |}{col 14}{res}{space 2}-7.264226{col 26}{space 2} 3.862193{col 37}{space 1}   -1.88{col 46}{space 3}0.060{col 54}{space 4}-14.84053{col 67}{space 3} .3120776
+{txt}{space 3}Adv Math  {c |}{col 14}{res}{space 2} 4.353468{col 26}{space 2}  8.80878{col 37}{space 1}    0.49{col 46}{space 3}0.621{col 54}{space 4}-12.92635{col 67}{space 3} 21.63329
+{txt}{space 12} {c |}
+{space 4}course11 {c |}
+{space 4}Pre Alg  {c |}{col 14}{res}{space 2} 6.652617{col 26}{space 2} 2.897815{col 37}{space 1}    2.30{col 46}{space 3}0.022{col 54}{space 4} .9680934{col 67}{space 3} 12.33714
+{txt}{space 6}Alg 1  {c |}{col 14}{res}{space 2}-1.694022{col 26}{space 2} 1.771198{col 37}{space 1}   -0.96{col 46}{space 3}0.339{col 54}{space 4}-5.168509{col 67}{space 3} 1.780464
+{txt}{space 6}Alg 2  {c |}{col 14}{res}{space 2} 4.876615{col 26}{space 2}  1.54267{col 37}{space 1}    3.16{col 46}{space 3}0.002{col 54}{space 4} 1.850423{col 67}{space 3} 7.902806
+{txt}{space 3}Geometry  {c |}{col 14}{res}{space 2} 2.086614{col 26}{space 2} 1.586009{col 37}{space 1}    1.32{col 46}{space 3}0.189{col 54}{space 4}-1.024595{col 67}{space 3} 5.197822
+{txt}{space 7}Trig  {c |}{col 14}{res}{space 2} 4.466177{col 26}{space 2} 1.620402{col 37}{space 1}    2.76{col 46}{space 3}0.006{col 54}{space 4} 1.287501{col 67}{space 3} 7.644852
+{txt}{space 4}Pre Cal  {c |}{col 14}{res}{space 2} 10.27043{col 26}{space 2} 1.653806{col 37}{space 1}    6.21{col 46}{space 3}0.000{col 54}{space 4} 7.026227{col 67}{space 3} 13.51463
+{txt}{space 3}Calculus  {c |}{col 14}{res}{space 2} 4.253073{col 26}{space 2} 2.155574{col 37}{space 1}    1.97{col 46}{space 3}0.049{col 54}{space 4}  .024573{col 67}{space 3} 8.481574
+{txt}{space 3}Adv Math  {c |}{col 14}{res}{space 2} 2.212552{col 26}{space 2} 1.744825{col 37}{space 1}    1.27{col 46}{space 3}0.205{col 54}{space 4}-1.210199{col 67}{space 3} 5.635304
+{txt}{space 12} {c |}
+{space 7}_cons {c |}{col 14}{res}{space 2}  42.5958{col 26}{space 2}  2.85828{col 37}{space 1}   14.90{col 46}{space 3}0.000{col 54}{space 4} 36.98883{col 67}{space 3} 48.20277
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. *need to examine standard errors around beginning and end of codings; ranges are too wide.
+. 
+. *********FUNCTION 2: RUN BASIC TESTS AND MODIFY CODES/PROGRAM AS NECESSARY
+. 
+. **examine basic stats to see if there are any wide standard deviations
+. 
+. 
+. *********FUNCTION 3: GENERATE .DTA FILE FOR USE "Diseertation_Raw"
+. 
+. 
+. *********END PROGRAM; save
+. 
+. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}/Users/Nathan/Dropbox/01_Research/0000_Research Resources/Data/Analysis/Dissertation_Step 0a-start.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}23 Apr 2014, 21:20:08
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

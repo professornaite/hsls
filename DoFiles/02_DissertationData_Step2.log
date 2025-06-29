@@ -1,0 +1,975 @@
+---------------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Programs\02_DissertationData_Step2.log
+  log type:  text
+ opened on:  19 Oct 2012, 16:27:43
+
+. 
+. ***--END OF NATHAN'S STANDARD DATA ANALYSIS BANNER FOR DISSERTATION STUDY--***
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. ////
+> ********************************GENERATING PSYCH VARIABLES --- SEE LINE BELOW FOR SPECIFIC ONES
+. *GENERATING MATHEMATICS SELF EFFICACY (MSE), MATHEMATICS IDENTITY (MI), MATHEMATICS UTILITY (MU), and MATHEMATICS INTEREST (MIN
+> T) VARIABLES
+. 
+. local PSYCHVARS0 "S1MTESTS S1MTEXTBOOK S1MSKILLS S1MASSEXCL S1MUSELIFE S1MUSECLG S1MUSEJOB S1MPERSON1 S1MPERSON2 S1MENJOYING S1
+> MWASTE S1MBORING S1FAVSUBJ S1LEASTSUBJ S1MENJOYS"
+
+. sum `PSYCHVARS0'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+    S1MTESTS |      5733    .6309088    3.390419         -9          4
+ S1MTEXTBOOK |      5733    .8114425    3.531366         -9          4
+   S1MSKILLS |      5733    .5757893    3.452355         -9          4
+  S1MASSEXCL |      5733    .4967731    3.416719         -9          4
+  S1MUSELIFE |      5733    .5196232    3.470216         -9          4
+-------------+--------------------------------------------------------
+   S1MUSECLG |      5733    .1514042    3.259657         -9          4
+   S1MUSEJOB |      5733    .2989709     3.42606         -9          4
+  S1MPERSON1 |      5733    2.468167    1.275367         -9          4
+  S1MPERSON2 |      5733    2.366824     1.66244         -9          4
+ S1MENJOYING |      5733    .8156288     3.43411         -9          4
+-------------+--------------------------------------------------------
+    S1MWASTE |      5733    1.635095    3.798313         -9          4
+   S1MBORING |      5733    1.232514    3.663275         -9          4
+   S1FAVSUBJ |      5733    5.950462    4.070684         -9         13
+ S1LEASTSUBJ |      5733    5.106576    4.429645         -9         13
+   S1MENJOYS |      5733   -.9488924    2.688531         -9          1
+
+. codebook `PSYCHVARS0'
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MTESTS                                                S1 C08A 9th grader confident can do excellent job on fall 2009 math tests
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MTESTS
+
+                 range:  [-9,4]                       units:  1
+         unique values:  6                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           106        -9  Missing
+                           754        -7  Item legitimate skip/NA
+                          1150         1  Strongly agree
+                          2636         2  Agree
+                           921         3  Disagree
+                           166         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MTEXTBOOK                                                     S1 C08B 9th grader certain can understand fall 2009 math textbook
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MTEXTBOOK
+
+                 range:  [-9,4]                       units:  1
+         unique values:  6                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           124        -9  Missing
+                           754        -7  Item legitimate skip/NA
+                           759         1  Strongly agree
+                          2325         2  Agree
+                          1447         3  Disagree
+                           324         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MSKILLS                                                   S1 C08C 9th grader certain can master skills in fall 2009 math course
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MSKILLS
+
+                 range:  [-9,4]                       units:  1
+         unique values:  6                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           135        -9  Missing
+                           754        -7  Item legitimate skip/NA
+                          1063         1  Strongly agree
+                          2765         2  Agree
+                           863         3  Disagree
+                           153         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MASSEXCL                                        S1 C08D 9th grader confident can do excellent job on fall 2009 math assignments
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MASSEXCL
+
+                 range:  [-9,4]                       units:  1
+         unique values:  6                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           135        -9  Missing
+                           754        -7  Item legitimate skip/NA
+                          1268         1  Strongly agree
+                          2791         2  Agree
+                           649         3  Disagree
+                           136         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MUSELIFE                                            S1 C07A 9th grader thinks fall 2009 math course is useful for everyday life
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MUSELIFE
+
+                 range:  [-9,4]                       units:  1
+         unique values:  6                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           143        -9  Missing
+                           754        -7  Item legitimate skip/NA
+                          1448         1  Strongly agree
+                          2291         2  Agree
+                           874         3  Disagree
+                           223         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MUSECLG                                              S1 C07B 9th grader thinks fall 2009 math course will be useful for college
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MUSECLG
+
+                 range:  [-9,4]                       units:  1
+         unique values:  6                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           136        -9  Missing
+                           754        -7  Item legitimate skip/NA
+                          2583         1  Strongly agree
+                          2051         2  Agree
+                           151         3  Disagree
+                            58         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MUSEJOB                                             S1 C07C 9th grader thinks fall 2009 math course is useful for future career
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MUSEJOB
+
+                 range:  [-9,4]                       units:  1
+         unique values:  6                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           162        -9  Missing
+                           754        -7  Item legitimate skip/NA
+                          2014         1  Strongly agree
+                          2148         2  Agree
+                           480         3  Disagree
+                           175         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MPERSON1                                                               S1 C01A 9th grader sees himself/herself as a math person
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MPERSON1
+
+                 range:  [-9,4]                       units:  1
+         unique values:  5                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                            32        -9  Missing
+                           811         1  Strongly agree
+                          2068         2  Agree
+                          1797         3  Disagree
+                          1025         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MPERSON2                                                                         S1 C01B Others see 9th grader as a math person
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MPERSON2
+
+                 range:  [-9,4]                       units:  1
+         unique values:  5                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                            86        -9  Missing
+                           651         1  Strongly agree
+                          2224         2  Agree
+                          1844         3  Disagree
+                           928         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MENJOYING                                                        S1 C06A 9th grader is enjoying fall 2009 math course very much
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MENJOYING
+
+                 range:  [-9,4]                       units:  1
+         unique values:  6                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                            91        -9  Missing
+                           754        -7  Item legitimate skip/NA
+                           904         1  Strongly agree
+                          2458         2  Agree
+                          1151         3  Disagree
+                           375         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MWASTE                                                       S1 C06B 9th grader thinks fall 2009 math course is a waste of time
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MWASTE
+
+                 range:  [-9,4]                       units:  1
+         unique values:  6                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           103        -9  Missing
+                           754        -7  Item legitimate skip/NA
+                           209         1  Strongly agree
+                           470         2  Agree
+                          2358         3  Disagree
+                          1839         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MBORING                                                               S1 C06C 9th grader thinks fall 2009 math course is boring
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MBORING
+
+                 range:  [-9,4]                       units:  1
+         unique values:  6                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           105        -9  Missing
+                           754        -7  Item legitimate skip/NA
+                           512         1  Strongly agree
+                          1286         2  Agree
+                          2099         3  Disagree
+                           977         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1FAVSUBJ                                                                             S1 E03 9th grader's favorite school subject
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1FAVSUBJ
+
+                 range:  [-9,13]                      units:  1
+         unique values:  14                       missing .:  0/5733
+
+              examples:  3     Science
+                         5     Music
+                         7     Physical education or gym
+                         9     Health education
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1LEASTSUBJ                                                                     S1 E04 9th grader's least favorite school subject
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1LEASTSUBJ
+
+                 range:  [-9,13]                      units:  1
+         unique values:  14                       missing .:  0/5733
+
+              examples:  2     Foreign language
+                         3     Science
+                         6     Mathematics
+                         9     Health education
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1MENJOYS                                               S1 C05A 9th grader is taking fall 2009 math b/c he/she really enjoys math
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1MENJOYS
+
+                 range:  [-9,1]                       units:  1
+         unique values:  4                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           109        -9  Missing
+                           754        -7  Item legitimate skip/NA
+                          4051         0  No
+                           819         1  Yes
+
+. 
+. drop if S1MTESTS==. | S1MTEXTBOOK==. | S1MSKILLS==. | S1MASSEXCL==. | S1MUSELIFE==. | S1MUSECLG==. | S1MUSEJOB==. | S1MPERSON1=
+> =. | S1MPERSON2==. | S1MENJOYING==. | S1MWASTE==. | S1MBORING==. | S1FAVSUBJ==. | S1LEASTSUBJ==. | S1MENJOYS==.
+(0 observations deleted)
+
+. 
+. *MATH SELF-EFFICACY
+. generate mtests = S1MTESTS
+
+. generate mtextbook = S1MTEXTBOOK
+
+. generate mskills = S1MSKILLS
+
+. generate massignments = S1MASSEXCL
+
+. 
+. recode mtests (-9=.) (-7=.)
+(mtests: 860 changes made)
+
+. recode mtextbook (-9=.) (-7=.)
+(mtextbook: 878 changes made)
+
+. recode mskills (-9=.) (-7=.)
+(mskills: 889 changes made)
+
+. recode massignments (-9=.) (-7=.)
+(massignments: 889 changes made)
+
+. 
+. *MATH UTILITY
+. generate mlife = S1MUSELIFE
+
+. generate mcollege = S1MUSECLG
+
+. generate mjob = S1MUSEJOB
+
+. 
+. recode mlife (-9=.) (-7=.)
+(mlife: 897 changes made)
+
+. recode mcollege (-9=.) (-7=.)
+(mcollege: 890 changes made)
+
+. recode mjob (-9=.) (-7=.)
+(mjob: 916 changes made)
+
+. 
+. *MATH IDENTITY
+. generate mperson1 = S1MPERSON1
+
+. generate mperson2 = S1MPERSON2
+
+. 
+. recode mperson1 (-9=.)
+(mperson1: 32 changes made)
+
+. recode mperson2 (-9=.)
+(mperson2: 86 changes made)
+
+. 
+. *MATH INTEREST
+. generate menjoying = S1MENJOYING
+
+. generate mwaste = S1MWASTE
+
+. generate mboring = S1MBORING
+
+. generate mfavesubj = S1FAVSUBJ
+
+. generate mnotfavesubj = S1LEASTSUBJ
+
+. generate menjoys = S1MENJOYS
+
+. 
+. recode menjoying (-9=.) (-7=.)
+(menjoying: 845 changes made)
+
+. recode mwaste (-9=.) (-7=.) (4=1) (3=2) (2=3) (1=4)
+(mwaste: 5733 changes made)
+
+. recode mboring (-9=.) (-7=.) (4=1) (3=2) (2=3) (1=4)
+(mboring: 5733 changes made)
+
+. recode mfavesubj (6=1) (1 2 3 4 5 7 8 9 10 11 12 13 = 0) (-9=.) (-7=.)
+(mfavesubj: 5733 changes made)
+
+. recode mnotfavesubj (6=0) (1 2 3 4 5 7 8 9 10 11 12 13 = 1) (-9=.) (-7=.)
+(mnotfavesubj: 4817 changes made)
+
+. recode menjoys (-9=.) (-7=.)
+(menjoys: 863 changes made)
+
+. 
+. **OTHER
+. generate munderstand = S1MUNDERST
+
+. 
+. recode munderstand (-9=.)
+(munderstand: 37 changes made)
+
+. 
+. *local PSYCHVARS "mtests, mtextbook, mskills, massignments, mlife, mcollege, mjob, mperson1, mperson2, menjoying, mwaste, mbori
+> ng, mfavesubj, mnotfavesubj, menjoys"
+. local PSYCHVARS "mtests mtextbook mskills massignments mlife mcollege mjob mperson1 mperson2 menjoying mwaste mboring mfavesubj
+>  mnotfavesubj menjoys munderstand"
+
+. sum `PSYCHVARS'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+      mtests |      4873    2.021137    .7489488          1          4
+   mtextbook |      4855     2.27518    .8035714          1          4
+     mskills |      4844    2.021883    .7235858          1          4
+massignments |      4844    1.928365    .7092415          1          4
+       mlife |      4836    1.973532    .8148838          1          4
+-------------+--------------------------------------------------------
+    mcollege |      4843    1.521784    .6195313          1          4
+        mjob |      4817    1.754204    .7763876          1          4
+    mperson1 |      5701    2.532538    .9450902          1          4
+    mperson2 |      5647    2.539933    .8987677          1          4
+   menjoying |      4888    2.203969    .8281475          1          4
+-------------+--------------------------------------------------------
+      mwaste |      4876    1.804963     .779154          1          4
+     mboring |      4874    2.273492    .8999208          1          4
+   mfavesubj |      5605    .1655665    .3717242          0          1
+mnotfavesubj |      5549    .7534691      .43103          0          1
+     menjoys |      4870    .1681725    .3740578          0          1
+-------------+--------------------------------------------------------
+ munderstand |      5696    3.320225    .7415796          1          4
+
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. /////
+> ***************************************GENERATING FRIEND SPECIFIC VARIABLES
+. 
+. local FRIENDVARS0 "S1FRNDTALKM S1FRNDTALKS S1FRNDTLKOTH S1FRNDTLKCLG S1FRNDTLKJOB S1FRNDTLKPRB"
+
+. sum `FRIENDVARS0'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+ S1FRNDTALKM |      5733    .0165707    1.580224         -9          1
+ S1FRNDTALKS |      5733   -.2155939    2.002159         -9          1
+S1FRNDTLKOTH |      5733   -.0669806    1.943025         -9          1
+S1FRNDTLKCLG |      5733    .1641374    1.819035         -9          1
+S1FRNDTLKJOB |      5733    .1740799    1.850778         -9          1
+-------------+--------------------------------------------------------
+S1FRNDTLKPRB |      5733    .2150706    1.836278         -9          1
+
+. codebook `FRIENDVARS0'
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1FRNDTALKM                                          S1 E06C 9th grader talked to friends about math courses to take in 2009-2010
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1FRNDTALKM
+
+                 range:  [-9,1]                       units:  1
+         unique values:  3                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           158        -9  Missing
+                          4058         0  No
+                          1517         1  Yes
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1FRNDTALKS                                       S1 E07C 9th grader talked to friends about science courses to take in 2009-2010
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1FRNDTALKS
+
+                 range:  [-9,1]                       units:  1
+         unique values:  3                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           272        -9  Missing
+                          4249         0  No
+                          1212         1  Yes
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1FRNDTLKOTH                                        S1 E08C 9th grader talked to friends about other courses to take in 2009-2010
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1FRNDTLKOTH
+
+                 range:  [-9,1]                       units:  1
+         unique values:  3                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           245        -9  Missing
+                          3667         0  No
+                          1821         1  Yes
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1FRNDTLKCLG                                                          S1 E09C 9th grader talked to friends about going to college
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1FRNDTLKCLG
+
+                 range:  [-9,1]                       units:  1
+         unique values:  3                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           202        -9  Missing
+                          2772         0  No
+                          2759         1  Yes
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1FRNDTLKJOB                                                        S1 E10C 9th grader talked to friends about adult jobs/careers
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1FRNDTLKJOB
+
+                 range:  [-9,1]                       units:  1
+         unique values:  3                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           209        -9  Missing
+                          2645         0  No
+                          2879         1  Yes
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1FRNDTLKPRB                                                         S1 E11C 9th grader talked to friends about personal problems
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1FRNDTLKPRB
+
+                 range:  [-9,1]                       units:  1
+         unique values:  3                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           204        -9  Missing
+                          2460         0  No
+                          3069         1  Yes
+
+. drop if S1FRNDTALKM==. | S1FRNDTALKS==. | S1FRNDTLKOTH==. | S1FRNDTLKCLG==. | S1FRNDTLKJOB==. | S1FRNDTLKPRB==.
+(0 observations deleted)
+
+. recode `FRIENDVARS0' (-9=.)
+(S1FRNDTALKM: 158 changes made)
+(S1FRNDTALKS: 272 changes made)
+(S1FRNDTLKOTH: 245 changes made)
+(S1FRNDTLKCLG: 202 changes made)
+(S1FRNDTLKJOB: 209 changes made)
+(S1FRNDTLKPRB: 204 changes made)
+
+. 
+. generate ftalkmath = S1FRNDTALKM
+(158 missing values generated)
+
+. generate ftalkscience = S1FRNDTALKS
+(272 missing values generated)
+
+. generate ftalkother = S1FRNDTLKOTH
+(245 missing values generated)
+
+. generate ftalkcollege = S1FRNDTLKCLG
+(202 missing values generated)
+
+. generate ftalkjob = S1FRNDTLKJOB
+(209 missing values generated)
+
+. generate ftalkproblems = S1FRNDTLKPRB
+(204 missing values generated)
+
+. 
+. local FRIENDVARS "ftalkmath ftalkscience ftalkother ftalkcollege ftalkjob ftalkproblems"
+
+. sum `FRIENDVARS'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+   ftalkmath |      5575    .2721076    .4450849          0          1
+ftalkscience |      5461    .2219374    .4155873          0          1
+  ftalkother |      5488    .3318149    .4709078          0          1
+ftalkcollege |      5531    .4988248    .5000438          0          1
+    ftalkjob |      5524    .5211803    .4995964          0          1
+-------------+--------------------------------------------------------
+ftalkprobl~s |      5529    .5550733    .4970026          0          1
+
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. /////
+> **************************************GENERATING SCHOOL and CLASS VARIABLES(I.E. SCHOOL BELONGING & SCHOOL ENGAGEMENT)
+. 
+. local SCHOOLVARS "S1SAFE S1PROUD S1TALKPROB S1SCHWASTE S1GOODGRADES"
+
+. sum `SCHOOLVARS'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+      S1SAFE |      5733    1.587825    1.616441         -9          4
+     S1PROUD |      5733    1.583115    1.912224         -9          4
+  S1TALKPROB |      5733    1.698762    1.847782         -9          4
+  S1SCHWASTE |      5733    2.823827    2.148697         -9          4
+S1GOODGRADES |      5733    1.179836    1.724763         -9          4
+
+. codebook `SCHOOLVARS'
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1SAFE                                                                                    S1 E01A 9th grader feels safe at school
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1SAFE
+
+                 range:  [-9,4]                       units:  1
+         unique values:  5                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           109        -9  Missing
+                          1845         1  Strongly agree
+                          3216         2  Agree
+                           445         3  Disagree
+                           118         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1PROUD                                                                  S1 E01B 9th grader is proud to be part of his/her school
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1PROUD
+
+                 range:  [-9,4]                       units:  1
+         unique values:  5                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           154        -9  Missing
+                          1795         1  Strongly agree
+                          2899         2  Agree
+                           671         3  Disagree
+                           214         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1TALKPROB                                       S1 E01C 9th grader has teacher/adult in school he/she can talk to about problems
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1TALKPROB
+
+                 range:  [-9,4]                       units:  1
+         unique values:  5                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           136        -9  Missing
+                          1654         1  Strongly agree
+                          2799         2  Agree
+                           865         3  Disagree
+                           279         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1SCHWASTE                                                          S1 E01D 9th grader feels that school is often a waste of time
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1SCHWASTE
+
+                 range:  [-9,4]                       units:  1
+         unique values:  5                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           160        -9  Missing
+                           227         1  Strongly agree
+                           665         2  Agree
+                          2652         3  Disagree
+                          2029         4  Strongly disagree
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1GOODGRADES                                                               S1 E01E Getting good grades is important to 9th grader
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1GOODGRADES
+
+                 range:  [-9,4]                       units:  1
+         unique values:  5                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                           142        -9  Missing
+                          3383         1  Strongly agree
+                          2015         2  Agree
+                           143         3  Disagree
+                            50         4  Strongly disagree
+
+. recode `SCHOOLVARS' (-9=.) (4=1) (3=2) (2=3) (1=4)
+(S1SAFE: 5733 changes made)
+(S1PROUD: 5733 changes made)
+(S1TALKPROB: 5733 changes made)
+(S1SCHWASTE: 5733 changes made)
+(S1GOODGRADES: 5733 changes made)
+
+. drop if S1SAFE==. | S1PROUD==. | S1TALKPROB==. | S1SCHWASTE==. | S1GOODGRADES==.
+(270 observations deleted)
+
+. recode S1SCHWASTE (1=4) (2=3) (3=2) (4=1)
+(S1SCHWASTE: 5463 changes made)
+
+. 
+. generate ssafe = S1SAFE
+
+. generate sproud = S1PROUD
+
+. generate sadult = S1TALKPROB
+
+. generate swaste = S1SCHWASTE
+
+. generate sgoodgrades = S1GOODGRADES
+
+. 
+. 
+. 
+. 
+. 
+. local CLASSVARS "S1NOHWDN S1NOPAPER S1NOBOOKS S1LATE"
+
+. sum `CLASSVARS'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+    S1NOHWDN |      5463     2.32235     1.18434         -9          4
+   S1NOPAPER |      5463    1.814571    1.322645         -9          4
+   S1NOBOOKS |      5463    1.587406    1.366011         -9          4
+      S1LATE |      5463    1.752517    1.291992         -9          4
+
+. codebook `CLASSVARS'
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1NOHWDN                                                   S1 E02A How often 9th grader goes to class without their homework done
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1NOHWDN
+
+                 range:  [-9,4]                       units:  1
+         unique values:  5                        missing .:  0/5463
+
+            tabulation:  Freq.   Numeric  Label
+                            25        -9  Missing
+                           929         1  Never
+                          2199         2  Rarely
+                          1655         3  Sometimes
+                           655         4  Often
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1NOPAPER                                                      S1 E02B How often 9th grader goes to class without pencil or paper
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1NOPAPER
+
+                 range:  [-9,4]                       units:  1
+         unique values:  5                        missing .:  0/5463
+
+            tabulation:  Freq.   Numeric  Label
+                            35        -9  Missing
+                          2512         1  Never
+                          1588         2  Rarely
+                           772         3  Sometimes
+                           556         4  Often
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1NOBOOKS                                                                S1 E02C How often 9th grader goes to class without books
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1NOBOOKS
+
+                 range:  [-9,4]                       units:  1
+         unique values:  5                        missing .:  0/5463
+
+            tabulation:  Freq.   Numeric  Label
+                            54        -9  Missing
+                          2834         1  Never
+                          1691         2  Rarely
+                           594         3  Sometimes
+                           290         4  Often
+
+---------------------------------------------------------------------------------------------------------------------------------
+S1LATE                                                                            S1 E02D How often 9th grader goes to class late
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  S1LATE
+
+                 range:  [-9,4]                       units:  1
+         unique values:  5                        missing .:  0/5463
+
+            tabulation:  Freq.   Numeric  Label
+                            46        -9  Missing
+                          2156         1  Never
+                          2161         2  Rarely
+                           890         3  Sometimes
+                           210         4  Often
+
+. recode `CLASSVARS' (-9=.) // leaving these variables coded 1 - never, 2 - rarely, 3 - sometimes, 4 - often
+(S1NOHWDN: 25 changes made)
+(S1NOPAPER: 35 changes made)
+(S1NOBOOKS: 54 changes made)
+(S1LATE: 46 changes made)
+
+. 
+. drop if S1NOHWDN==. | S1NOPAPER==. | S1NOBOOKS==. | S1LATE==. 
+(98 observations deleted)
+
+. 
+. generate nohomework = S1NOHWDN //how often do you go to class without homework
+
+. generate nopenpaper = S1NOPAPER //how often do you go to class without pen or paper
+
+. generate nobooks = S1NOBOOKS //how often do you go to class wihtout books
+
+. generate classlate = S1LATE //how often do you go to class late
+
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. /////
+> *******************************************GENERATING PAST PERFORMANCE VARIABLES (INDICATORS)
+. 
+. 
+. local PASTVARS "S1M8 S1M8GRADE"
+
+. 
+. recode S1M8 (-9=.) (-7=.) (9=.) (1 2 3 = 1) (4=2) (5 6 7 = 3)
+(S1M8: 4106 changes made)
+
+. recode S1M8GRADE (-9=.) (-7=.) (6=.)(5=1) (4=2) (3=3) (2=4) (1=5)
+(S1M8GRADE: 4153 changes made)
+
+. 
+. generate grade8 = S1M8
+(357 missing values generated)
+
+. generate class8 = S1M8GRADE
+(161 missing values generated)
+
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. /////
+> ***********************************************DROPPING OBSERVATIONS WITH ANY MISSING VALUES IN ANY VARIABLE TO BE USED IN STEP
+>  3 ANALYSIS
+. drop if missing(mtests, mtextbook, mskills, massignments, mlife, mcollege, mjob, mperson1, mperson2, menjoying, mwaste, mboring
+> , mfavesubj, mnotfavesubj, menjoys, munderstand)
+(1098 observations deleted)
+
+. drop if missing(ftalkmath, ftalkscience, ftalkother, ftalkcollege, ftalkjob, ftalkproblems)
+(263 observations deleted)
+
+. drop if missing(ssafe, sproud, sadult, swaste, sgoodgrades)
+(0 observations deleted)
+
+. drop if missing(nohomework, nopenpaper, nobooks, classlate)
+(0 observations deleted)
+
+. drop if missing(grade8, class8)
+(276 observations deleted)
+
+. 
+. sum mtests mtextbook mskills massignments mlife mcollege mjob mperson1 mperson2 munderstand menjoying mwaste mboring mfavesubj 
+> mnotfavesubj menjoys ftalkmath ftalkscience ftalkother ftalkcollege ftalkjob ftalkproblems ssafe sproud sadult swaste sgoodgrad
+> es nohomework nopenpaper nobooks classlate
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+      mtests |      3728    2.006974    .7401656          1          4
+   mtextbook |      3728    2.270386    .7993576          1          4
+     mskills |      3728    1.999732    .7115513          1          4
+massignments |      3728    1.900483     .695356          1          4
+       mlife |      3728    1.985247     .809487          1          4
+-------------+--------------------------------------------------------
+    mcollege |      3728     1.50912     .607548          1          4
+        mjob |      3728    1.757242    .7720125          1          4
+    mperson1 |      3728    2.498391    .9404014          1          4
+    mperson2 |      3728    2.503219    .8926798          1          4
+ munderstand |      3728    3.384388     .712149          1          4
+-------------+--------------------------------------------------------
+   menjoying |      3728    2.189109    .8228814          1          4
+      mwaste |      3728    1.784603    .7724871          1          4
+     mboring |      3728    2.266363    .8978557          1          4
+   mfavesubj |      3728    .1687232    .3745575          0          1
+mnotfavesubj |      3728    .7585837    .4279995          0          1
+-------------+--------------------------------------------------------
+     menjoys |      3728    .1719421    .3773807          0          1
+   ftalkmath |      3728    .2848712    .4514136          0          1
+ftalkscience |      3728    .2304185    .4211572          0          1
+  ftalkother |      3728    .3487124    .4766267          0          1
+ftalkcollege |      3728     .527897    .4992881          0          1
+-------------+--------------------------------------------------------
+    ftalkjob |      3728    .5482833      .49773          0          1
+ftalkprobl~s |      3728    .5879828    .4922642          0          1
+       ssafe |      3728    3.235247    .6483532          1          4
+      sproud |      3728    3.158798    .7495623          1          4
+      sadult |      3728     3.06867    .7948082          1          4
+-------------+--------------------------------------------------------
+      swaste |      3728    3.201985    .7554303          1          4
+ sgoodgrades |      3728     3.58074    .5734716          1          4
+  nohomework |      3728    2.351395    .9010135          1          4
+  nopenpaper |      3728    1.846567    .9679927          1          4
+     nobooks |      3728    1.653702    .8297411          1          4
+-------------+--------------------------------------------------------
+   classlate |      3728    1.805526    .7960875          1          4
+
+. 
+. 
+. 
+. 
+. 
+. 
+. /////
+> **--SAVING DATA SET TO ANALYSIS FOLDER--** 
+. 
+. *HOME
+. *save "/Users/Nathan/Dropbox/Nathan's Dissertation/Data/Analysis/02_DissertationData_Step2", replace
+. 
+. *WORK
+. save "C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Analysis\02_DissertationData_Step2", replace
+file C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Analysis\02_DissertationData_Step2.dta saved
+
+. 
+. log close
+      name:  <unnamed>
+       log:  C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Programs\02_DissertationData_Step2.log
+  log type:  text
+ closed on:  19 Oct 2012, 16:27:44
+---------------------------------------------------------------------------------------------------------------------------------

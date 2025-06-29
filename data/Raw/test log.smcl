@@ -1,0 +1,681 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}/Users/Nathan/Dropbox/01_Research/0_Data/Raw/test log.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}25 Feb 2017, 15:13:11
+
+{com}. use "/Users/Nathan/Downloads/imm23-1.dta"
+
+. describe
+
+{txt}Contains data from {res}/Users/Nathan/Downloads/imm23-1.dta
+{txt}  obs:{res}           519                          
+{txt} vars:{res}            18                          19 Mar 2002 10:39
+{txt} size:{res}        37,368                          
+{txt}{hline}
+              storage   display    value
+variable name   type    format     label      variable label
+{hline}
+{p 0 48}{res}{bind:schid          }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}School ID{p_end}
+{p 0 48}{bind:stuid          }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Student ID{p_end}
+{p 0 48}{bind:ses            }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Socioecnonomic Status{p_end}
+{p 0 48}{bind:meanses        }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Mean SES for the school{p_end}
+{p 0 48}{bind:homework       }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Time spent on math homework each week{p_end}
+{p 0 48}{bind:white          }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Race: 1=white, 0=non-white{p_end}
+{p 0 48}{bind:parented       }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Parents highest education level{p_end}
+{p 0 48}{bind:public         }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Public school: 1=public, 0=non-public{p_end}
+{p 0 48}{bind:ratio          }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Student-Teacher ratio{p_end}
+{p 0 48}{bind:percmin        }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Percent minority in school{p_end}
+{p 0 48}{bind:math           }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Math score{p_end}
+{p 0 48}{bind:sex            }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Sex: 1=male, 2=female{p_end}
+{p 0 48}{bind:race           }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}race of student, 1=asian, 2=Hispanic, 3=Black, 4=White, 5=Native American{p_end}
+{p 0 48}{bind:sctype         }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Type of school, 1=public, 2=catholic, 3=Private other religious, 4=Private non-r{p_end}
+{p 0 48}{bind:cstr           }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}{p_end}
+{p 0 48}{bind:scsize         }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}{p_end}
+{p 0 48}{bind:urban          }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}{p_end}
+{p 0 48}{bind:region         }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}{p_end}
+{txt}{hline}
+Sorted by: {res}schid  stuid
+
+{com}. {res}{com}
+. {res}{com}generate minority_ses=percmin x meanses
+{err}invalid 'x' 
+{txt}{search r(198), local:r(198);}
+
+{com}. 
+. generate minority_ses=(percmin) x (meanses)
+{err}invalid 'x' 
+{txt}{search r(198), local:r(198);}
+
+{com}. reg math homework ses sctype i.race
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}       519
+{txt}{hline 13}{c +}{hline 34}   F(7, 511)       = {res}    42.98
+{txt}       Model {c |} {res} 22014.0865         7   3144.8695   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 37393.9597       511  73.1780033   {txt}R-squared       ={res}    0.3706
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.3619
+{txt}       Total {c |} {res} 59408.0462       518  114.687348   {txt}Root MSE        =   {res} 8.5544
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        math{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 4}homework {c |}{col 14}{res}{space 2} 2.223046{col 26}{space 2} .2695789{col 37}{space 1}    8.25{col 46}{space 3}0.000{col 54}{space 4} 1.693427{col 67}{space 3} 2.752665
+{txt}{space 9}ses {c |}{col 14}{res}{space 2} 3.476321{col 26}{space 2} .5883705{col 37}{space 1}    5.91{col 46}{space 3}0.000{col 54}{space 4} 2.320398{col 67}{space 3} 4.632243
+{txt}{space 6}sctype {c |}{col 14}{res}{space 2} .7280326{col 26}{space 2} .3737156{col 37}{space 1}    1.95{col 46}{space 3}0.052{col 54}{space 4}-.0061755{col 67}{space 3} 1.462241
+{txt}{space 12} {c |}
+{space 8}race {c |}
+{space 10}2  {c |}{col 14}{res}{space 2} 1.397391{col 26}{space 2} 2.386506{col 37}{space 1}    0.59{col 46}{space 3}0.558{col 54}{space 4}-3.291181{col 67}{space 3} 6.085962
+{txt}{space 10}3  {c |}{col 14}{res}{space 2}-4.790295{col 26}{space 2} 2.202225{col 37}{space 1}   -2.18{col 46}{space 3}0.030{col 54}{space 4}-9.116824{col 67}{space 3}-.4637662
+{txt}{space 10}4  {c |}{col 14}{res}{space 2} 2.040616{col 26}{space 2} 1.983701{col 37}{space 1}    1.03{col 46}{space 3}0.304{col 54}{space 4}-1.856597{col 67}{space 3} 5.937828
+{txt}{space 10}5  {c |}{col 14}{res}{space 2} 2.452373{col 26}{space 2} 4.699678{col 37}{space 1}    0.52{col 46}{space 3}0.602{col 54}{space 4}-6.780695{col 67}{space 3} 11.68544
+{txt}{space 12} {c |}
+{space 7}_cons {c |}{col 14}{res}{space 2} 44.85774{col 26}{space 2} 2.188068{col 37}{space 1}   20.50{col 46}{space 3}0.000{col 54}{space 4} 40.55903{col 67}{space 3} 49.15646
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. 
+. reg math homework ses sctype permin i.race i.percmin#i.race
+{err}variable {bf}permin{sf} not found
+{txt}{search r(111), local:r(111);}
+
+{com}. 
+. reg math homework ses sctype percmin i.race i.percmin#i.race
+{p 0 6 2}{txt}note: 0b.percmin#1b.race identifies no observations in the sample{p_end}
+{p 0 6 2}note: 0b.percmin#3.race identifies no observations in the sample{p_end}
+{p 0 6 2}note: 0b.percmin#5.race identifies no observations in the sample{p_end}
+{p 0 6 2}note: 2.percmin#3.race identifies no observations in the sample{p_end}
+{p 0 6 2}note: 2.percmin#5.race omitted because of collinearity{p_end}
+{p 0 6 2}note: 3.percmin#5.race identifies no observations in the sample{p_end}
+{p 0 6 2}note: 5.percmin#1b.race identifies no observations in the sample{p_end}
+{p 0 6 2}note: 5.percmin#5.race identifies no observations in the sample{p_end}
+{p 0 6 2}note: 6.percmin#1b.race identifies no observations in the sample{p_end}
+{p 0 6 2}note: 6.percmin#3.race identifies no observations in the sample{p_end}
+{p 0 6 2}note: 6.percmin#5.race identifies no observations in the sample{p_end}
+{p 0 6 2}note: 7.percmin#1b.race omitted because of collinearity{p_end}
+{p 0 6 2}note: 7.percmin#2.race omitted because of collinearity{p_end}
+{p 0 6 2}note: 7.percmin#3.race omitted because of collinearity{p_end}
+{p 0 6 2}note: 7.percmin#4.race identifies no observations in the sample{p_end}
+{p 0 6 2}note: 7.percmin#5.race identifies no observations in the sample{p_end}
+
+      Source {c |}       SS           df       MS      Number of obs   ={res}       519
+{txt}{hline 13}{c +}{hline 34}   F(25, 493)      = {res}    13.97
+{txt}       Model {c |} {res} 24636.9349        25  985.477397   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 34771.1113       493  70.5296375   {txt}R-squared       ={res}    0.4147
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.3850
+{txt}       Total {c |} {res} 59408.0462       518  114.687348   {txt}Root MSE        =   {res} 8.3982
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        math{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 4}homework {c |}{col 14}{res}{space 2} 2.186627{col 26}{space 2} .2692533{col 37}{space 1}    8.12{col 46}{space 3}0.000{col 54}{space 4} 1.657601{col 67}{space 3} 2.715652
+{txt}{space 9}ses {c |}{col 14}{res}{space 2} 3.270656{col 26}{space 2}  .607378{col 37}{space 1}    5.38{col 46}{space 3}0.000{col 54}{space 4} 2.077287{col 67}{space 3} 4.464025
+{txt}{space 6}sctype {c |}{col 14}{res}{space 2} .6722817{col 26}{space 2} .4343276{col 37}{space 1}    1.55{col 46}{space 3}0.122{col 54}{space 4}-.1810797{col 67}{space 3} 1.525643
+{txt}{space 5}percmin {c |}{col 14}{res}{space 2}-1.481692{col 26}{space 2} 1.103042{col 37}{space 1}   -1.34{col 46}{space 3}0.180{col 54}{space 4}-3.648936{col 67}{space 3}  .685551
+{txt}{space 12} {c |}
+{space 8}race {c |}
+{space 10}2  {c |}{col 14}{res}{space 2} 5.289635{col 26}{space 2}   9.7383{col 37}{space 1}    0.54{col 46}{space 3}0.587{col 54}{space 4}-13.84406{col 67}{space 3} 24.42333
+{txt}{space 10}3  {c |}{col 14}{res}{space 2} 9.104481{col 26}{space 2} 8.549531{col 37}{space 1}    1.06{col 46}{space 3}0.287{col 54}{space 4}-7.693532{col 67}{space 3} 25.90249
+{txt}{space 10}4  {c |}{col 14}{res}{space 2}  7.40202{col 26}{space 2} 11.44585{col 37}{space 1}    0.65{col 46}{space 3}0.518{col 54}{space 4}-15.08664{col 67}{space 3} 29.89068
+{txt}{space 10}5  {c |}{col 14}{res}{space 2} 15.36719{col 26}{space 2} 11.68576{col 37}{space 1}    1.32{col 46}{space 3}0.189{col 54}{space 4}-7.592851{col 67}{space 3} 38.32723
+{txt}{space 12} {c |}
+percmin#race {c |}
+{space 8}0 1  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 8}0 3  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 8}0 5  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 8}1 1  {c |}{col 14}{res}{space 2} 11.43356{col 26}{space 2} 11.33281{col 37}{space 1}    1.01{col 46}{space 3}0.314{col 54}{space 4}  -10.833{col 67}{space 3} 33.70013
+{txt}{space 8}1 2  {c |}{col 14}{res}{space 2} 8.802226{col 26}{space 2} 7.865844{col 37}{space 1}    1.12{col 46}{space 3}0.264{col 54}{space 4}-6.652487{col 67}{space 3} 24.25694
+{txt}{space 8}1 3  {c |}{col 14}{res}{space 2} .6483914{col 26}{space 2} 10.78265{col 37}{space 1}    0.06{col 46}{space 3}0.952{col 54}{space 4}-20.53723{col 67}{space 3} 21.83401
+{txt}{space 8}1 4  {c |}{col 14}{res}{space 2} 2.266787{col 26}{space 2}  1.64425{col 37}{space 1}    1.38{col 46}{space 3}0.169{col 54}{space 4}-.9638145{col 67}{space 3} 5.497388
+{txt}{space 8}1 5  {c |}{col 14}{res}{space 2}-8.332831{col 26}{space 2} 8.515143{col 37}{space 1}   -0.98{col 46}{space 3}0.328{col 54}{space 4}-25.06328{col 67}{space 3} 8.397616
+{txt}{space 8}2 1  {c |}{col 14}{res}{space 2} 7.127609{col 26}{space 2} 11.71779{col 37}{space 1}    0.61{col 46}{space 3}0.543{col 54}{space 4}-15.89536{col 67}{space 3} 30.15058
+{txt}{space 8}2 2  {c |}{col 14}{res}{space 2} 15.91967{col 26}{space 2} 6.595186{col 37}{space 1}    2.41{col 46}{space 3}0.016{col 54}{space 4} 2.961535{col 67}{space 3} 28.87781
+{txt}{space 8}2 3  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 8}2 4  {c |}{col 14}{res}{space 2} 4.541925{col 26}{space 2} 2.898926{col 37}{space 1}    1.57{col 46}{space 3}0.118{col 54}{space 4}-1.153849{col 67}{space 3}  10.2377
+{txt}{space 8}2 5  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (omitted)
+{space 8}3 1  {c |}{col 14}{res}{space 2} 11.51178{col 26}{space 2} 9.807127{col 37}{space 1}    1.17{col 46}{space 3}0.241{col 54}{space 4}-7.757137{col 67}{space 3} 30.78071
+{txt}{space 8}3 2  {c |}{col 14}{res}{space 2} 4.388878{col 26}{space 2} 4.872208{col 37}{space 1}    0.90{col 46}{space 3}0.368{col 54}{space 4}-5.183975{col 67}{space 3} 13.96173
+{txt}{space 8}3 3  {c |}{col 14}{res}{space 2}  1.23296{col 26}{space 2} 5.338897{col 37}{space 1}    0.23{col 46}{space 3}0.817{col 54}{space 4}-9.256838{col 67}{space 3} 11.72276
+{txt}{space 8}3 4  {c |}{col 14}{res}{space 2} 7.113967{col 26}{space 2} 3.545415{col 37}{space 1}    2.01{col 46}{space 3}0.045{col 54}{space 4} .1479794{col 67}{space 3} 14.07996
+{txt}{space 8}3 5  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 8}5 1  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 8}5 2  {c |}{col 14}{res}{space 2} 22.76915{col 26}{space 2} 9.299171{col 37}{space 1}    2.45{col 46}{space 3}0.015{col 54}{space 4} 4.498252{col 67}{space 3} 41.04004
+{txt}{space 8}5 3  {c |}{col 14}{res}{space 2} 2.620063{col 26}{space 2} 3.232297{col 37}{space 1}    0.81{col 46}{space 3}0.418{col 54}{space 4}-3.730715{col 67}{space 3}  8.97084
+{txt}{space 8}5 4  {c |}{col 14}{res}{space 2}  7.20737{col 26}{space 2} 5.931747{col 37}{space 1}    1.22{col 46}{space 3}0.225{col 54}{space 4}-4.447253{col 67}{space 3} 18.86199
+{txt}{space 8}5 5  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 8}6 1  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 8}6 2  {c |}{col 14}{res}{space 2} 12.05852{col 26}{space 2} 4.728337{col 37}{space 1}    2.55{col 46}{space 3}0.011{col 54}{space 4} 2.768339{col 67}{space 3}  21.3487
+{txt}{space 8}6 3  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 8}6 4  {c |}{col 14}{res}{space 2} 5.576325{col 26}{space 2} 10.75097{col 37}{space 1}    0.52{col 46}{space 3}0.604{col 54}{space 4}-15.54705{col 67}{space 3}  26.6997
+{txt}{space 8}6 5  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 8}7 1  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (omitted)
+{space 8}7 2  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (omitted)
+{space 8}7 3  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (omitted)
+{space 8}7 4  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 8}7 5  {c |}{col 14}{res}{space 2}        0{col 26}{txt}  (empty)
+{space 12} {c |}
+{space 7}_cons {c |}{col 14}{res}{space 2} 38.46829{col 26}{space 2} 11.40572{col 37}{space 1}    3.37{col 46}{space 3}0.001{col 54}{space 4} 16.05848{col 67}{space 3}  60.8781
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. 
+. tab percmin
+
+    {txt}Percent {c |}
+minority in {c |}
+     school {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}         75       14.45       14.45
+{txt}          1 {c |}{res}        149       28.71       43.16
+{txt}          2 {c |}{res}         36        6.94       50.10
+{txt}          3 {c |}{res}        158       30.44       80.54
+{txt}          5 {c |}{res}         42        8.09       88.63
+{txt}          6 {c |}{res}         20        3.85       92.49
+{txt}          7 {c |}{res}         39        7.51      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}        519      100.00
+
+{com}. codebook permin
+{err}variable {bf}permin{sf} not found
+{txt}{search r(111), local:r(111);}
+
+{com}. codebook percmin
+
+{txt}{hline}
+{res}percmin{right:Percent minority in school}
+{txt}{hline}
+
+{col 19}type:  numeric ({res}float{txt})
+
+{col 18}range:  [{res}0{txt},{res}7{txt}]{col 55}units:  {res}1
+{col 10}{txt}unique values:  {res}7{col 51}{txt}missing .:  {res}0{txt}/{res}519
+
+{txt}{col 13}tabulation:  Freq.  Value
+{col 21}{res}        75{col 33}0
+{col 21}       149{col 33}1
+{col 21}        36{col 33}2
+{col 21}       158{col 33}3
+{col 21}        42{col 33}5
+{col 21}        20{col 33}6
+{col 21}        39{col 33}7
+
+{com}. graph box ses
+{res}
+{com}. graph box math
+{res}
+{com}. stem math
+
+{txt}Stem-and-leaf plot for math (Math score)
+
+{res}  3*{txt} {c |} {res}00111
+  3t{txt} {c |} {res}2233333
+  3f{txt} {c |} {res}444444555555555
+  3s{txt} {c |} {res}66666666667777777777777
+  3.{txt} {c |} {res}888888899999999999
+  4*{txt} {c |} {res}00000000000000111111111111111111111111
+  4t{txt} {c |} {res}222222222222222222222233333333333333333333333
+  4f{txt} {c |} {res}44444444444444444444555555555
+  4s{txt} {c |} {res}66666666666677777777777777777
+  4.{txt} {c |} {res}88888888888888888889999999999999999
+  5*{txt} {c |} {res}0000000000000001111111
+  5t{txt} {c |} {res}22222233333333333333333
+  5f{txt} {c |} {res}444444444444444455555
+  5s{txt} {c |} {res}666666666666666667777777777
+  5.{txt} {c |} {res}888888888888888888899999
+  6*{txt} {c |} {res}0000000000000000000111111111
+  6t{txt} {c |} {res}2222222222222222222233333333333333333
+  6f{txt} {c |} {res}4444444444444445555555555555555
+  6s{txt} {c |} {res}66777777777777777777777
+  6.{txt} {c |} {res}888888888889999999999999
+  7*{txt} {c |} {res}000000000111111
+
+{com}. countif math==64
+{err}command {bf}countif{sf} is unrecognized
+{txt}{search r(199), local:r(199);}
+
+{com}. count if math>64
+  {res}78
+
+{com}. tab math
+
+ {txt}Math score {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+         30 {c |}{res}          2        0.39        0.39
+{txt}         31 {c |}{res}          3        0.58        0.96
+{txt}         32 {c |}{res}          2        0.39        1.35
+{txt}         33 {c |}{res}          5        0.96        2.31
+{txt}         34 {c |}{res}          6        1.16        3.47
+{txt}         35 {c |}{res}          9        1.73        5.20
+{txt}         36 {c |}{res}         10        1.93        7.13
+{txt}         37 {c |}{res}         13        2.50        9.63
+{txt}         38 {c |}{res}          7        1.35       10.98
+{txt}         39 {c |}{res}         11        2.12       13.10
+{txt}         40 {c |}{res}         14        2.70       15.80
+{txt}         41 {c |}{res}         24        4.62       20.42
+{txt}         42 {c |}{res}         22        4.24       24.66
+{txt}         43 {c |}{res}         23        4.43       29.09
+{txt}         44 {c |}{res}         20        3.85       32.95
+{txt}         45 {c |}{res}          9        1.73       34.68
+{txt}         46 {c |}{res}         12        2.31       36.99
+{txt}         47 {c |}{res}         17        3.28       40.27
+{txt}         48 {c |}{res}         19        3.66       43.93
+{txt}         49 {c |}{res}         16        3.08       47.01
+{txt}         50 {c |}{res}         15        2.89       49.90
+{txt}         51 {c |}{res}          7        1.35       51.25
+{txt}         52 {c |}{res}          6        1.16       52.41
+{txt}         53 {c |}{res}         17        3.28       55.68
+{txt}         54 {c |}{res}         16        3.08       58.77
+{txt}         55 {c |}{res}          5        0.96       59.73
+{txt}         56 {c |}{res}         17        3.28       63.01
+{txt}         57 {c |}{res}         10        1.93       64.93
+{txt}         58 {c |}{res}         19        3.66       68.59
+{txt}         59 {c |}{res}          5        0.96       69.56
+{txt}         60 {c |}{res}         19        3.66       73.22
+{txt}         61 {c |}{res}          9        1.73       74.95
+{txt}         62 {c |}{res}         20        3.85       78.81
+{txt}         63 {c |}{res}         17        3.28       82.08
+{txt}         64 {c |}{res}         15        2.89       84.97
+{txt}         65 {c |}{res}         16        3.08       88.05
+{txt}         66 {c |}{res}          2        0.39       88.44
+{txt}         67 {c |}{res}         21        4.05       92.49
+{txt}         68 {c |}{res}         11        2.12       94.61
+{txt}         69 {c |}{res}         13        2.50       97.11
+{txt}         70 {c |}{res}          9        1.73       98.84
+{txt}         71 {c |}{res}          6        1.16      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}        519      100.00
+
+{com}. sum math
+
+{txt}    Variable {c |}        Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 57}
+{space 8}math {c |}{res}        519    51.72254    10.70922         30         71
+
+{com}. count if math>64
+  {res}78
+
+{com}. count if math>51.722
+  {res}253
+
+{com}. count if math>62.4
+  {res}110
+
+{com}. sum math, detail
+
+                         {txt}Math score
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}       32             30
+{txt} 5%    {res}       35             30
+{txt}10%    {res}       38             31       {txt}Obs         {res}        519
+{txt}25%    {res}       43             31       {txt}Sum of Wgt. {res}        519
+
+{txt}50%    {res}       51                      {txt}Mean          {res} 51.72254
+                        {txt}Largest       Std. Dev.     {res} 10.70922
+{txt}75%    {res}       62             71
+{txt}90%    {res}       67             71       {txt}Variance      {res} 114.6873
+{txt}95%    {res}       69             71       {txt}Skewness      {res} .0555389
+{txt}99%    {res}       71             71       {txt}Kurtosis      {res} 1.843637
+
+{com}. list in 1/5
+
+     {txt}{c TLC}{hline 7}{c TT}{hline 7}{c TT}{hline 6}{c TT}{hline 10}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 8}{c TRC}
+  1. {c |} schid {c |} stuid {c |}  ses {c |}  meanses {c |} homework {c |} white {c |} parented {c |} public {c |}
+     {c |} {res} 6053 {txt}{c |} {res}    1 {txt}{c |} {res} .85 {txt}{c |} {res}.6997727 {txt}{c |} {res}       1 {txt}{c |} {res}    1 {txt}{c |} {res}       4 {txt}{c |} {res}     0 {txt}{c |}
+     {c LT}{hline 7}{c +}{hline 7}{c BT}{hline 1}{c TT}{hline 4}{c BT}{hline 1}{c TT}{hline 5}{c TT}{hline 2}{c BT}{hline 3}{c TT}{hline 6}{c BT}{hline 1}{c TT}{hline 5}{c BT}{c TT}{hline 9}{c +}{hline 8}{c RT}
+     {c |} ratio {c |} percmin {c |} math {c |} sex {c |} race {c |} sctype {c |} cstr {c |} scsize  {c |} urban  {c |}
+     {c |} {res}   18 {txt}{c |} {res}      3 {txt}{c |} {res}  50 {txt}{c |} {res}  2 {txt}{c |} {res}   4 {txt}{c |} {res}     4 {txt}{c |} {res}   3 {txt}{c |} {res}     3  {txt}{c |} {res}    1  {txt}{c |}
+     {c LT}{hline 7}{c BT}{hline 9}{c BT}{hline 6}{c BT}{hline 5}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 6}{c BT}{hline 9}{c BT}{hline 8}{c RT}
+     {c |}                                 region                                 {c |}
+     {c |}                                 {res}     2                                 {txt}{c |}
+     {c BLC}{hline 72}{c BRC}
+
+     {c TLC}{hline 7}{c TT}{hline 7}{c TT}{hline 6}{c TT}{hline 10}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 8}{c TRC}
+  2. {c |} schid {c |} stuid {c |}  ses {c |}  meanses {c |} homework {c |} white {c |} parented {c |} public {c |}
+     {c |} {res} 6053 {txt}{c |} {res}    2 {txt}{c |} {res} .43 {txt}{c |} {res}.6997727 {txt}{c |} {res}       1 {txt}{c |} {res}    1 {txt}{c |} {res}       3 {txt}{c |} {res}     0 {txt}{c |}
+     {c LT}{hline 7}{c +}{hline 7}{c BT}{hline 1}{c TT}{hline 4}{c BT}{hline 1}{c TT}{hline 5}{c TT}{hline 2}{c BT}{hline 3}{c TT}{hline 6}{c BT}{hline 1}{c TT}{hline 5}{c BT}{c TT}{hline 9}{c +}{hline 8}{c RT}
+     {c |} ratio {c |} percmin {c |} math {c |} sex {c |} race {c |} sctype {c |} cstr {c |} scsize  {c |} urban  {c |}
+     {c |} {res}   18 {txt}{c |} {res}      3 {txt}{c |} {res}  43 {txt}{c |} {res}  2 {txt}{c |} {res}   4 {txt}{c |} {res}     4 {txt}{c |} {res}   3 {txt}{c |} {res}     3  {txt}{c |} {res}    1  {txt}{c |}
+     {c LT}{hline 7}{c BT}{hline 9}{c BT}{hline 6}{c BT}{hline 5}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 6}{c BT}{hline 9}{c BT}{hline 8}{c RT}
+     {c |}                                 region                                 {c |}
+     {c |}                                 {res}     2                                 {txt}{c |}
+     {c BLC}{hline 72}{c BRC}
+
+     {c TLC}{hline 7}{c TT}{hline 7}{c TT}{hline 6}{c TT}{hline 10}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 8}{c TRC}
+  3. {c |} schid {c |} stuid {c |}  ses {c |}  meanses {c |} homework {c |} white {c |} parented {c |} public {c |}
+     {c |} {res} 6053 {txt}{c |} {res}    4 {txt}{c |} {res}-.59 {txt}{c |} {res}.6997727 {txt}{c |} {res}       3 {txt}{c |} {res}    0 {txt}{c |} {res}       3 {txt}{c |} {res}     0 {txt}{c |}
+     {c LT}{hline 7}{c +}{hline 7}{c BT}{hline 1}{c TT}{hline 4}{c BT}{hline 1}{c TT}{hline 5}{c TT}{hline 2}{c BT}{hline 3}{c TT}{hline 6}{c BT}{hline 1}{c TT}{hline 5}{c BT}{c TT}{hline 9}{c +}{hline 8}{c RT}
+     {c |} ratio {c |} percmin {c |} math {c |} sex {c |} race {c |} sctype {c |} cstr {c |} scsize  {c |} urban  {c |}
+     {c |} {res}   18 {txt}{c |} {res}      3 {txt}{c |} {res}  50 {txt}{c |} {res}  2 {txt}{c |} {res}   1 {txt}{c |} {res}     4 {txt}{c |} {res}   3 {txt}{c |} {res}     3  {txt}{c |} {res}    1  {txt}{c |}
+     {c LT}{hline 7}{c BT}{hline 9}{c BT}{hline 6}{c BT}{hline 5}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 6}{c BT}{hline 9}{c BT}{hline 8}{c RT}
+     {c |}                                 region                                 {c |}
+     {c |}                                 {res}     2                                 {txt}{c |}
+     {c BLC}{hline 72}{c BRC}
+
+     {c TLC}{hline 7}{c TT}{hline 7}{c TT}{hline 6}{c TT}{hline 10}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 8}{c TRC}
+  4. {c |} schid {c |} stuid {c |}  ses {c |}  meanses {c |} homework {c |} white {c |} parented {c |} public {c |}
+     {c |} {res} 6053 {txt}{c |} {res}   11 {txt}{c |} {res}1.02 {txt}{c |} {res}.6997727 {txt}{c |} {res}       1 {txt}{c |} {res}    1 {txt}{c |} {res}       5 {txt}{c |} {res}     0 {txt}{c |}
+     {c LT}{hline 7}{c +}{hline 7}{c BT}{hline 1}{c TT}{hline 4}{c BT}{hline 1}{c TT}{hline 5}{c TT}{hline 2}{c BT}{hline 3}{c TT}{hline 6}{c BT}{hline 1}{c TT}{hline 5}{c BT}{c TT}{hline 9}{c +}{hline 8}{c RT}
+     {c |} ratio {c |} percmin {c |} math {c |} sex {c |} race {c |} sctype {c |} cstr {c |} scsize  {c |} urban  {c |}
+     {c |} {res}   18 {txt}{c |} {res}      3 {txt}{c |} {res}  49 {txt}{c |} {res}  2 {txt}{c |} {res}   4 {txt}{c |} {res}     4 {txt}{c |} {res}   3 {txt}{c |} {res}     3  {txt}{c |} {res}    1  {txt}{c |}
+     {c LT}{hline 7}{c BT}{hline 9}{c BT}{hline 6}{c BT}{hline 5}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 6}{c BT}{hline 9}{c BT}{hline 8}{c RT}
+     {c |}                                 region                                 {c |}
+     {c |}                                 {res}     2                                 {txt}{c |}
+     {c BLC}{hline 72}{c BRC}
+
+     {c TLC}{hline 7}{c TT}{hline 7}{c TT}{hline 6}{c TT}{hline 10}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 8}{c TRC}
+  5. {c |} schid {c |} stuid {c |}  ses {c |}  meanses {c |} homework {c |} white {c |} parented {c |} public {c |}
+     {c |} {res} 6053 {txt}{c |} {res}   12 {txt}{c |} {res} .84 {txt}{c |} {res}.6997727 {txt}{c |} {res}       1 {txt}{c |} {res}    1 {txt}{c |} {res}       5 {txt}{c |} {res}     0 {txt}{c |}
+     {c LT}{hline 7}{c +}{hline 7}{c BT}{hline 1}{c TT}{hline 4}{c BT}{hline 1}{c TT}{hline 5}{c TT}{hline 2}{c BT}{hline 3}{c TT}{hline 6}{c BT}{hline 1}{c TT}{hline 5}{c BT}{c TT}{hline 9}{c +}{hline 8}{c RT}
+     {c |} ratio {c |} percmin {c |} math {c |} sex {c |} race {c |} sctype {c |} cstr {c |} scsize  {c |} urban  {c |}
+     {c |} {res}   18 {txt}{c |} {res}      3 {txt}{c |} {res}  62 {txt}{c |} {res}  1 {txt}{c |} {res}   4 {txt}{c |} {res}     4 {txt}{c |} {res}   3 {txt}{c |} {res}     3  {txt}{c |} {res}    1  {txt}{c |}
+     {c LT}{hline 7}{c BT}{hline 9}{c BT}{hline 6}{c BT}{hline 5}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 6}{c BT}{hline 9}{c BT}{hline 8}{c RT}
+     {c |}                                 region                                 {c |}
+     {c |}                                 {res}     2                                 {txt}{c |}
+     {c BLC}{hline 72}{c BRC}
+
+{com}. list ses public math in 1/10
+{txt}
+     {c TLC}{hline 6}{c -}{hline 8}{c -}{hline 6}{c TRC}
+     {c |} {res} ses   public   math {txt}{c |}
+     {c LT}{hline 6}{c -}{hline 8}{c -}{hline 6}{c RT}
+  1. {c |} {res} .85        0     50 {txt}{c |}
+  2. {c |} {res} .43        0     43 {txt}{c |}
+  3. {c |} {res}-.59        0     50 {txt}{c |}
+  4. {c |} {res}1.02        0     49 {txt}{c |}
+  5. {c |} {res} .84        0     62 {txt}{c |}
+     {c LT}{hline 6}{c -}{hline 8}{c -}{hline 6}{c RT}
+  6. {c |} {res}1.32        0     43 {txt}{c |}
+  7. {c |} {res}-.12        0     42 {txt}{c |}
+  8. {c |} {res} .98        0     68 {txt}{c |}
+  9. {c |} {res} .55        0     41 {txt}{c |}
+ 10. {c |} {res}1.63        0     62 {txt}{c |}
+     {c BLC}{hline 6}{c -}{hline 8}{c -}{hline 6}{c BRC}
+
+{com}. list ses public race math in 1/20
+{txt}
+     {c TLC}{hline 6}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c TRC}
+     {c |} {res} ses   public   race   math {txt}{c |}
+     {c LT}{hline 6}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c RT}
+  1. {c |} {res} .85        0      4     50 {txt}{c |}
+  2. {c |} {res} .43        0      4     43 {txt}{c |}
+  3. {c |} {res}-.59        0      1     50 {txt}{c |}
+  4. {c |} {res}1.02        0      4     49 {txt}{c |}
+  5. {c |} {res} .84        0      4     62 {txt}{c |}
+     {c LT}{hline 6}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c RT}
+  6. {c |} {res}1.32        0      4     43 {txt}{c |}
+  7. {c |} {res}-.12        0      4     42 {txt}{c |}
+  8. {c |} {res} .98        0      4     68 {txt}{c |}
+  9. {c |} {res} .55        0      3     41 {txt}{c |}
+ 10. {c |} {res}1.63        0      4     62 {txt}{c |}
+     {c LT}{hline 6}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c RT}
+ 11. {c |} {res}1.29        0      4     69 {txt}{c |}
+ 12. {c |} {res}1.02        0      4     60 {txt}{c |}
+ 13. {c |} {res}  .6        0      4     71 {txt}{c |}
+ 14. {c |} {res}1.23        0      4     56 {txt}{c |}
+ 15. {c |} {res} .82        0      3     47 {txt}{c |}
+     {c LT}{hline 6}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c RT}
+ 16. {c |} {res} .82        0      4     58 {txt}{c |}
+ 17. {c |} {res} .58        0      4     66 {txt}{c |}
+ 18. {c |} {res}1.66        0      1     41 {txt}{c |}
+ 19. {c |} {res}-.64        0      1     60 {txt}{c |}
+ 20. {c |} {res}1.48        0      4     69 {txt}{c |}
+     {c BLC}{hline 6}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c BRC}
+
+{com}. list ses public race math in 50/70
+{txt}
+     {c TLC}{hline 7}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c TRC}
+     {c |} {res}  ses   public   race   math {txt}{c |}
+     {c LT}{hline 7}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c RT}
+ 50. {c |} {res} -.44        0      4     39 {txt}{c |}
+ 51. {c |} {res} 1.23        0      4     67 {txt}{c |}
+ 52. {c |} {res}  .78        0      4     65 {txt}{c |}
+ 53. {c |} {res}  -.3        0      4     61 {txt}{c |}
+ 54. {c |} {res} -.27        0      4     42 {txt}{c |}
+     {c LT}{hline 7}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c RT}
+ 55. {c |} {res} -.49        0      4     67 {txt}{c |}
+ 56. {c |} {res} 1.16        0      4     67 {txt}{c |}
+ 57. {c |} {res}-1.07        0      4     46 {txt}{c |}
+ 58. {c |} {res} -.49        1      4     42 {txt}{c |}
+ 59. {c |} {res}  .71        1      4     56 {txt}{c |}
+     {c LT}{hline 7}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c RT}
+ 60. {c |} {res} -.14        1      4     40 {txt}{c |}
+ 61. {c |} {res} -.52        1      4     40 {txt}{c |}
+ 62. {c |} {res} -.35        1      2     41 {txt}{c |}
+ 63. {c |} {res} -.53        1      4     39 {txt}{c |}
+ 64. {c |} {res} -.48        1      4     48 {txt}{c |}
+     {c LT}{hline 7}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c RT}
+ 65. {c |} {res} -.04        1      4     42 {txt}{c |}
+ 66. {c |} {res} -.49        1      4     50 {txt}{c |}
+ 67. {c |} {res} -.34        1      4     59 {txt}{c |}
+ 68. {c |} {res} -.89        1      4     62 {txt}{c |}
+ 69. {c |} {res}  .25        1      4     42 {txt}{c |}
+     {c LT}{hline 7}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c RT}
+ 70. {c |} {res} -.17        1      5     53 {txt}{c |}
+     {c BLC}{hline 7}{c -}{hline 8}{c -}{hline 6}{c -}{hline 6}{c BRC}
+
+{com}. regress math ses public, beta
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}       519
+{txt}{hline 13}{c +}{hline 34}   F(2, 516)       = {res}    86.56
+{txt}       Model {c |} {res} 14923.9649         2  7461.98243   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 44484.0814       516    86.20946   {txt}R-squared       ={res}    0.2512
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.2483
+{txt}       Total {c |} {res} 59408.0462       518  114.687348   {txt}Root MSE        =   {res} 9.2849
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        math{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 67}        Beta
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}ses {c |}{col 14}{res}{space 2} 5.144264{col 26}{space 2} .5549883{col 37}{space 1}    9.27{col 46}{space 3}0.000{col 67}{space 3} .4231098
+{txt}{space 6}public {c |}{col 14}{res}{space 2}-2.690174{col 26}{space 2} 1.001647{col 37}{space 1}   -2.69{col 46}{space 3}0.007{col 67}{space 3}-.1225969
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 53.37222{col 26}{space 2} .7347965{col 37}{space 1}   72.64{col 46}{space 3}0.000{col 67}{space 3}        .
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. graph matrix ses homework ratio percmin math
+{res}
+{com}. graph matrix ses homework ratio percmin math, hal
+{err}option {bf:hal} not allowed
+{txt}{search r(198), local:r(198);}
+
+{com}. graph matrix ses homework ratio percmin math, half
+{res}
+{com}. pwcorr ses homework ratio percmin math, sig obs
+
+             {txt}{c |}      ses homework    ratio  percmin     math
+{hline 13}{c +}{hline 45}
+         ses {c |} {res}  1.0000 
+             {txt}{c |}
+             {c |}{res}      519
+             {txt}{c |}
+    homework {c |} {res}  0.3041   1.0000 
+             {txt}{c |}{res}   0.0000
+             {txt}{c |}{res}      519      519
+             {txt}{c |}
+       ratio {c |} {res} -0.2982  -0.1572   1.0000 
+             {txt}{c |}{res}   0.0000   0.0003
+             {txt}{c |}{res}      519      519      519
+             {txt}{c |}
+     percmin {c |} {res} -0.0535   0.0572  -0.2200   1.0000 
+             {txt}{c |}{res}   0.2238   0.1935   0.0000
+             {txt}{c |}{res}      519      519      519      519
+             {txt}{c |}
+        math {c |} {res}  0.4907   0.4332  -0.1856  -0.1398   1.0000 
+             {txt}{c |}{res}   0.0000   0.0000   0.0000   0.0014
+             {txt}{c |}{res}      519      519      519      519      519
+             {txt}{c |}
+
+{com}. reg ses homework ratio percmin math
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}       519
+{txt}{hline 13}{c +}{hline 34}   F(4, 514)       = {res}    53.67
+{txt}       Model {c |} {res} 118.396758         4  29.5991896   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 283.491201       514  .551539301   {txt}R-squared       ={res}    0.2946
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.2891
+{txt}       Total {c |} {res} 401.887959       518  .775845481   {txt}Root MSE        =   {res} .74266
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}         ses{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 4}homework {c |}{col 14}{res}{space 2} .0590569{col 26}{space 2} .0246514{col 37}{space 1}    2.40{col 46}{space 3}0.017{col 54}{space 4} .0106271{col 67}{space 3} .1074867
+{txt}{space 7}ratio {c |}{col 14}{res}{space 2}-.0392628{col 26}{space 2} .0069719{col 37}{space 1}   -5.63{col 46}{space 3}0.000{col 54}{space 4}-.0529596{col 67}{space 3} -.025566
+{txt}{space 5}percmin {c |}{col 14}{res}{space 2}-.0223474{col 26}{space 2} .0168295{col 37}{space 1}   -1.33{col 46}{space 3}0.185{col 54}{space 4}-.0554105{col 67}{space 3} .0107156
+{txt}{space 8}math {c |}{col 14}{res}{space 2} .0328608{col 26}{space 2} .0034946{col 37}{space 1}    9.40{col 46}{space 3}0.000{col 54}{space 4} .0259954{col 67}{space 3} .0397263
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}  -1.1035{col 26}{space 2} .2395906{col 37}{space 1}   -4.61{col 46}{space 3}0.000{col 54}{space 4}-1.574197{col 67}{space 3}-.6328023
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. reg math ses homework ratio percmin
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}       519
+{txt}{hline 13}{c +}{hline 34}   F(4, 514)       = {res}    69.61
+{txt}       Model {c |} {res} 20874.0939         4  5218.52347   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 38533.9524       514  74.9687789   {txt}R-squared       ={res}    0.3514
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.3463
+{txt}       Total {c |} {res} 59408.0462       518  114.687348   {txt}Root MSE        =   {res} 8.6585
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        math{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}ses {c |}{col 14}{res}{space 2} 4.466658{col 26}{space 2} .4750085{col 37}{space 1}    9.40{col 46}{space 3}0.000{col 54}{space 4} 3.533461{col 67}{space 3} 5.399855
+{txt}{space 4}homework {c |}{col 14}{res}{space 2} 2.315529{col 26}{space 2} .2703556{col 37}{space 1}    8.56{col 46}{space 3}0.000{col 54}{space 4} 1.784391{col 67}{space 3} 2.846667
+{txt}{space 7}ratio {c |}{col 14}{res}{space 2}-.1281324{col 26}{space 2} .0835623{col 37}{space 1}   -1.53{col 46}{space 3}0.126{col 54}{space 4}-.2922981{col 67}{space 3} .0360333
+{txt}{space 5}percmin {c |}{col 14}{res}{space 2}-.7962561{col 26}{space 2} .1933835{col 37}{space 1}   -4.12{col 46}{space 3}0.000{col 54}{space 4}-1.176175{col 67}{space 3}-.4163368
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 51.30264{col 26}{space 2}  1.73325{col 37}{space 1}   29.60{col 46}{space 3}0.000{col 54}{space 4} 47.89751{col 67}{space 3} 54.70776
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. reg math ses homework ratio percmin if public==0
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}       202
+{txt}{hline 13}{c +}{hline 34}   F(4, 197)       = {res}    31.66
+{txt}       Model {c |} {res} 8235.57319         4   2058.8933   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res}  12810.907       197  65.0299848   {txt}R-squared       ={res}    0.3913
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.3789
+{txt}       Total {c |} {res} 21046.4802       201  104.708857   {txt}Root MSE        =   {res} 8.0641
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        math{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}ses {c |}{col 14}{res}{space 2} 3.231064{col 26}{space 2} .9688845{col 37}{space 1}    3.33{col 46}{space 3}0.001{col 54}{space 4} 1.320347{col 67}{space 3}  5.14178
+{txt}{space 4}homework {c |}{col 14}{res}{space 2} 2.243123{col 26}{space 2}  .347691{col 37}{space 1}    6.45{col 46}{space 3}0.000{col 54}{space 4} 1.557448{col 67}{space 3} 2.928797
+{txt}{space 7}ratio {c |}{col 14}{res}{space 2}-.2574388{col 26}{space 2} .1252108{col 37}{space 1}   -2.06{col 46}{space 3}0.041{col 54}{space 4}-.5043644{col 67}{space 3}-.0105132
+{txt}{space 5}percmin {c |}{col 14}{res}{space 2}-2.056357{col 26}{space 2} .3763789{col 37}{space 1}   -5.46{col 46}{space 3}0.000{col 54}{space 4}-2.798606{col 67}{space 3}-1.314108
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 58.46597{col 26}{space 2} 3.350131{col 37}{space 1}   17.45{col 46}{space 3}0.000{col 54}{space 4} 51.85924{col 67}{space 3} 65.07269
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. reg math ses homework ratio percmin if public==1
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}       317
+{txt}{hline 13}{c +}{hline 34}   F(4, 312)       = {res}    21.63
+{txt}       Model {c |} {res} 6697.58266         4  1674.39567   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 24146.8716       312  77.3938192   {txt}R-squared       ={res}    0.2171
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.2071
+{txt}       Total {c |} {res} 30844.4543       316  97.6090325   {txt}Root MSE        =   {res} 8.7974
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        math{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}ses {c |}{col 14}{res}{space 2} 4.290004{col 26}{space 2}  .698921{col 37}{space 1}    6.14{col 46}{space 3}0.000{col 54}{space 4}  2.91481{col 67}{space 3} 5.665199
+{txt}{space 4}homework {c |}{col 14}{res}{space 2} 2.022115{col 26}{space 2} .4203177{col 37}{space 1}    4.81{col 46}{space 3}0.000{col 54}{space 4} 1.195099{col 67}{space 3} 2.849131
+{txt}{space 7}ratio {c |}{col 14}{res}{space 2}-.3313011{col 26}{space 2}  .140037{col 37}{space 1}   -2.37{col 46}{space 3}0.019{col 54}{space 4}-.6068374{col 67}{space 3}-.0557649
+{txt}{space 5}percmin {c |}{col 14}{res}{space 2}-.3759221{col 26}{space 2} .2311833{col 37}{space 1}   -1.63{col 46}{space 3}0.105{col 54}{space 4}-.8307976{col 67}{space 3} .0789533
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 53.60448{col 26}{space 2} 2.566404{col 37}{space 1}   20.89{col 46}{space 3}0.000{col 54}{space 4} 48.55484{col 67}{space 3} 58.65413
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. reg math public parented meanses ses homework
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}       519
+{txt}{hline 13}{c +}{hline 34}   F(5, 513)       = {res}    57.10
+{txt}       Model {c |} {res}  21240.767         5   4248.1534   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 38167.2793       513  74.4001545   {txt}R-squared       ={res}    0.3575
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.3513
+{txt}       Total {c |} {res} 59408.0462       518  114.687348   {txt}Root MSE        =   {res} 8.6256
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        math{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 6}public {c |}{col 14}{res}{space 2} 1.554921{col 26}{space 2} 1.254672{col 37}{space 1}    1.24{col 46}{space 3}0.216{col 54}{space 4}-.9100075{col 67}{space 3} 4.019849
+{txt}{space 4}parented {c |}{col 14}{res}{space 2}  1.78217{col 26}{space 2} .5959534{col 37}{space 1}    2.99{col 46}{space 3}0.003{col 54}{space 4} .6113602{col 67}{space 3} 2.952979
+{txt}{space 5}meanses {c |}{col 14}{res}{space 2} 3.637354{col 26}{space 2} 1.157316{col 37}{space 1}    3.14{col 46}{space 3}0.002{col 54}{space 4} 1.363692{col 67}{space 3} 5.911016
+{txt}{space 9}ses {c |}{col 14}{res}{space 2} .9323405{col 26}{space 2} 1.014078{col 37}{space 1}    0.92{col 46}{space 3}0.358{col 54}{space 4}-1.059917{col 67}{space 3} 2.924598
+{txt}{space 4}homework {c |}{col 14}{res}{space 2} 2.142168{col 26}{space 2} .2724447{col 37}{space 1}    7.86{col 46}{space 3}0.000{col 54}{space 4} 1.606923{col 67}{space 3} 2.677413
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 40.69461{col 26}{space 2} 2.300559{col 37}{space 1}   17.69{col 46}{space 3}0.000{col 54}{space 4} 36.17494{col 67}{space 3} 45.21429
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. {res}{com}sem (ses -> math, ) (public -> homework, ) (public -> math, ) (percmin -> homework, ) (percmin -> math, ) (race -> math, ) (homework -> math, ), standardized cov( ses*race public*percmin) nocapslatent
+{res}{txt}
+Endogenous variables
+
+{p 0 11 2}Observed:{space 2}{res}math homework{p_end}
+{txt}
+Exogenous variables
+
+{p 0 11 2}Observed:{space 2}{res}ses public percmin race{p_end}
+{txt}
+Fitting target model:
+
+Iteration 0:{space 3}log likelihood = {res:-5359.0514}  
+Iteration 1:{space 3}log likelihood = {res:-5359.0514}  
+
+Structural equation model{col 49}Number of obs{col 67}= {res}       519
+{col 1}{txt}Estimation method{col 20}= {res}ml
+{col 1}{txt}Log likelihood{col 20}= {res}-5359.0514
+
+{txt}{hline 19}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 20}{c |}{col 32}      OIM
+{col 1}      Standardized{col 20}{c |}      Coef.{col 32}   Std. Err.{col 44}      z{col 52}   P>|z|{col 60}     [95% Con{col 73}f. Interval]
+{hline 19}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}{res}Structural        {col 20}{txt}{c |}
+{space 2}{col 3}math <-         {col 20}{c |}
+{space 10}homework {c |}{col 20}{res}{space 2} .3177909{col 32}{space 2} .0374287{col 43}{space 1}    8.49{col 52}{space 3}0.000{col 60}{space 4}  .244432{col 73}{space 3} .3911498
+{txt}{space 15}ses {c |}{col 20}{res}{space 2} .3435821{col 32}{space 2} .0440163{col 43}{space 1}    7.81{col 52}{space 3}0.000{col 60}{space 4} .2573118{col 73}{space 3} .4298524
+{txt}{space 12}public {c |}{col 20}{res}{space 2}-.0839875{col 32}{space 2} .0435085{col 43}{space 1}   -1.93{col 52}{space 3}0.054{col 60}{space 4}-.1692626{col 73}{space 3} .0012875
+{txt}{space 11}percmin {c |}{col 20}{res}{space 2}-.1353402{col 32}{space 2} .0401435{col 43}{space 1}   -3.37{col 52}{space 3}0.001{col 60}{space 4}-.2140201{col 73}{space 3}-.0566603
+{txt}{space 14}race {c |}{col 20}{res}{space 2}   .02188{col 32}{space 2} .0412903{col 43}{space 1}    0.53{col 52}{space 3}0.596{col 60}{space 4}-.0590474{col 73}{space 3} .1028074
+{txt}{space 13}_cons {c |}{col 20}{res}{space 2} 4.664116{col 32}{space 2} .2685642{col 43}{space 1}   17.37{col 52}{space 3}0.000{col 60}{space 4}  4.13774{col 73}{space 3} 5.190492
+{space 2}{txt}{hline 17}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}{col 3}homework <-     {col 20}{c |}
+{space 12}public {c |}{col 20}{res}{space 2}-.2883624{col 32}{space 2} .0402127{col 43}{space 1}   -7.17{col 52}{space 3}0.000{col 60}{space 4}-.3671779{col 73}{space 3} -.209547
+{txt}{space 11}percmin {c |}{col 20}{res}{space 2} .0460768{col 32}{space 2}  .041949{col 43}{space 1}    1.10{col 52}{space 3}0.272{col 60}{space 4}-.0361416{col 73}{space 3} .1282952
+{txt}{space 13}_cons {c |}{col 20}{res}{space 2} 1.634249{col 32}{space 2}  .090657{col 43}{space 1}   18.03{col 52}{space 3}0.000{col 60}{space 4} 1.456564{col 73}{space 3} 1.811933
+{txt}{hline 19}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+          mean(ses){c |}{col 20}{res}{space 2}-.0014451{col 32}{space 2} .0438952{col 43}{space 1}   -0.03{col 52}{space 3}0.974{col 60}{space 4} -.087478{col 73}{space 3} .0845878
+{txt}       mean(public){c |}{col 20}{res}{space 2}  1.25272{col 32}{space 2} .0586399{col 43}{space 1}   21.36{col 52}{space 3}0.000{col 60}{space 4} 1.137788{col 73}{space 3} 1.367652
+{txt}      mean(percmin){c |}{col 20}{res}{space 2} 1.228845{col 32}{space 2} .0581512{col 43}{space 1}   21.13{col 52}{space 3}0.000{col 60}{space 4} 1.114871{col 73}{space 3} 1.342819
+{txt}         mean(race){c |}{col 20}{res}{space 2} 4.540443{col 32}{space 2} .1476066{col 43}{space 1}   30.76{col 52}{space 3}0.000{col 60}{space 4}  4.25114{col 73}{space 3} 4.829747
+{txt}{hline 19}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+        var(e.math){c |}{col 20}{res}{space 2} .6682486{col 32}{space 2} .0324167{col 60}{space 4} .6076398{col 73}{space 3} .7349027
+{txt}    var(e.homework){c |}{col 20}{res}{space 2} .9137021{col 32}{space 2} .0235641{col 60}{space 4} .8686651{col 73}{space 3} .9610741
+{txt}           var(ses){c |}{col 20}{res}{space 2}        1{col 32}{space 2}        .{col 60}{space 4}        .{col 73}{space 3}        .
+{txt}        var(public){c |}{col 20}{res}{space 2}        1{col 32}{space 2}        .{col 60}{space 4}        .{col 73}{space 3}        .
+{txt}       var(percmin){c |}{col 20}{res}{space 2}        1{col 32}{space 2}        .{col 60}{space 4}        .{col 73}{space 3}        .
+{txt}          var(race){c |}{col 20}{res}{space 2}        1{col 32}{space 2}        .{col 60}{space 4}        .{col 73}{space 3}        .
+{txt}{hline 19}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+    cov(ses,public){c |}{col 20}{res}{space 2} -.550965{col 32}{space 2} .0305702{col 43}{space 1}  -18.02{col 52}{space 3}0.000{col 60}{space 4}-.6108815{col 73}{space 3}-.4910484
+{txt}   cov(ses,percmin){c |}{col 20}{res}{space 2}-.0534908{col 32}{space 2} .0437695{col 43}{space 1}   -1.22{col 52}{space 3}0.222{col 60}{space 4}-.1392775{col 73}{space 3} .0322959
+{txt}      cov(ses,race){c |}{col 20}{res}{space 2} .2277766{col 32}{space 2} .0416178{col 43}{space 1}    5.47{col 52}{space 3}0.000{col 60}{space 4} .1462073{col 73}{space 3} .3093459
+{txt}cov(public,percmin){c |}{col 20}{res}{space 2}-.0384563{col 32}{space 2} .0438302{col 43}{space 1}   -0.88{col 52}{space 3}0.380{col 60}{space 4} -.124362{col 73}{space 3} .0474493
+{txt}   cov(public,race){c |}{col 20}{res}{space 2}-.0587831{col 32}{space 2} .0437435{col 43}{space 1}   -1.34{col 52}{space 3}0.179{col 60}{space 4}-.1445187{col 73}{space 3} .0269525
+{txt}  cov(percmin,race){c |}{col 20}{res}{space 2}-.4469104{col 32}{space 2}  .035128{col 43}{space 1}  -12.72{col 52}{space 3}0.000{col 60}{space 4}  -.51576{col 73}{space 3}-.3780607
+{txt}{hline 19}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+LR test of model vs. saturated: chi2({res:2})   = {res:    19.11}, Prob > chi2 = {res}0.0001
+{com}. {res}{com}
+. {res}{com}pwcorr public percmin, sig obs
+
+             {txt}{c |}   public  percmin
+{hline 13}{c +}{hline 18}
+      public {c |} {res}  1.0000 
+             {txt}{c |}
+             {c |}{res}      519
+             {txt}{c |}
+     percmin {c |} {res} -0.0385   1.0000 
+             {txt}{c |}{res}   0.3820
+             {txt}{c |}{res}      519      519
+             {txt}{c |}
+
+{com}. clear
+
+. log off
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}/Users/Nathan/Dropbox/01_Research/0_Data/Raw/test log.smcl
+  {txt}log type:  {res}smcl
+ {txt}paused on:  {res}26 Feb 2017, 05:00:02
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

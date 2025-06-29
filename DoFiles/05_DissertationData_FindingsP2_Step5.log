@@ -1,0 +1,43 @@
+---------------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Programs\05_DissertationData_FindingsP2_Step5.log
+  log type:  text
+ opened on:  19 Oct 2012, 16:27:56
+
+. 
+. ***--END OF NATHAN'S STANDARD DATA ANALYSIS BANNER FOR DISSERTATION STUDY--***
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. **--SAVING DATA SET TO ANALYSIS FOLDER--** 
+. 
+. *HOME
+. *save "/Users/Nathan/Dropbox/Nathan's Dissertation/Data/Analysis/02_DissertationData_Step2", replace
+. 
+. *WORK
+. save "C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Analysis\02_DissertationData_Step2", replace
+file C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Analysis\02_DissertationData_Step2.dta saved
+
+. 
+. log close
+      name:  <unnamed>
+       log:  C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Programs\05_DissertationData_FindingsP2_Step5.log
+  log type:  text
+ closed on:  19 Oct 2012, 16:27:56
+---------------------------------------------------------------------------------------------------------------------------------

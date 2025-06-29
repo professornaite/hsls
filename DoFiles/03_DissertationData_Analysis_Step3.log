@@ -1,0 +1,783 @@
+---------------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Programs\03_DissertationData_Analysis_Step3.log
+  log type:  text
+ opened on:  19 Oct 2012, 16:27:47
+
+. 
+. ***--END OF NATHAN'S STANDARD DATA ANALYSIS BANNER FOR DISSERTATION STUDY--***
+. 
+. 
+. ***********************************SURVEY INSTRUMENT VARIABLES ADDED DURING STEP 2
+. *PSYCHVARS(mtests, mtextbook, mskills, massignments, mlife, mcollege, mjob, mperson1, mperson2, menjoying, mwaste, mboring, mfa
+> vesubj, mnotfavesubj, menjoys, munderstand)
+. *FRIENDVARS(ftalkmath, ftalkscience, ftalkother, ftalkcollege, ftalkjob, ftalkproblems)
+. *SCHOOLVARS(ssafe sproud sadult swaste sgoodgrades)
+. *CLASSVARS(nohomework, nopenpaper, nobooks, classlate)
+. *PASTVARS(grade8 class8)
+. 
+. 
+. ********************************PSYCVARS
+. 
+. sum mtests mtextbook mskills massignments mlife mcollege mjob mperson1 mperson2 menjoying mwaste mboring mfavesubj mnotfavesubj
+>  menjoys munderstand
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+      mtests |      3728    2.006974    .7401656          1          4
+   mtextbook |      3728    2.270386    .7993576          1          4
+     mskills |      3728    1.999732    .7115513          1          4
+massignments |      3728    1.900483     .695356          1          4
+       mlife |      3728    1.985247     .809487          1          4
+-------------+--------------------------------------------------------
+    mcollege |      3728     1.50912     .607548          1          4
+        mjob |      3728    1.757242    .7720125          1          4
+    mperson1 |      3728    2.498391    .9404014          1          4
+    mperson2 |      3728    2.503219    .8926798          1          4
+   menjoying |      3728    2.189109    .8228814          1          4
+-------------+--------------------------------------------------------
+      mwaste |      3728    1.784603    .7724871          1          4
+     mboring |      3728    2.266363    .8978557          1          4
+   mfavesubj |      3728    .1687232    .3745575          0          1
+mnotfavesubj |      3728    .7585837    .4279995          0          1
+     menjoys |      3728    .1719421    .3773807          0          1
+-------------+--------------------------------------------------------
+ munderstand |      3728    3.384388     .712149          1          4
+
+. sum ftalkmath ftalkscience ftalkother ftalkcollege ftalkjob ftalkproblems
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+   ftalkmath |      3728    .2848712    .4514136          0          1
+ftalkscience |      3728    .2304185    .4211572          0          1
+  ftalkother |      3728    .3487124    .4766267          0          1
+ftalkcollege |      3728     .527897    .4992881          0          1
+    ftalkjob |      3728    .5482833      .49773          0          1
+-------------+--------------------------------------------------------
+ftalkprobl~s |      3728    .5879828    .4922642          0          1
+
+. sum ssafe sproud sadult swaste sgoodgrades
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+       ssafe |      3728    3.235247    .6483532          1          4
+      sproud |      3728    3.158798    .7495623          1          4
+      sadult |      3728     3.06867    .7948082          1          4
+      swaste |      3728    3.201985    .7554303          1          4
+ sgoodgrades |      3728     3.58074    .5734716          1          4
+
+. sum nohomework nopenpaper nobooks classlate
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+  nohomework |      3728    2.351395    .9010135          1          4
+  nopenpaper |      3728    1.846567    .9679927          1          4
+     nobooks |      3728    1.653702    .8297411          1          4
+   classlate |      3728    1.805526    .7960875          1          4
+
+. 
+. *MATH SELF-EFFICACY
+. local MSE "mtests mtextbook mskills massignments"
+
+. 
+. *MATH UTILITY
+. local MU "mlife mcollege mjob"
+
+. 
+. *MATH IDENTITY
+. local MID "mperson1 mperson2 munderstand"
+
+. 
+. *MATH INTEREST
+. local MINT "menjoying mwaste mboring mfavesubj mnotfavesubj menjoys"
+
+. 
+. sum `MSE' `MU' `MID' `MINT'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+      mtests |      3728    2.006974    .7401656          1          4
+   mtextbook |      3728    2.270386    .7993576          1          4
+     mskills |      3728    1.999732    .7115513          1          4
+massignments |      3728    1.900483     .695356          1          4
+       mlife |      3728    1.985247     .809487          1          4
+-------------+--------------------------------------------------------
+    mcollege |      3728     1.50912     .607548          1          4
+        mjob |      3728    1.757242    .7720125          1          4
+    mperson1 |      3728    2.498391    .9404014          1          4
+    mperson2 |      3728    2.503219    .8926798          1          4
+ munderstand |      3728    3.384388     .712149          1          4
+-------------+--------------------------------------------------------
+   menjoying |      3728    2.189109    .8228814          1          4
+      mwaste |      3728    1.784603    .7724871          1          4
+     mboring |      3728    2.266363    .8978557          1          4
+   mfavesubj |      3728    .1687232    .3745575          0          1
+mnotfavesubj |      3728    .7585837    .4279995          0          1
+-------------+--------------------------------------------------------
+     menjoys |      3728    .1719421    .3773807          0          1
+
+. 
+. **four factors were created: Math Self-Efficacy, Math Utility, Math Identity, Math Interest
+. factor `MSE' `MU' `MID' `MINT'
+(obs=3728)
+
+Factor analysis/correlation                        Number of obs    =     3728
+    Method: principal factors                      Retained factors =        6
+    Rotation: (unrotated)                          Number of params =       81
+
+    --------------------------------------------------------------------------
+         Factor  |   Eigenvalue   Difference        Proportion   Cumulative
+    -------------+------------------------------------------------------------
+        Factor1  |      5.42016      4.22431            0.7711       0.7711
+        Factor2  |      1.19585      0.39036            0.1701       0.9412
+        Factor3  |      0.80549      0.23387            0.1146       1.0558
+        Factor4  |      0.57161      0.46521            0.0813       1.1372
+        Factor5  |      0.10640      0.06111            0.0151       1.1523
+        Factor6  |      0.04529      0.05860            0.0064       1.1587
+        Factor7  |     -0.01330      0.02892           -0.0019       1.1569
+        Factor8  |     -0.04222      0.02305           -0.0060       1.1508
+        Factor9  |     -0.06527      0.02382           -0.0093       1.1416
+       Factor10  |     -0.08909      0.02889           -0.0127       1.1289
+       Factor11  |     -0.11798      0.00789           -0.0168       1.1121
+       Factor12  |     -0.12587      0.01018           -0.0179       1.0942
+       Factor13  |     -0.13605      0.02491           -0.0194       1.0748
+       Factor14  |     -0.16096      0.01330           -0.0229       1.0519
+       Factor15  |     -0.17425      0.01658           -0.0248       1.0271
+       Factor16  |     -0.19083            .           -0.0271       1.0000
+    --------------------------------------------------------------------------
+    LR test: independent vs. saturated: chi2(120) = 2.5e+04 Prob>chi2 = 0.0000
+
+Factor loadings (pattern matrix) and unique variances
+
+    -----------------------------------------------------------------------------------------
+        Variable |  Factor1   Factor2   Factor3   Factor4   Factor5   Factor6 |   Uniqueness 
+    -------------+------------------------------------------------------------+--------------
+          mtests |   0.7516   -0.1468    0.2758    0.1377   -0.0192   -0.0292 |      0.3172  
+       mtextbook |   0.6903   -0.1620    0.2555    0.0544   -0.0527   -0.0101 |      0.4261  
+         mskills |   0.7100   -0.1213    0.3004    0.1043   -0.0228    0.0503 |      0.3770  
+    massignments |   0.7403   -0.1089    0.3193    0.1443   -0.0097    0.0179 |      0.3169  
+           mlife |   0.4034    0.4835    0.0945   -0.1185   -0.0541   -0.0599 |      0.5741  
+        mcollege |   0.4251    0.5092    0.1322   -0.1700    0.0499    0.0278 |      0.5104  
+            mjob |   0.4438    0.5388    0.1135   -0.2420    0.0125   -0.0222 |      0.4406  
+        mperson1 |   0.7181   -0.2425   -0.1985   -0.3252    0.0024    0.0182 |      0.2800  
+        mperson2 |   0.6316   -0.2252   -0.1691   -0.3033    0.0774    0.0943 |      0.4149  
+     munderstand |  -0.5874    0.2031    0.0071    0.0168   -0.1447    0.0402 |      0.5907  
+       menjoying |   0.6802    0.1104   -0.2721    0.2091   -0.0020   -0.0234 |      0.4069  
+          mwaste |   0.4756    0.3029   -0.2275    0.2642    0.0548    0.0707 |      0.5526  
+         mboring |   0.5009    0.2067   -0.3462    0.2991   -0.0031    0.0215 |      0.4966  
+       mfavesubj |  -0.3937    0.0661    0.2341    0.0646    0.1547    0.0462 |      0.7556  
+    mnotfavesubj |  -0.5090    0.1691    0.1831    0.0156   -0.0947    0.1308 |      0.6525  
+         menjoys |  -0.4154    0.0880    0.1748    0.1053    0.1850   -0.0230 |      0.7433  
+    -----------------------------------------------------------------------------------------
+
+. 
+. **initial factor analysis revealed two primary factors (math self efficacy and mathematics identity)
+. factor `MSE' `MU' `MID' `MINT', ipf factor (2)
+(obs=3728)
+
+Factor analysis/correlation                        Number of obs    =     3728
+    Method: iterated principal factors             Retained factors =        2
+    Rotation: (unrotated)                          Number of params =       31
+
+    --------------------------------------------------------------------------
+         Factor  |   Eigenvalue   Difference        Proportion   Cumulative
+    -------------+------------------------------------------------------------
+        Factor1  |      5.38280      4.14169            0.8126       0.8126
+        Factor2  |      1.24111      0.49588            0.1874       1.0000
+        Factor3  |      0.74523      0.23295            0.1125       1.1125
+        Factor4  |      0.51228      0.40816            0.0773       1.1899
+        Factor5  |      0.10413      0.06538            0.0157       1.2056
+        Factor6  |      0.03875      0.06787            0.0058       1.2114
+        Factor7  |     -0.02912      0.03259           -0.0044       1.2070
+        Factor8  |     -0.06171      0.01584           -0.0093       1.1977
+        Factor9  |     -0.07755      0.02029           -0.0117       1.1860
+       Factor10  |     -0.09784      0.01634           -0.0148       1.1712
+       Factor11  |     -0.11418      0.01507           -0.0172       1.1540
+       Factor12  |     -0.12925      0.05200           -0.0195       1.1345
+       Factor13  |     -0.18124      0.00363           -0.0274       1.1071
+       Factor14  |     -0.18488      0.05414           -0.0279       1.0792
+       Factor15  |     -0.23901      0.04662           -0.0361       1.0431
+       Factor16  |     -0.28563            .           -0.0431       1.0000
+    --------------------------------------------------------------------------
+    LR test: independent vs. saturated: chi2(120) = 2.5e+04 Prob>chi2 = 0.0000
+
+Factor loadings (pattern matrix) and unique variances
+
+    -------------------------------------------------
+        Variable |  Factor1   Factor2 |   Uniqueness 
+    -------------+--------------------+--------------
+          mtests |   0.7484   -0.1435 |      0.4193  
+       mtextbook |   0.6895   -0.1551 |      0.5005  
+         mskills |   0.7054   -0.1146 |      0.4893  
+    massignments |   0.7331   -0.1032 |      0.4520  
+           mlife |   0.4132    0.5134 |      0.5657  
+        mcollege |   0.4354    0.5437 |      0.5149  
+            mjob |   0.4562    0.5866 |      0.4478  
+        mperson1 |   0.7108   -0.2259 |      0.4437  
+        mperson2 |   0.6219   -0.2050 |      0.5713  
+     munderstand |  -0.5927    0.2125 |      0.6036  
+       menjoying |   0.6756    0.0675 |      0.5390  
+          mwaste |   0.4698    0.2441 |      0.7197  
+         mboring |   0.4887    0.1409 |      0.7413  
+       mfavesubj |  -0.3919    0.0769 |      0.8405  
+    mnotfavesubj |  -0.5093    0.1805 |      0.7081  
+         menjoys |  -0.4144    0.0933 |      0.8195  
+    -------------------------------------------------
+
+. rotate, varimax horst blanks(.3)
+
+Factor analysis/correlation                        Number of obs    =     3728
+    Method: iterated principal factors             Retained factors =        2
+    Rotation: orthogonal varimax (Kaiser on)       Number of params =       31
+
+    --------------------------------------------------------------------------
+         Factor  |     Variance   Difference        Proportion   Cumulative
+    -------------+------------------------------------------------------------
+        Factor1  |      4.42812      2.23234            0.6685       0.6685
+        Factor2  |      2.19578            .            0.3315       1.0000
+    --------------------------------------------------------------------------
+    LR test: independent vs. saturated: chi2(120) = 2.5e+04 Prob>chi2 = 0.0000
+
+Rotated factor loadings (pattern matrix) and unique variances
+
+    -------------------------------------------------
+        Variable |  Factor1   Factor2 |   Uniqueness 
+    -------------+--------------------+--------------
+          mtests |   0.7254           |      0.4193  
+       mtextbook |   0.6793           |      0.5005  
+         mskills |   0.6738           |      0.4893  
+    massignments |   0.6926           |      0.4520  
+           mlife |             0.6488 |      0.5657  
+        mcollege |             0.6859 |      0.5149  
+            mjob |             0.7336 |      0.4478  
+        mperson1 |   0.7320           |      0.4437  
+        mperson2 |   0.6439           |      0.5713  
+     munderstand |  -0.6220           |      0.6036  
+       menjoying |   0.5602    0.3836 |      0.5390  
+          mwaste |             0.4397 |      0.7197  
+         mboring |   0.3610    0.3582 |      0.7413  
+       mfavesubj |  -0.3807           |      0.8405  
+    mnotfavesubj |  -0.5334           |      0.7081  
+         menjoys |  -0.4083           |      0.8195  
+    -------------------------------------------------
+    (blanks represent abs(loading)<.3)
+
+Factor rotation matrix
+
+    --------------------------------
+                 | Factor1  Factor2 
+    -------------+------------------
+         Factor1 |  0.8772   0.4801 
+         Factor2 | -0.4801   0.8772 
+    --------------------------------
+
+. 
+. **FACTOR ANALYSIS AFTER DROPPING ITEMS THAT DO NOT LOAD >.3
+. **and dropping items that were above >.3 in last analysis and <.4 in this analysis. 
+. 
+. **factor analyzes 11 variables using iterated principal factor analysis
+. factor mtests mtextbook mskills massignments mlife mcollege mjob mperson1 mperson2 munderstand mwaste mboring, ipf
+(obs=3728)
+
+Factor analysis/correlation                        Number of obs    =     3728
+    Method: iterated principal factors             Retained factors =       11
+    Rotation: (unrotated)                          Number of params =       66
+
+    --------------------------------------------------------------------------
+         Factor  |   Eigenvalue   Difference        Proportion   Cumulative
+    -------------+------------------------------------------------------------
+        Factor1  |      4.56053      3.24264            0.6016       0.6016
+        Factor2  |      1.31789      0.60249            0.1738       0.7754
+        Factor3  |      0.71539      0.06507            0.0944       0.8697
+        Factor4  |      0.65032      0.50951            0.0858       0.9555
+        Factor5  |      0.14081      0.05835            0.0186       0.9741
+        Factor6  |      0.08246      0.01528            0.0109       0.9850
+        Factor7  |      0.06718      0.04310            0.0089       0.9938
+        Factor8  |      0.02408      0.01141            0.0032       0.9970
+        Factor9  |      0.01267      0.00371            0.0017       0.9987
+       Factor10  |      0.00896      0.00767            0.0012       0.9999
+       Factor11  |      0.00128      0.00157            0.0002       1.0000
+       Factor12  |     -0.00029            .           -0.0000       1.0000
+    --------------------------------------------------------------------------
+    LR test: independent vs. saturated:  chi2(66) = 1.9e+04 Prob>chi2 = 0.0000
+
+Factor loadings (pattern matrix) and unique variances
+
+    ----------------------------------------------------------------------------------------------------------------------------
+        Variable |  Factor1   Factor2   Factor3   Factor4   Factor5   Factor6   Factor7   Factor8   Factor9  Factor10  Factor11 
+    -------------+--------------------------------------------------------------------------------------------------------------
+          mtests |   0.7800   -0.2034   -0.2482    0.0460    0.0992    0.1231   -0.0795    0.0639    0.0305   -0.0095    0.0053 
+       mtextbook |   0.7171   -0.2083   -0.1929   -0.0257    0.1176   -0.1717   -0.0474    0.0192   -0.0006    0.0413    0.0014 
+         mskills |   0.7464   -0.1741   -0.2546    0.0215   -0.1121   -0.1171    0.1286    0.0038   -0.0001   -0.0342   -0.0024 
+    massignments |   0.7787   -0.1683   -0.2941    0.0476   -0.0758    0.1409    0.0585   -0.0680   -0.0113    0.0243    0.0007 
+           mlife |   0.4276    0.4998   -0.0670   -0.1199    0.1938    0.0364    0.0653    0.0234   -0.0348   -0.0268   -0.0140 
+        mcollege |   0.4682    0.5382   -0.0407   -0.1691   -0.1927   -0.0047   -0.0483    0.0574   -0.0127   -0.0095    0.0136 
+            mjob |   0.4885    0.5980   -0.0053   -0.2631    0.0267   -0.0265   -0.0303   -0.0743    0.0410    0.0193   -0.0004 
+        mperson1 |   0.6947   -0.2289    0.4232   -0.2029    0.0489    0.0182    0.0242   -0.0074   -0.0604    0.0124    0.0124 
+        mperson2 |   0.6268   -0.2270    0.4453   -0.1940   -0.0454    0.0231    0.0551    0.0313    0.0594    0.0012   -0.0103 
+     munderstand |  -0.5777    0.2057   -0.0943   -0.0216    0.0573    0.0248    0.1638    0.0492    0.0205    0.0413    0.0125 
+          mwaste |   0.4652    0.3050    0.1598    0.4726   -0.0845    0.0071   -0.0092    0.0325   -0.0183    0.0394   -0.0139 
+         mboring |   0.4562    0.1958    0.2176    0.4796    0.0926   -0.0257    0.0251   -0.0335    0.0249   -0.0284    0.0161 
+    ----------------------------------------------------------------------------------------------------------------------------
+
+    ----------------------------
+        Variable |   Uniqueness 
+    -------------+--------------
+          mtests |      0.2500  
+       mtextbook |      0.3570  
+         mskills |      0.3034  
+    massignments |      0.2421  
+           mlife |      0.5027  
+        mcollege |      0.4177  
+            mjob |      0.3246  
+        mperson1 |      0.2374  
+        mperson2 |      0.3094  
+     munderstand |      0.5792  
+          mwaste |      0.4313  
+         mboring |      0.4636  
+    ----------------------------
+
+. 
+. **graphs the eigenvalues by factor number
+. greigen
+
+. 
+. **decision was made to retain two common factors
+. factor  mtests mtextbook mskills massignments mlife mcollege mjob mperson1 mperson2 munderstand mwaste mboring, ipf factor (2)
+(obs=3728)
+
+Factor analysis/correlation                        Number of obs    =     3728
+    Method: iterated principal factors             Retained factors =        2
+    Rotation: (unrotated)                          Number of params =       23
+
+    --------------------------------------------------------------------------
+         Factor  |   Eigenvalue   Difference        Proportion   Cumulative
+    -------------+------------------------------------------------------------
+        Factor1  |      4.40507      3.19632            0.7847       0.7847
+        Factor2  |      1.20875      0.72496            0.2153       1.0000
+        Factor3  |      0.48379      0.12358            0.0862       1.0862
+        Factor4  |      0.36021      0.31167            0.0642       1.1503
+        Factor5  |      0.04854      0.07019            0.0086       1.1590
+        Factor6  |     -0.02165      0.00258           -0.0039       1.1551
+        Factor7  |     -0.02424      0.03852           -0.0043       1.1508
+        Factor8  |     -0.06275      0.00517           -0.0112       1.1396
+        Factor9  |     -0.06792      0.04278           -0.0121       1.1275
+       Factor10  |     -0.11071      0.18040           -0.0197       1.1078
+       Factor11  |     -0.29110      0.02309           -0.0519       1.0560
+       Factor12  |     -0.31419            .           -0.0560       1.0000
+    --------------------------------------------------------------------------
+    LR test: independent vs. saturated:  chi2(66) = 1.9e+04 Prob>chi2 = 0.0000
+
+Factor loadings (pattern matrix) and unique variances
+
+    -------------------------------------------------
+        Variable |  Factor1   Factor2 |   Uniqueness 
+    -------------+--------------------+--------------
+          mtests |   0.7765   -0.2060 |      0.3546  
+       mtextbook |   0.7168   -0.2079 |      0.4430  
+         mskills |   0.7411   -0.1747 |      0.4202  
+    massignments |   0.7701   -0.1690 |      0.3784  
+           mlife |   0.4306    0.4984 |      0.5662  
+        mcollege |   0.4699    0.5328 |      0.4953  
+            mjob |   0.4906    0.5999 |      0.3994  
+        mperson1 |   0.6590   -0.1769 |      0.5344  
+        mperson2 |   0.5924   -0.1739 |      0.6188  
+     munderstand |  -0.5816    0.2121 |      0.6168  
+          mwaste |   0.4383    0.2198 |      0.7596  
+         mboring |   0.4284    0.1307 |      0.7994  
+    -------------------------------------------------
+
+. 
+. **drops factor loadings that are not at least three -- not orthogonal outputs
+. rotate, varimax horst blanks(.3)
+
+Factor analysis/correlation                        Number of obs    =     3728
+    Method: iterated principal factors             Retained factors =        2
+    Rotation: orthogonal varimax (Kaiser on)       Number of params =       23
+
+    --------------------------------------------------------------------------
+         Factor  |     Variance   Difference        Proportion   Cumulative
+    -------------+------------------------------------------------------------
+        Factor1  |      3.60542      1.59701            0.6422       0.6422
+        Factor2  |      2.00841            .            0.3578       1.0000
+    --------------------------------------------------------------------------
+    LR test: independent vs. saturated:  chi2(66) = 1.9e+04 Prob>chi2 = 0.0000
+
+Rotated factor loadings (pattern matrix) and unique variances
+
+    -------------------------------------------------
+        Variable |  Factor1   Factor2 |   Uniqueness 
+    -------------+--------------------+--------------
+          mtests |   0.7755           |      0.3546  
+       mtextbook |   0.7247           |      0.4430  
+         mskills |   0.7291           |      0.4202  
+    massignments |   0.7513           |      0.3784  
+           mlife |             0.6469 |      0.5662  
+        mcollege |             0.6964 |      0.4953  
+            mjob |             0.7649 |      0.3994  
+        mperson1 |   0.6591           |      0.5344  
+        mperson2 |   0.6000           |      0.6188  
+     munderstand |  -0.6097           |      0.6168  
+          mwaste |             0.4096 |      0.7596  
+         mboring |   0.3056    0.3274 |      0.7994  
+    -------------------------------------------------
+    (blanks represent abs(loading)<.3)
+
+Factor rotation matrix
+
+    --------------------------------
+                 | Factor1  Factor2 
+    -------------+------------------
+         Factor1 |  0.8659   0.5002 
+         Factor2 | -0.5002   0.8659 
+    --------------------------------
+
+. 
+. **produces factor scores for each of the three factors using Bartlett's algorithm
+. *predict bartlett /* this is not working for some reason */
+. 
+. **OVERALL TWO FACTORS WERE RETAINED
+. **factor 1: mathematics self-efficacy -- mtests mtextbook mskills massignments (mperson1 mperson2)
+. **factor 2: mathematics identity -- mlife mcollege mjob (mperson1 mperson2) munderstand mwaste mboring
+. *Note on Math identity (from Anderson 2007, math educator): In this way, our identity—who we are—is formed in relationships wit
+> h others, extending from the past and stretching into the future.
+. 
+. 
+. **CREATING NEW VAR LISTS FOR FINAL FACTOR ANALYSIS ON MATH SELF EFFICACY AND MATH IDENTITY
+. 
+. local mse "mtests mtextbook mskills massignments mperson1 mperson2"
+
+. local mid "mlife mcollege mjob mperson1 mperson2 munderstand mwaste mboring"
+
+. 
+. factor `mse' `mid', ipf
+(obs=3728)
+(collinear variables specified)
+
+Factor analysis/correlation                        Number of obs    =     3728
+    Method: iterated principal factors             Retained factors =       13
+    Rotation: (unrotated)                          Number of params =       91
+
+    Beware: solution is a Heywood case
+            (i.e., invalid or boundary values of uniqueness)
+
+    --------------------------------------------------------------------------
+         Factor  |   Eigenvalue   Difference        Proportion   Cumulative
+    -------------+------------------------------------------------------------
+        Factor1  |      5.78315      4.13091            0.5722       0.5722
+        Factor2  |      1.65224      0.53278            0.1635       0.7356
+        Factor3  |      1.11946      0.45719            0.1108       0.8464
+        Factor4  |      0.66226      0.09346            0.0655       0.9119
+        Factor5  |      0.56881      0.43560            0.0563       0.9682
+        Factor6  |      0.13321      0.04845            0.0132       0.9813
+        Factor7  |      0.08476      0.01513            0.0084       0.9897
+        Factor8  |      0.06963      0.04552            0.0069       0.9966
+        Factor9  |      0.02411      0.01595            0.0024       0.9990
+       Factor10  |      0.00816      0.00639            0.0008       0.9998
+       Factor11  |      0.00178      0.00138            0.0002       1.0000
+       Factor12  |      0.00040      0.00036            0.0000       1.0000
+       Factor13  |      0.00004      0.00032            0.0000       1.0000
+       Factor14  |     -0.00028            .           -0.0000       1.0000
+    --------------------------------------------------------------------------
+    LR test: independent vs. saturated:  chi2(91) =       . Prob>chi2 =      .
+
+Factor loadings (pattern matrix) and unique variances
+
+    ----------------------------------------------------------------------------------------------------------------------------
+        Variable |  Factor1   Factor2   Factor3   Factor4   Factor5   Factor6   Factor7   Factor8   Factor9  Factor10  Factor11 
+    -------------+--------------------------------------------------------------------------------------------------------------
+          mtests |   0.7259    0.1720   -0.3914   -0.0408    0.0321    0.0993    0.0934   -0.1125    0.0569   -0.0150    0.0158 
+       mtextbook |   0.6779    0.1150   -0.3392   -0.0870    0.0149    0.1133   -0.1761    0.0098    0.0294    0.0375    0.0009 
+         mskills |   0.6923    0.1808   -0.3631   -0.0637    0.0678   -0.1026   -0.0618    0.1629   -0.0022   -0.0301    0.0003 
+    massignments |   0.7158    0.2168   -0.3939   -0.0559    0.0595   -0.0705    0.1588    0.0162   -0.0644    0.0241   -0.0053 
+        mperson1 |   0.8350   -0.3520    0.1466   -0.0615   -0.3914   -0.0127    0.0165    0.0158    0.0053    0.0018    0.0011 
+        mperson2 |   0.7885   -0.4428    0.2413    0.0287    0.3504    0.0139    0.0102    0.0088    0.0034    0.0017    0.0003 
+           mlife |   0.3642    0.4690    0.2771   -0.1433   -0.0102    0.1925    0.0577    0.0505    0.0234   -0.0170   -0.0243 
+        mcollege |   0.4056    0.4865    0.3286   -0.1744    0.0491   -0.1916   -0.0157   -0.0370    0.0597   -0.0202    0.0051 
+            mjob |   0.4310    0.4976    0.4087   -0.2498    0.0155    0.0287   -0.0439   -0.0291   -0.0778    0.0218    0.0140 
+        mperson1 |   0.8350   -0.3520    0.1466   -0.0615   -0.3914   -0.0127    0.0165    0.0158    0.0053    0.0018    0.0011 
+        mperson2 |   0.7885   -0.4428    0.2412    0.0287    0.3504    0.0139    0.0102    0.0088    0.0034    0.0016    0.0003 
+     munderstand |  -0.5822    0.0463    0.1520   -0.0641    0.0127    0.0636    0.0952    0.1553    0.0456    0.0256    0.0211 
+          mwaste |   0.4108    0.3517    0.1404    0.4948   -0.0284   -0.0846    0.0143   -0.0002    0.0421    0.0442   -0.0081 
+         mboring |   0.4203    0.2445    0.1010    0.5238   -0.0614    0.0923   -0.0220    0.0239   -0.0420   -0.0354    0.0131 
+    ----------------------------------------------------------------------------------------------------------------------------
+
+    -------------------------------------------------
+        Variable | Factor12  Factor13 |   Uniqueness 
+    -------------+--------------------+--------------
+          mtests |  -0.0000    0.0000 |      0.2527  
+       mtextbook |   0.0000   -0.0000 |      0.3582  
+         mskills |  -0.0000    0.0000 |      0.3058  
+    massignments |   0.0000   -0.0000 |      0.2436  
+        mperson1 |   0.0141   -0.0000 |     -0.0004  
+        mperson2 |   0.0000   -0.0045 |     -0.0001  
+           mlife |  -0.0000   -0.0000 |      0.5056  
+        mcollege |   0.0000   -0.0000 |      0.4158  
+            mjob |   0.0000    0.0000 |      0.3266  
+        mperson1 |  -0.0141   -0.0000 |     -0.0004  
+        mperson2 |  -0.0000    0.0045 |     -0.0000  
+     munderstand |   0.0000    0.0000 |      0.5911  
+          mwaste |  -0.0000    0.0000 |      0.4311  
+         mboring |   0.0000   -0.0000 |      0.4624  
+    -------------------------------------------------
+
+. factor `mse' `mid', ipf factor (2)
+(obs=3728)
+(collinear variables specified)
+
+Factor analysis/correlation                        Number of obs    =     3728
+    Method: iterated principal factors             Retained factors =        2
+    Rotation: (unrotated)                          Number of params =       27
+
+    --------------------------------------------------------------------------
+         Factor  |   Eigenvalue   Difference        Proportion   Cumulative
+    -------------+------------------------------------------------------------
+        Factor1  |      5.56745      4.15375            0.7975       0.7975
+        Factor2  |      1.41370      0.51463            0.2025       1.0000
+        Factor3  |      0.89908      0.54165            0.1288       1.1288
+        Factor4  |      0.35743      0.02091            0.0512       1.1800
+        Factor5  |      0.33652      0.35862            0.0482       1.2282
+        Factor6  |     -0.02210      0.05181           -0.0032       1.2250
+        Factor7  |     -0.07392      0.04200           -0.0106       1.2144
+        Factor8  |     -0.11592      0.04546           -0.0166       1.1978
+        Factor9  |     -0.16138      0.03783           -0.0231       1.1747
+       Factor10  |     -0.19920      0.02201           -0.0285       1.1462
+       Factor11  |     -0.22121      0.01596           -0.0317       1.1145
+       Factor12  |     -0.23717      0.01303           -0.0340       1.0805
+       Factor13  |     -0.25020      0.06174           -0.0358       1.0447
+       Factor14  |     -0.31193            .           -0.0447       1.0000
+    --------------------------------------------------------------------------
+    LR test: independent vs. saturated:  chi2(91) =       . Prob>chi2 =      .
+
+Factor loadings (pattern matrix) and unique variances
+
+    -------------------------------------------------
+        Variable |  Factor1   Factor2 |   Uniqueness 
+    -------------+--------------------+--------------
+          mtests |   0.7139    0.1715 |      0.4609  
+       mtextbook |   0.6703    0.1194 |      0.5365  
+         mskills |   0.6822    0.1807 |      0.5019  
+    massignments |   0.7028    0.2125 |      0.4609  
+        mperson1 |   0.8184   -0.3301 |      0.2212  
+        mperson2 |   0.7704   -0.4114 |      0.2372  
+           mlife |   0.3601    0.4536 |      0.6646  
+        mcollege |   0.3965    0.4507 |      0.6397  
+            mjob |   0.4152    0.4381 |      0.6357  
+        mperson1 |   0.8184   -0.3301 |      0.2212  
+        mperson2 |   0.7704   -0.4114 |      0.2372  
+     munderstand |  -0.5872    0.0452 |      0.6531  
+          mwaste |   0.3945    0.3009 |      0.7538  
+         mboring |   0.4032    0.2059 |      0.7950  
+    -------------------------------------------------
+
+. 
+. 
+. 
+. 
+. 
+. 
+. ********************************FRIENDVARS
+. 
+. 
+. local FRIENDVARS "ftalkmath ftalkscience ftalkother ftalkcollege ftalkjob ftalkproblems"
+
+. sum `FRIENDVARS'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+   ftalkmath |      3728    .2848712    .4514136          0          1
+ftalkscience |      3728    .2304185    .4211572          0          1
+  ftalkother |      3728    .3487124    .4766267          0          1
+ftalkcollege |      3728     .527897    .4992881          0          1
+    ftalkjob |      3728    .5482833      .49773          0          1
+-------------+--------------------------------------------------------
+ftalkprobl~s |      3728    .5879828    .4922642          0          1
+
+. 
+. factor `FRIENDVARS', ipf
+(obs=3728)
+
+Factor analysis/correlation                        Number of obs    =     3728
+    Method: iterated principal factors             Retained factors =        5
+    Rotation: (unrotated)                          Number of params =       15
+
+    --------------------------------------------------------------------------
+         Factor  |   Eigenvalue   Difference        Proportion   Cumulative
+    -------------+------------------------------------------------------------
+        Factor1  |      2.49232      1.74494            0.7378       0.7378
+        Factor2  |      0.74739      0.67661            0.2212       0.9590
+        Factor3  |      0.07078      0.02052            0.0210       0.9800
+        Factor4  |      0.05025      0.03260            0.0149       0.9948
+        Factor5  |      0.01765      0.01785            0.0052       1.0001
+        Factor6  |     -0.00020            .           -0.0001       1.0000
+    --------------------------------------------------------------------------
+    LR test: independent vs. saturated:  chi2(15) = 6789.99 Prob>chi2 = 0.0000
+
+Factor loadings (pattern matrix) and unique variances
+
+    -------------------------------------------------------------------------------
+        Variable |  Factor1   Factor2   Factor3   Factor4   Factor5 |   Uniqueness 
+    -------------+--------------------------------------------------+--------------
+       ftalkmath |   0.7324   -0.3433   -0.0085    0.0589   -0.0908 |      0.3339  
+    ftalkscience |   0.7061   -0.4163   -0.0585    0.0563    0.0641 |      0.3174  
+      ftalkother |   0.6807   -0.1541    0.0828   -0.1511    0.0386 |      0.4817  
+    ftalkcollege |   0.6457    0.3924   -0.1190   -0.0944   -0.0400 |      0.4045  
+        ftalkjob |   0.6235    0.4714   -0.0383    0.1005    0.0443 |      0.3756  
+    ftalkprobl~s |   0.4340    0.2374    0.2116    0.0422   -0.0155 |      0.7085  
+    -------------------------------------------------------------------------------
+
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. ********************************SCHOOLVARS
+. 
+. 
+. local SCHOOLVARS "ssafe sproud sadult swaste sgoodgrades"
+
+. sum `SCHOOLVARS'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+       ssafe |      3728    3.235247    .6483532          1          4
+      sproud |      3728    3.158798    .7495623          1          4
+      sadult |      3728     3.06867    .7948082          1          4
+      swaste |      3728    3.201985    .7554303          1          4
+ sgoodgrades |      3728     3.58074    .5734716          1          4
+
+. 
+. factor `SCHOOLVARS', ipf
+(obs=3728)
+
+Factor analysis/correlation                        Number of obs    =     3728
+    Method: iterated principal factors             Retained factors =        4
+    Rotation: (unrotated)                          Number of params =       10
+
+    --------------------------------------------------------------------------
+         Factor  |   Eigenvalue   Difference        Proportion   Cumulative
+    -------------+------------------------------------------------------------
+        Factor1  |      1.73852      1.40683            0.8221       0.8221
+        Factor2  |      0.33169      0.30320            0.1568       0.9789
+        Factor3  |      0.02850      0.01226            0.0135       0.9924
+        Factor4  |      0.01624      0.01642            0.0077       1.0001
+        Factor5  |     -0.00018            .           -0.0001       1.0000
+    --------------------------------------------------------------------------
+    LR test: independent vs. saturated:  chi2(10) = 3183.81 Prob>chi2 = 0.0000
+
+Factor loadings (pattern matrix) and unique variances
+
+    ---------------------------------------------------------------------
+        Variable |  Factor1   Factor2   Factor3   Factor4 |   Uniqueness 
+    -------------+----------------------------------------+--------------
+           ssafe |   0.6362   -0.2170   -0.0678    0.0753 |      0.5379  
+          sproud |   0.7648   -0.1638   -0.0356   -0.0613 |      0.3832  
+          sadult |   0.5628   -0.1106    0.1362   -0.0151 |      0.6523  
+          swaste |   0.4610    0.3561   -0.0518   -0.0493 |      0.6555  
+     sgoodgrades |   0.4686    0.3445    0.0376    0.0644 |      0.6562  
+    ---------------------------------------------------------------------
+
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. ********************************CLASSVARS
+. 
+. 
+. local CLASSVARS "nohomework nopenpaper nobooks classlate"
+
+. sum `CLASSVARS'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+  nohomework |      3728    2.351395    .9010135          1          4
+  nopenpaper |      3728    1.846567    .9679927          1          4
+     nobooks |      3728    1.653702    .8297411          1          4
+   classlate |      3728    1.805526    .7960875          1          4
+
+. 
+. factor `CLASSVARS', ipf
+(obs=3728)
+
+Factor analysis/correlation                        Number of obs    =     3728
+    Method: iterated principal factors             Retained factors =        3
+    Rotation: (unrotated)                          Number of params =        6
+
+    --------------------------------------------------------------------------
+         Factor  |   Eigenvalue   Difference        Proportion   Cumulative
+    -------------+------------------------------------------------------------
+        Factor1  |      1.34742      1.19347            0.8497       0.8497
+        Factor2  |      0.15395      0.06933            0.0971       0.9467
+        Factor3  |      0.08462      0.08479            0.0534       1.0001
+        Factor4  |     -0.00017            .           -0.0001       1.0000
+    --------------------------------------------------------------------------
+    LR test: independent vs. saturated:  chi2(6)  = 1835.82 Prob>chi2 = 0.0000
+
+Factor loadings (pattern matrix) and unique variances
+
+    -----------------------------------------------------------
+        Variable |  Factor1   Factor2   Factor3 |   Uniqueness 
+    -------------+------------------------------+--------------
+      nohomework |   0.5882    0.1451   -0.1791 |      0.6009  
+      nopenpaper |   0.6669   -0.2141   -0.0803 |      0.5030  
+         nobooks |   0.6231   -0.0924    0.1926 |      0.5661  
+       classlate |   0.4104    0.2802    0.0949 |      0.7441  
+    -----------------------------------------------------------
+
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. **--SAVING DATA SET TO ANALYSIS FOLDER--** 
+. 
+. *HOME
+. *save "/Users/Nathan/Dropbox/Nathan's Dissertation/Data/Analysis/03_DissertationData_Step3", replace
+. 
+. *WORK
+. save "C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Analysis\03_DissertationData_Step3", replace
+file C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Analysis\03_DissertationData_Step3.dta saved
+
+. 
+. log close
+      name:  <unnamed>
+       log:  C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Programs\03_DissertationData_Analysis_Step3.log
+  log type:  text
+ closed on:  19 Oct 2012, 16:27:48
+---------------------------------------------------------------------------------------------------------------------------------

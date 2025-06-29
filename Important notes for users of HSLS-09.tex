@@ -1,0 +1,15 @@
+% Notes on data use
+
+ Choose the Correct Design Weights: mAs noted throughout the accompanying Data File Documentation, the correct weights are important to apply to analyses so that findings may be generalized to the population of America’s ninth-graders in high schools with ninth- and eleventh-grades. Please check that the weights you select are appropriate for the analyses you plan to conduct.
+ 
+Public-Use Data Users Must Use BRR: Variance estimation is supported through two means: BRR (Balanced Repeated Replication) and Taylor series linearization. The BRR approach to calculating HSLS:09 standard errors is recommended and the BRR replicate weights are available on the public-use file. To ensure confidentiality, the Taylor Series Primary Sampling Unit (PSU) and Strata identifiers are not available on the public-use data file, but only on the restricted-use data file.
+
+Read Descriptive Windows Closely for Composite Variables: Some items that may strike the user as capturing the same information may in fact capture slightly different information or be based on different input variables. One such example is race. The composite dummy variable X1WHITE indicates that there are 15,829 white students in the sample. The X1RACE composite variable breaks down student race/ethnicity into several categories, one of which is white. This X1RACE variable indicates that there are 11,854 white students in the sample. The difference emerges from the refinement of the X1RACE variable. If a student identified as being multi-racial (one of which was white), and/or of Hispanic origin, then the student would be considered white in X1WHITE and “more than one race” or perhaps “Hispanic” in X1RACE. Thus, the reduced number of white students in X1RACE compared to X1WHITE.
+
+
+The Meaning of Missing Values: The instrumentation can be found on the main HSLS website [http://nces.ed.gov/surveys/hsls09/questionnaires.asp]. Please make sure to consult the instrumentation to understand how questions were asked and of whom they were asked. Not every participant received every question, therefore there is a reserve code system in which:
+
+    -5 = “Data Suppressed”—indicates values that are available on the restricted-use data file but suppressed on the public-use data file.
+    -7 = “Item legitimate skip/NA”—indicates items that are programmatically skipped based on rules in the questionnaire and are not applicable to those respondents.
+    -8 = “Nonrespondent/component NA”—indicates that data are not available because of unit nonresponse or the interview component did not apply (e.g., student has no math class, thus the math teacher interview does not apply).
+    -9 = “Missing”—indicates item level missing where the question may apply to the respondent but it is not answered, or the question is not administered because the gate/introductory question is not answered.

@@ -1,0 +1,218 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}/Users/Nathan/Dropbox/01_Research/0000_Research Resources/Data/Analysis/CFA analyses.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}10 Jun 2014, 11:42:22
+
+{com}. {res}{com}sem (Identity1 -> mathid11, ) (Identity1 -> mathid12, ) (Efficacy1 -> mathse11, ) (Efficacy1 -> mathse12, ) (Efficacy1 -> mathse13, ) (Efficacy1 -> mathse14, ), covstruct(_lexogenous, diagonal) latent(Identity1 Efficacy1 ) cov( Identity1*Efficacy1) nocapslatent
+{res}{txt}{p 0 6 2}
+note: The following latent variable name is also present in the data: Identity1.
+{p_end}
+{txt}(50 observations with missing values excluded)
+
+Endogenous variables
+
+{p 0 14 2}Measurement:{space 2}{res}mathid11 mathid12 mathse11 mathse12 mathse13 mathse14{p_end}
+{txt}
+Exogenous variables
+
+{p 0 14 2}Latent:{space 7}{res}Identity1 Efficacy1{p_end}
+{txt}
+Fitting target model:
+
+Iteration 0:{space 3}log likelihood = {res:-7160.3152}  
+Iteration 1:{space 3}log likelihood = {res:-7159.7322}  
+Iteration 2:{space 3}log likelihood = {res:-7159.7314}  
+Iteration 3:{space 3}log likelihood = {res:-7159.7314}  
+
+Structural equation model{col 49}Number of obs{col 68}= {res}     1312
+{col 1}{txt}Estimation method{col 20}= {res}ml
+{col 1}{txt}Log likelihood{col 20}= {res}-7159.7314
+
+{p 0 7}{space 1}{text:( 1)}{space 1} [mathid11]Identity1 = 1{p_end}
+{p 0 7}{space 1}{text:( 2)}{space 1} [mathse11]Efficacy1 = 1{p_end}
+{txt}{hline 24}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 25}{c |}{col 37}      OIM
+{col 25}{c |}      Coef.{col 37}   Std. Err.{col 49}      z{col 57}   P>|z|{col 65}     [95% Con{col 78}f. Interval]
+{hline 24}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}{res}Measurement            {col 25}{txt}{c |}
+{space 2}{col 3}mathid11 <-          {col 25}{c |}
+{space 14}Identity1 {c |}{col 25}{res}{space 2}        1{col 37}{txt}  (constrained)
+{space 18}_cons {c |}{col 25}{res}{space 2} 2.577744{col 37}{space 2} .0260049{col 48}{space 1}   99.13{col 57}{space 3}0.000{col 65}{space 4} 2.526775{col 78}{space 3} 2.628713
+{space 2}{txt}{hline 22}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}{col 3}mathid12 <-          {col 25}{c |}
+{space 14}Identity1 {c |}{col 25}{res}{space 2} .8284325{col 37}{space 2}  .034565{col 48}{space 1}   23.97{col 57}{space 3}0.000{col 65}{space 4} .7606863{col 78}{space 3} .8961788
+{txt}{space 18}_cons {c |}{col 25}{res}{space 2} 2.574695{col 37}{space 2} .0247998{col 48}{space 1}  103.82{col 57}{space 3}0.000{col 65}{space 4} 2.526088{col 78}{space 3} 2.623302
+{space 2}{txt}{hline 22}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}{col 3}mathse11 <-          {col 25}{c |}
+{space 14}Efficacy1 {c |}{col 25}{res}{space 2}        1{col 37}{txt}  (constrained)
+{space 18}_cons {c |}{col 25}{res}{space 2} 3.117378{col 37}{space 2} .0198453{col 48}{space 1}  157.08{col 57}{space 3}0.000{col 65}{space 4} 3.078482{col 78}{space 3} 3.156274
+{space 2}{txt}{hline 22}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}{col 3}mathse12 <-          {col 25}{c |}
+{space 14}Efficacy1 {c |}{col 25}{res}{space 2}  .986339{col 37}{space 2} .0334194{col 48}{space 1}   29.51{col 57}{space 3}0.000{col 65}{space 4} .9208381{col 78}{space 3}  1.05184
+{txt}{space 18}_cons {c |}{col 25}{res}{space 2}  2.82622{col 37}{space 2} .0220692{col 48}{space 1}  128.06{col 57}{space 3}0.000{col 65}{space 4} 2.782965{col 78}{space 3} 2.869474
+{space 2}{txt}{hline 22}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}{col 3}mathse13 <-          {col 25}{c |}
+{space 14}Efficacy1 {c |}{col 25}{res}{space 2} .9211354{col 37}{space 2} .0288242{col 48}{space 1}   31.96{col 57}{space 3}0.000{col 65}{space 4} .8646409{col 78}{space 3} .9776299
+{txt}{space 18}_cons {c |}{col 25}{res}{space 2} 3.092988{col 37}{space 2} .0190191{col 48}{space 1}  162.63{col 57}{space 3}0.000{col 65}{space 4} 3.055711{col 78}{space 3} 3.130265
+{space 2}{txt}{hline 22}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}{col 3}mathse14 <-          {col 25}{c |}
+{space 14}Efficacy1 {c |}{col 25}{res}{space 2} .8871573{col 37}{space 2} .0269007{col 48}{space 1}   32.98{col 57}{space 3}0.000{col 65}{space 4}  .834433{col 78}{space 3} .9398817
+{txt}{space 18}_cons {c |}{col 25}{res}{space 2} 3.210366{col 37}{space 2} .0181642{col 48}{space 1}  176.74{col 57}{space 3}0.000{col 65}{space 4} 3.174765{col 78}{space 3} 3.245967
+{txt}{hline 24}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+         var(e.mathid11){c |}{col 25}{res}{space 2} .1545422{col 37}{space 2} .0262574{col 65}{space 4} .1107706{col 78}{space 3} .2156104
+{txt}         var(e.mathid12){c |}{col 25}{res}{space 2} .3040639{col 37}{space 2} .0211784{col 65}{space 4} .2652636{col 78}{space 3} .3485396
+{txt}         var(e.mathse11){c |}{col 25}{res}{space 2} .1552371{col 37}{space 2} .0088483{col 65}{space 4} .1388284{col 78}{space 3} .1735852
+{txt}         var(e.mathse12){c |}{col 25}{res}{space 2} .2873433{col 37}{space 2} .0134312{col 65}{space 4} .2621884{col 78}{space 3} .3149116
+{txt}         var(e.mathse13){c |}{col 25}{res}{space 2} .1678785{col 37}{space 2} .0087301{col 65}{space 4}  .151611{col 78}{space 3} .1858915
+{txt}         var(e.mathse14){c |}{col 25}{res}{space 2} .1483836{col 37}{space 2} .0077886{col 65}{space 4} .1338772{col 78}{space 3} .1644619
+{txt}          var(Identity1){c |}{col 25}{res}{space 2} .7327064{col 37}{space 2} .0426222{col 65}{space 4} .6537547{col 78}{space 3} .8211928
+{txt}          var(Efficacy1){c |}{col 25}{res}{space 2} .3614731{col 37}{space 2} .0202933{col 65}{space 4} .3238092{col 78}{space 3} .4035179
+{txt}{hline 24}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+cov(Identity1,Efficacy1){c |}{col 25}{res}{space 2} .3280035{col 37}{space 2} .0197602{col 48}{space 1}   16.60{col 57}{space 3}0.000{col 65}{space 4} .2892742{col 78}{space 3} .3667327
+{txt}{hline 24}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+LR test of model vs. saturated: chi2({res:8})   = {res:    37.89}, Prob > chi2 = {res}0.0000
+{com}. {res}{com}
+. estat gof, stats(all)
+{res}
+{txt}{hline 21}{c TT}{hline 54}
+{lalign 21:Fit statistic}{c |}      Value   Description
+{hline 21}{c +}{hline 54}
+{lalign 21:Likelihood ratio}{c |}
+{ralign 20:chi2_ms({res:8})} {c |} {res}{ralign 10:    37.886}{txt}   model vs. saturated
+{ralign 20:p > chi2} {c |} {res}{ralign 10:     0.000}
+{txt}{ralign 20:chi2_bs({res:15})} {c |} {res}{ralign 10:  4089.548}{txt}   baseline vs. saturated
+{ralign 20:p > chi2} {c |} {res}{ralign 10:     0.000}
+{txt}{hline 21}{c +}{hline 54}
+{lalign 21:Population error}{c |}
+{ralign 20:RMSEA} {c |} {res}{ralign 10:     0.053}{txt}   Root mean squared error of approximation
+{ralign 20:90% CI, lower bound} {c |} {res}{ralign 10:     0.037}
+{txt}{ralign 20:upper bound} {c |} {res}{ralign 10:     0.071}
+{txt}{ralign 20:pclose} {c |} {res}{ralign 10:     0.342}{txt}   Probability RMSEA <= 0.05
+{hline 21}{c +}{hline 54}
+{lalign 21:Information criteria}{c |}
+{ralign 20:AIC} {c |} {res}{ralign 10: 14357.463}{txt}   Akaike's information criterion
+{ralign 20:BIC} {c |} {res}{ralign 10: 14455.870}{txt}   Bayesian information criterion
+{hline 21}{c +}{hline 54}
+{lalign 21:Baseline comparison}{c |}
+{ralign 20:CFI} {c |} {res}{ralign 10:     0.993}{txt}   Comparative fit index
+{ralign 20:TLI} {c |} {res}{ralign 10:     0.986}{txt}   Tucker-Lewis index
+{hline 21}{c +}{hline 54}
+{lalign 21:Size of residuals}{c |}
+{ralign 20:SRMR} {c |} {res}{ralign 10:     0.013}{txt}   Standardized root mean squared residual
+{ralign 20:CD} {c |} {res}{ralign 10:     0.976}{txt}   Coefficient of determination
+{hline 21}{c BT}{hline 54}
+
+{com}. {res}{com}sem (Identity2 -> mathid21, ) (Identity2 -> mathid22, ) (Efficacy2 -> mathse21, ) (Efficacy2 -> mathse22, ) (Efficacy2 -> mathse23, ) (Efficacy2 -> mathse24, ), covstruct(_lexogenous, diagonal) latent(Identity2 Efficacy2 ) cov( Identity2*Efficacy2) nocapslatent
+{res}{txt}{p 0 6 2}
+note: The following latent variable name is also present in the data: Identity2.
+{p_end}
+{txt}(59 observations with missing values excluded)
+
+Endogenous variables
+
+{p 0 14 2}Measurement:{space 2}{res}mathid21 mathid22 mathse21 mathse22 mathse23 mathse24{p_end}
+{txt}
+Exogenous variables
+
+{p 0 14 2}Latent:{space 7}{res}Identity2 Efficacy2{p_end}
+{txt}
+Fitting target model:
+
+Iteration 0:{space 3}log likelihood = {res:-7541.8251}  
+Iteration 1:{space 3}log likelihood = {res:-7540.1908}  
+Iteration 2:{space 3}log likelihood = {res:-7540.1765}  
+Iteration 3:{space 3}log likelihood = {res:-7540.1765}  
+
+Structural equation model{col 49}Number of obs{col 68}= {res}     1303
+{col 1}{txt}Estimation method{col 20}= {res}ml
+{col 1}{txt}Log likelihood{col 20}= {res}-7540.1765
+
+{p 0 7}{space 1}{text:( 1)}{space 1} [mathid21]Identity2 = 1{p_end}
+{p 0 7}{space 1}{text:( 2)}{space 1} [mathse21]Efficacy2 = 1{p_end}
+{txt}{hline 24}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 25}{c |}{col 37}      OIM
+{col 25}{c |}      Coef.{col 37}   Std. Err.{col 49}      z{col 57}   P>|z|{col 65}     [95% Con{col 78}f. Interval]
+{hline 24}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}{res}Measurement            {col 25}{txt}{c |}
+{space 2}{col 3}mathid21 <-          {col 25}{c |}
+{space 14}Identity2 {c |}{col 25}{res}{space 2}        1{col 37}{txt}  (constrained)
+{space 18}_cons {c |}{col 25}{res}{space 2} 2.390637{col 37}{space 2} .0280744{col 48}{space 1}   85.15{col 57}{space 3}0.000{col 65}{space 4} 2.335612{col 78}{space 3} 2.445662
+{space 2}{txt}{hline 22}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}{col 3}mathid22 <-          {col 25}{c |}
+{space 14}Identity2 {c |}{col 25}{res}{space 2}   .88423{col 37}{space 2} .0326443{col 48}{space 1}   27.09{col 57}{space 3}0.000{col 65}{space 4} .8202485{col 78}{space 3} .9482116
+{txt}{space 18}_cons {c |}{col 25}{res}{space 2}  2.47122{col 37}{space 2} .0257605{col 48}{space 1}   95.93{col 57}{space 3}0.000{col 65}{space 4} 2.420731{col 78}{space 3}  2.52171
+{space 2}{txt}{hline 22}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}{col 3}mathse21 <-          {col 25}{c |}
+{space 14}Efficacy2 {c |}{col 25}{res}{space 2}        1{col 37}{txt}  (constrained)
+{space 18}_cons {c |}{col 25}{res}{space 2} 2.910975{col 37}{space 2} .0215938{col 48}{space 1}  134.81{col 57}{space 3}0.000{col 65}{space 4} 2.868652{col 78}{space 3} 2.953298
+{space 2}{txt}{hline 22}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}{col 3}mathse22 <-          {col 25}{c |}
+{space 14}Efficacy2 {c |}{col 25}{res}{space 2} .8813183{col 37}{space 2} .0328575{col 48}{space 1}   26.82{col 57}{space 3}0.000{col 65}{space 4} .8169187{col 78}{space 3} .9457179
+{txt}{space 18}_cons {c |}{col 25}{res}{space 2} 2.650806{col 37}{space 2} .0238545{col 48}{space 1}  111.12{col 57}{space 3}0.000{col 65}{space 4} 2.604052{col 78}{space 3}  2.69756
+{space 2}{txt}{hline 22}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}{col 3}mathse23 <-          {col 25}{c |}
+{space 14}Efficacy2 {c |}{col 25}{res}{space 2}  .873314{col 37}{space 2} .0262848{col 48}{space 1}   33.22{col 57}{space 3}0.000{col 65}{space 4} .8217967{col 78}{space 3} .9248314
+{txt}{space 18}_cons {c |}{col 25}{res}{space 2} 2.996163{col 37}{space 2} .0203772{col 48}{space 1}  147.04{col 57}{space 3}0.000{col 65}{space 4} 2.956224{col 78}{space 3} 3.036101
+{space 2}{txt}{hline 22}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}{col 3}mathse24 <-          {col 25}{c |}
+{space 14}Efficacy2 {c |}{col 25}{res}{space 2} .8573172{col 37}{space 2} .0251562{col 48}{space 1}   34.08{col 57}{space 3}0.000{col 65}{space 4} .8080119{col 78}{space 3} .9066225
+{txt}{space 18}_cons {c |}{col 25}{res}{space 2} 3.057559{col 37}{space 2} .0196668{col 48}{space 1}  155.47{col 57}{space 3}0.000{col 65}{space 4} 3.019013{col 78}{space 3} 3.096106
+{txt}{hline 24}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+         var(e.mathid21){c |}{col 25}{res}{space 2} .1849561{col 37}{space 2} .0276817{col 65}{space 4} .1379344{col 78}{space 3} .2480075
+{txt}         var(e.mathid22){c |}{col 25}{res}{space 2} .2063208{col 37}{space 2}  .022398{col 65}{space 4} .1667774{col 78}{space 3} .2552401
+{txt}         var(e.mathse21){c |}{col 25}{res}{space 2} .1560273{col 37}{space 2} .0099053{col 65}{space 4} .1377726{col 78}{space 3} .1767008
+{txt}         var(e.mathse22){c |}{col 25}{res}{space 2} .3907269{col 37}{space 2} .0174187{col 65}{space 4}  .358036{col 78}{space 3} .4264028
+{txt}         var(e.mathse23){c |}{col 25}{res}{space 2} .1966575{col 37}{space 2} .0100322{col 65}{space 4} .1779459{col 78}{space 3} .2173368
+{txt}         var(e.mathse24){c |}{col 25}{res}{space 2} .1720919{col 37}{space 2} .0090537{col 65}{space 4} .1552311{col 78}{space 3}  .190784
+{txt}          var(Identity2){c |}{col 25}{res}{space 2} .8420322{col 37}{space 2} .0477509{col 65}{space 4} .7534559{col 78}{space 3} .9410216
+{txt}          var(Efficacy2){c |}{col 25}{res}{space 2} .4515498{col 37}{space 2} .0242898{col 65}{space 4} .4063663{col 78}{space 3} .5017573
+{txt}{hline 24}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+cov(Identity2,Efficacy2){c |}{col 25}{res}{space 2} .3598468{col 37}{space 2} .0230415{col 48}{space 1}   15.62{col 57}{space 3}0.000{col 65}{space 4} .3146863{col 78}{space 3} .4050073
+{txt}{hline 24}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+LR test of model vs. saturated: chi2({res:8})   = {res:    59.43}, Prob > chi2 = {res}0.0000
+{com}. {res}{com}
+. estag gof, stats(all)
+{err}unrecognized command:  estag
+{txt}{search r(199):r(199);}
+
+{com}. estat gof, stats(all)
+{res}
+{txt}{hline 21}{c TT}{hline 54}
+{lalign 21:Fit statistic}{c |}      Value   Description
+{hline 21}{c +}{hline 54}
+{lalign 21:Likelihood ratio}{c |}
+{ralign 20:chi2_ms({res:8})} {c |} {res}{ralign 10:    59.427}{txt}   model vs. saturated
+{ralign 20:p > chi2} {c |} {res}{ralign 10:     0.000}
+{txt}{ralign 20:chi2_bs({res:15})} {c |} {res}{ralign 10:  4278.586}{txt}   baseline vs. saturated
+{ralign 20:p > chi2} {c |} {res}{ralign 10:     0.000}
+{txt}{hline 21}{c +}{hline 54}
+{lalign 21:Population error}{c |}
+{ralign 20:RMSEA} {c |} {res}{ralign 10:     0.070}{txt}   Root mean squared error of approximation
+{ralign 20:90% CI, lower bound} {c |} {res}{ralign 10:     0.054}
+{txt}{ralign 20:upper bound} {c |} {res}{ralign 10:     0.087}
+{txt}{ralign 20:pclose} {c |} {res}{ralign 10:     0.020}{txt}   Probability RMSEA <= 0.05
+{hline 21}{c +}{hline 54}
+{lalign 21:Information criteria}{c |}
+{ralign 20:AIC} {c |} {res}{ralign 10: 15118.353}{txt}   Akaike's information criterion
+{ralign 20:BIC} {c |} {res}{ralign 10: 15216.629}{txt}   Bayesian information criterion
+{hline 21}{c +}{hline 54}
+{lalign 21:Baseline comparison}{c |}
+{ralign 20:CFI} {c |} {res}{ralign 10:     0.988}{txt}   Comparative fit index
+{ralign 20:TLI} {c |} {res}{ralign 10:     0.977}{txt}   Tucker-Lewis index
+{hline 21}{c +}{hline 54}
+{lalign 21:Size of residuals}{c |}
+{ralign 20:SRMR} {c |} {res}{ralign 10:     0.029}{txt}   Standardized root mean squared residual
+{ralign 20:CD} {c |} {res}{ralign 10:     0.982}{txt}   Coefficient of determination
+{hline 21}{c BT}{hline 54}
+
+{com}. {res}{txt}(note: file /Users/Nathan/Dropbox/01_Research/0000_Research Resources/Data/Analysis/CFA_identity and efficacy-final.stsem not found)
+{res}{com}log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}/Users/Nathan/Dropbox/01_Research/0000_Research Resources/Data/Analysis/CFA analyses.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}10 Jun 2014, 11:48:30
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

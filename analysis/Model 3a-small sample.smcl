@@ -1,0 +1,24 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}/Users/Nathan/Dropbox/01_Research/0000_Research Resources/Data/Analysis/Model 3a-small sample.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}17 Jun 2014, 15:50:46
+
+{com}. {res}{txt}(note: file /Users/Nathan/Dropbox/01_Research/0000_Research Resources/Data/Analysis/Model 3a-small sample.stsem not found)
+{res}{com}sembuilder "/Users/Nathan/Dropbox/01_Research/0000_Research Resources/Data/Analysis/Model 3a-small sample.stsem"
+{res}
+{com}. {res}{com}sum female
+
+{txt}    Variable {c |}       Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 56}
+{space 6}female {c |}{res}       204          .5      .50123          0          1
+
+{com}. sum T1*
+
+{txt}    Variable {c |}       Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 56}
+{space 4}T1Mathid {c |}{res}       203   -.0069018    .8501031  -1.505225    1.46247
+{txt}{space 4}T1Mathse {c |}{res}       195    .1702952    .8190562  -2.781864   1.477036
+
+{com}. exit, clear

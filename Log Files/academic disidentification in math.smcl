@@ -1,0 +1,307 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}/Users/Nathan/Dropbox/01_Research/0_Data/Log Files/academic disidentification in math.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res} 4 Dec 2017, 19:31:19
+
+{com}. 
+. // I. CURRENT STUDY - CONSTRUCTIVE REPLICATION (Lykken, 1968) 
+{bf}{err}/{sf} is not a valid command name
+{txt}{search r(199), local:r(199);}
+
+{com}. 
+. // A. program assumptions/functions:
+{bf}{err}/{sf} is not a valid command name
+{txt}{search r(199), local:r(199);}
+
+{com}. 
+. * NOTES: 
+
+. * X - composite variables
+
+. * S - student variables
+
+. * M - math teacher
+
+. * W - weights
+
+. * T - transcript
+
+. 
+. // original sample: AA, Hispanic, White; no significant sample for other races
+{bf}{err}/{sf} is not a valid command name
+{txt}{search r(199), local:r(199);}
+
+{com}. // new sample: AA, White; no "constructive" need for other races
+{bf}{err}/{sf} is not a valid command name
+{txt}{search r(199), local:r(199);}
+
+{com}. 
+. ** keeping only students who identifed as black or white (non hispanic) in both waves
+
+. codebook X1RACE X2RACE
+
+{txt}{hline}
+{res}X1RACE{right:X1 Student's race/ethnicity-composite}
+{txt}{hline}
+
+{col 19}type:  numeric ({res}byte{txt})
+{ralign 22:label}:  {res:F0021_}
+
+{col 18}range:  [{res}-9{txt},{res}8{txt}]{col 55}units:  {res}1
+{col 10}{txt}unique values:  {res}9{col 51}{txt}missing .:  {res}0{txt}/{res}23,503
+
+{txt}{col 13}tabulation:  Freq.   Numeric  Label
+{col 21}{res}     1,006{col 33}      -9{col 43}{txt}Missing
+{col 21}{res}       165{col 33}       1{col 43}{txt}Amer. Indian/Alaska Native,
+{col 43}non-Hispanic
+{col 21}{res}     1,952{col 33}       2{col 43}{txt}Asian, non-Hispanic
+{col 21}{res}     2,450{col 33}       3{col 43}{txt}Black/African-American,
+{col 43}non-Hispanic
+{col 21}{res}       422{col 33}       4{col 43}{txt}Hispanic, no race specified
+{col 21}{res}     3,375{col 33}       5{col 43}{txt}Hispanic, race specified
+{col 21}{res}     1,941{col 33}       6{col 43}{txt}More than one race, non-Hispanic
+{col 21}{res}       110{col 33}       7{col 43}{txt}Native Hawaiian/Pacific
+{col 43}Islander, non-Hispanic
+{col 21}{res}    12,082{col 33}       8{col 43}{txt}White, non-Hispanic
+
+{txt}{hline}
+{res}X2RACE{right:X2 Student's race/ethnicity-composite}
+{txt}{hline}
+
+{col 19}type:  numeric ({res}byte{txt})
+{ralign 22:label}:  {res:F7021_}
+
+{col 18}range:  [{res}1{txt},{res}8{txt}]{col 55}units:  {res}1
+{col 10}{txt}unique values:  {res}8{col 51}{txt}missing .:  {res}0{txt}/{res}23,503
+
+{txt}{col 13}tabulation:  Freq.   Numeric  Label
+{col 21}{res}       181{col 33}       1{col 43}{txt}Amer. Indian/Alaska Native,
+{col 43}non-Hispanic
+{col 21}{res}     1,922{col 33}       2{col 43}{txt}Asian, non-Hispanic
+{col 21}{res}     2,448{col 33}       3{col 43}{txt}Black/African-American,
+{col 43}non-Hispanic
+{col 21}{res}       250{col 33}       4{col 43}{txt}Hispanic, no race specified
+{col 21}{res}     3,612{col 33}       5{col 43}{txt}Hispanic, race specified
+{col 21}{res}     2,021{col 33}       6{col 43}{txt}More than one race, non-Hispanic
+{col 21}{res}       118{col 33}       7{col 43}{txt}Native Hawaiian/Pacific
+{col 43}Islander, non-Hispanic
+{col 21}{res}    12,951{col 33}       8{col 43}{txt}White, non-Hispanic
+
+{com}. 
+. generate black=1 if X1RACE==3 & X2RACE==3
+{txt}(21,092 missing values generated)
+
+{com}. generate white=1 if X1RACE==8 & X2RACE==8
+{txt}(11,437 missing values generated)
+
+{com}. generate latinx=1 if X1RACE==4/5 & X2RACE==4/5
+{txt}(23,503 missing values generated)
+
+{com}. generate asian=1 if X1RACE==2 & X2RACE==2
+{txt}(21,594 missing values generated)
+
+{com}. generate native=1 if X1RACE==1 & X2RACE==1
+{txt}(23,338 missing values generated)
+
+{com}. 
+. replace black=0 if ~(X1RACE==3 & X2RACE==3)
+{txt}(21,092 real changes made)
+
+{com}. replace white=0 if ~(X1RACE==8 & X2RACE==8)
+{txt}(11,437 real changes made)
+
+{com}. replace latinx=0 if ~(X1RACE==4/5 & X2RACE==4/5)
+{txt}(23,503 real changes made)
+
+{com}. replace asian=0 if ~(X1RACE==2 & X2RACE==2)
+{txt}(21,594 real changes made)
+
+{com}. replace native=0 if ~(X1RACE==1 & X2RACE==1_
+{err}too few ')' or ']'
+{txt}{search r(132), local:r(132);}
+
+{com}. 
+. label var black "student is black"
+
+. label define black1 1 "black" 0 "non-black"
+
+. label values black black1
+
+. 
+. label var white "student is white"
+
+. label define white1 1 "white" 0 "non-white"
+
+. label values white white1
+
+. 
+. label var latinx "student is latinx"
+
+. label define latinx1 1 "latinx" 0 "non-latinx"
+
+. label values latinx latinx1
+
+. 
+. label var asian "student is asian"
+
+. label define asian1 1 "asian" 0 "non-asian"
+
+. label value asian asian1
+
+. 
+. label var native "student is native american"
+
+. label define native1 1 "native" 0 "non-native"
+
+. label value native native1
+
+. replace native=0 if ~(X1RACE==1 & X2RACE==1)
+{txt}(23,338 real changes made)
+
+{com}. 
+. tab black white asian latinx native
+{err}too many variables specified
+{txt}{search r(103), local:r(103);}
+
+{com}. sum black white asian latinx native
+
+{txt}    Variable {c |}        Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 57}
+{space 7}black {c |}{res}     23,503    .1025826    .3034195          0          1
+{txt}{space 7}white {c |}{res}     23,503    .5133813    .4998315          0          1
+{txt}{space 7}asian {c |}{res}     23,503    .0812237    .2731841          0          1
+{txt}{space 6}latinx {c |}{res}     23,503           0           0          0          0
+{txt}{space 6}native {c |}{res}     23,503    .0070204    .0834949          0          1
+
+{com}. tab latinx
+
+ {txt}student is {c |}
+     latinx {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+ non-latinx {c |}{res}     23,503      100.00      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     23,503      100.00
+
+{com}. replace latinx=0 if ~(X1RACE==4/5 & X2RACE==4/5)
+{txt}(0 real changes made)
+
+{com}. 
+. tab X1RACE X2RACE
+
+         {txt}X1 Student's {c |}
+race/ethnicity-compos {c |}               X2 Student's race/ethnicity-composite
+                  ite {c |} Amer. Ind  Asian, no  Black/Afr  Hispanic,  Hispanic,  More than {c |}     Total
+{hline 22}{c +}{hline 66}{c +}{hline 10}
+              Missing {c |}{res}        11          8         29          2         56         50 {txt}{c |}{res}     1,006 
+{txt}Amer. Indian/Alaska N {c |}{res}       165          0          0          0          0          0 {txt}{c |}{res}       165 
+{txt}  Asian, non-Hispanic {c |}{res}         2      1,909          1          0          6         18 {txt}{c |}{res}     1,952 
+{txt}Black/African-America {c |}{res}         0          2      2,411          0          8         27 {txt}{c |}{res}     2,450 
+{txt}Hispanic, no race spe {c |}{res}         0          0          3        248        168          0 {txt}{c |}{res}       422 
+{txt}Hispanic, race specif {c |}{res}         0          0          0          0      3,366          0 {txt}{c |}{res}     3,375 
+{txt}More than one race, n {c |}{res}         2          2          3          0          0      1,921 {txt}{c |}{res}     1,941 
+{txt}Native Hawaiian/Pacif {c |}{res}         0          0          0          0          0          0 {txt}{c |}{res}       110 
+{txt}  White, non-Hispanic {c |}{res}         1          1          1          0          8          5 {txt}{c |}{res}    12,082 
+{txt}{hline 22}{c +}{hline 66}{c +}{hline 10}
+                Total {c |}{res}       181      1,922      2,448        250      3,612      2,021 {txt}{c |}{res}    23,503 
+
+
+                      {txt}{c |}     X2 Student's
+         X1 Student's {c |} race/ethnicity-compos
+race/ethnicity-compos {c |}          ite
+                  ite {c |} Native Ha  White, no {c |}     Total
+{hline 22}{c +}{hline 22}{c +}{hline 10}
+              Missing {c |}{res}         0        850 {txt}{c |}{res}     1,006 
+{txt}Amer. Indian/Alaska N {c |}{res}         0          0 {txt}{c |}{res}       165 
+{txt}  Asian, non-Hispanic {c |}{res}         8          8 {txt}{c |}{res}     1,952 
+{txt}Black/African-America {c |}{res}         0          2 {txt}{c |}{res}     2,450 
+{txt}Hispanic, no race spe {c |}{res}         0          3 {txt}{c |}{res}       422 
+{txt}Hispanic, race specif {c |}{res}         0          9 {txt}{c |}{res}     3,375 
+{txt}More than one race, n {c |}{res}         0         13 {txt}{c |}{res}     1,941 
+{txt}Native Hawaiian/Pacif {c |}{res}       110          0 {txt}{c |}{res}       110 
+{txt}  White, non-Hispanic {c |}{res}         0     12,066 {txt}{c |}{res}    12,082 
+{txt}{hline 22}{c +}{hline 22}{c +}{hline 10}
+                Total {c |}{res}       118     12,951 {txt}{c |}{res}    23,503 
+
+
+{com}. drop latinx
+
+. generate latinx=1 if X1RACE==5 & X2RACE==5
+{txt}(20,137 missing values generated)
+
+{com}. 
+. replace latinx=0 if ~(X1RACE==5 & X2RACE==5)
+{txt}(20,137 real changes made)
+
+{com}. 
+. tab latinx
+
+     {txt}latinx {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     20,137       85.68       85.68
+{txt}          1 {c |}{res}      3,366       14.32      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     23,503      100.00
+
+{com}. 
+. label var latinx "student is latinx"
+
+. label define latinx1 1 "latinx" 0 "non-latinx"
+{err}label latinx1 already defined
+{txt}{search r(110), local:r(110);}
+
+{com}. label values latinx latinx1
+
+. 
+. tab latinx
+
+ {txt}student is {c |}
+     latinx {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+ non-latinx {c |}{res}     20,137       85.68       85.68
+{txt}     latinx {c |}{res}      3,366       14.32      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     23,503      100.00
+
+{com}. sum black white asian latinx native
+
+{txt}    Variable {c |}        Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 57}
+{space 7}black {c |}{res}     23,503    .1025826    .3034195          0          1
+{txt}{space 7}white {c |}{res}     23,503    .5133813    .4998315          0          1
+{txt}{space 7}asian {c |}{res}     23,503    .0812237    .2731841          0          1
+{txt}{space 6}latinx {c |}{res}     23,503    .1432158    .3503002          0          1
+{txt}{space 6}native {c |}{res}     23,503    .0070204    .0834949          0          1
+
+{com}. mean(asian)
+{res}
+{txt}Mean estimation{col 35}Number of obs{col 51}= {res}    23,503
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 14}{hline 12}
+{col 14}{c |}       Mean{col 26}   Std. Err.{col 38}     [95% Con{col 51}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 14}{hline 12}
+{space 7}asian {c |}{col 14}{res}{space 2} .0812237{col 26}{space 2} .0017819{col 37}{space 5} .0777309{col 51}{space 3} .0847164
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 14}{hline 12}
+
+{com}. mean (black)
+{res}
+{txt}Mean estimation{col 35}Number of obs{col 51}= {res}    23,503
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 14}{hline 12}
+{col 14}{c |}       Mean{col 26}   Std. Err.{col 38}     [95% Con{col 51}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 14}{hline 12}
+{space 7}black {c |}{col 14}{res}{space 2} .1025826{col 26}{space 2} .0019792{col 37}{space 5} .0987034{col 51}{space 3} .1064619
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 14}{hline 12}
+
+{com}. mean (white)
+{res}
+{txt}Mean estimation{col 35}Number of obs{col 51}= {res}    23,503
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 14}{hline 12}
+{col 14}{c |}       Mean{col 26}   Std. Err.{col 38}     [95% Con{col 51}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 14}{hline 12}
+{space 7}white {c |}{col 14}{res}{space 2} .5133813{col 26}{space 2} .0032603{col 37}{space 5} .5069908{col 51}{space 3} .5197717
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 14}{hline 12}
+
+{com}. exit, clear

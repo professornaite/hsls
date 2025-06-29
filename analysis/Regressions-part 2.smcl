@@ -1,0 +1,405 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}/Users/Nathan/Dropbox/01_Research/0000_Research Resources/Data/Analysis/Regressions-part 2.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}11 Jun 2014, 15:09:29
+
+{com}. pnorm T1Mathid
+{res}
+{com}. sum T1Mathid, detail
+
+                     {txt}Scores for factor 1
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}-1.505225      -1.505225
+{txt} 5%    {res}-1.505225      -1.505225
+{txt}10%    {res}-1.505225      -1.505225       {txt}Obs         {res}       1348
+{txt}25%    {res}-.5159933      -1.505225       {txt}Sum of Wgt. {res}       1348
+
+{txt}50%    {res}-.0116591                      {txt}Mean          {res} .0442951
+                        {txt}Largest       Std. Dev.     {res} .8447362
+{txt}75%    {res} .4732385        1.46247
+{txt}90%    {res} .9775727        1.46247       {txt}Variance      {res} .7135792
+{txt}95%    {res}  1.46247        1.46247       {txt}Skewness      {res}-.1800782
+{txt}99%    {res}  1.46247        1.46247       {txt}Kurtosis      {res} 2.302069
+
+{com}. ttest T1Mathid, by(female)
+
+{txt}Two-sample t test with equal variances
+{hline 9}{c TT}{hline 68}
+   Group{col 10}{c |}{col 16}Obs{col 27}Mean{col 35}Std. Err.{col 47}Std. Dev.{col 59}[95% Conf. Interval]
+{hline 9}{c +}{hline 68}
+       0 {c |}{res}{col 12}    679{col 22}  .049624{col 34} .0325228{col 46} .8474682{col 58}-.0142336{col 70} .1134816
+       {txt}1 {c |}{res}{col 12}    669{col 22} .0388865{col 34}  .032575{col 46} .8425538{col 58}-.0250752{col 70} .1028483
+{txt}{hline 9}{c +}{hline 68}
+combined {c |}{res}{col 12}   1348{col 22} .0442951{col 34} .0230079{col 46} .8447362{col 58}  -.00084{col 70} .0894302
+{txt}{hline 9}{c +}{hline 68}
+    diff {c |}{res}{col 22} .0107375{col 34} .0460331{col 58} -.079567{col 70}  .101042
+{txt}{hline 9}{c BT}{hline 68}
+    diff = mean({res}0{txt}) - mean({res}1{txt})                                      t = {res}  0.2333
+{txt}Ho: diff = 0                                     degrees of freedom = {res}    1346
+
+    {txt}Ha: diff < 0                 Ha: diff != 0                 Ha: diff > 0
+ Pr(T < t) = {res}0.5922         {txt}Pr(|T| > |t|) = {res}0.8156          {txt}Pr(T > t) = {res}0.4078
+
+{com}. sum T2Mathid, detail
+
+                     {txt}Scores for factor 1
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}-1.390997      -1.390997
+{txt} 5%    {res}-1.390997      -1.390997
+{txt}10%    {res}-1.390997      -1.390997       {txt}Obs         {res}       1344
+{txt}25%    {res}-.4153666      -1.390997       {txt}Sum of Wgt. {res}       1344
+
+{txt}50%    {res} .0546648                      {txt}Mean          {res} .0046186
+                        {txt}Largest       Std. Dev.     {res} .8924164
+{txt}75%    {res} .5602633       1.535893
+{txt}90%    {res} 1.535893       1.535893       {txt}Variance      {res} .7964071
+{txt}95%    {res} 1.535893       1.535893       {txt}Skewness      {res}-.0012024
+{txt}99%    {res} 1.535893       1.535893       {txt}Kurtosis      {res} 2.123594
+
+{com}. qnorm T2Mathid
+{res}
+{com}. ttest T2Mathid, by(female)
+
+{txt}Two-sample t test with equal variances
+{hline 9}{c TT}{hline 68}
+   Group{col 10}{c |}{col 16}Obs{col 27}Mean{col 35}Std. Err.{col 47}Std. Dev.{col 59}[95% Conf. Interval]
+{hline 9}{c +}{hline 68}
+       0 {c |}{res}{col 12}    680{col 22} .0711705{col 34} .0337529{col 46} .8801684{col 58} .0048978{col 70} .1374431
+       {txt}1 {c |}{res}{col 12}    664{col 22}-.0635369{col 34} .0349407{col 46} .9003599{col 58}-.1321448{col 70} .0050709
+{txt}{hline 9}{c +}{hline 68}
+combined {c |}{res}{col 12}   1344{col 22} .0046186{col 34} .0243427{col 46} .8924164{col 58}-.0431351{col 70} .0523724
+{txt}{hline 9}{c +}{hline 68}
+    diff {c |}{res}{col 22} .1347074{col 34} .0485679{col 58} .0394302{col 70} .2299846
+{txt}{hline 9}{c BT}{hline 68}
+    diff = mean({res}0{txt}) - mean({res}1{txt})                                      t = {res}  2.7736
+{txt}Ho: diff = 0                                     degrees of freedom = {res}    1342
+
+    {txt}Ha: diff < 0                 Ha: diff != 0                 Ha: diff > 0
+ Pr(T < t) = {res}0.9972         {txt}Pr(|T| > |t|) = {res}0.0056          {txt}Pr(T > t) = {res}0.0028
+
+{com}. sum T1Mathse, detail
+
+                     {txt}Scores for factor 1
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}-2.372624      -2.781864
+{txt} 5%    {res} -1.36223      -2.781864
+{txt}10%    {res} -.952991      -2.781864       {txt}Obs         {res}       1325
+{txt}25%    {res}-.2054915      -2.781864       {txt}Sum of Wgt. {res}       1325
+
+{txt}50%    {res} .0574029                      {txt}Mean          {res} .1788145
+                        {txt}Largest       Std. Dev.     {res} .8585889
+{txt}75%    {res} .8381587       1.477036
+{txt}90%    {res} 1.477036       1.477036       {txt}Variance      {res} .7371749
+{txt}95%    {res} 1.477036       1.477036       {txt}Skewness      {res} -.373193
+{txt}99%    {res} 1.477036       1.477036       {txt}Kurtosis      {res} 3.369228
+
+{com}. qnorm T1Mathse
+{res}
+{com}. ranksum T1Mathse, by(female)
+
+{txt}Two-sample Wilcoxon rank-sum (Mann-Whitney) test
+
+      female {c |}      obs    rank sum    expected
+{hline 13}{c +}{hline 33}
+           0 {c |}{res}{col 17}    668{col 26}  463774.5{col 38}    442884
+           {txt}1 {c |}{res}{col 17}    657{col 26}  414700.5{col 38}    435591
+{txt}{hline 13}{c +}{hline 33}
+    combined {c |}{res}{col 17}   1325{col 26}    878475{col 38}    878475
+
+{txt}unadjusted variance{col 22}{res}  48495798
+{txt}adjustment for ties{col 22}{res}-1099799.4
+{txt}{col 22}{hline 10}
+adjusted variance{col 22}{res}  47395999
+
+{txt}Ho: T1Mathse(female==0) = T1Mathse(female==1)
+{col 14}z = {res}  3.034
+{txt}{col 5}Prob > |z| = {res}  0.0024
+
+{com}. sum T2Mathse, detail
+
+                     {txt}Scores for factor 1
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res} -2.37483       -2.37483
+{txt} 5%    {res}-1.245946       -2.37483
+{txt}10%    {res}-1.058342       -2.37483       {txt}Obs         {res}       1316
+{txt}25%    {res}-.3534234       -2.37483       {txt}Sum of Wgt. {res}       1316
+
+{txt}50%    {res} .2581455                      {txt}Mean          {res} .1721163
+                        {txt}Largest       Std. Dev.     {res} .8604406
+{txt}75%    {res} .6106049       1.574633
+{txt}90%    {res} 1.387029       1.574633       {txt}Variance      {res} .7403581
+{txt}95%    {res} 1.574633       1.574633       {txt}Skewness      {res}-.3333877
+{txt}99%    {res} 1.574633       1.574633       {txt}Kurtosis      {res} 3.133944
+
+{com}. qnorm T2Mathse
+{res}
+{com}. ranksum T2Mathse, by(female)
+
+{txt}Two-sample Wilcoxon rank-sum (Mann-Whitney) test
+
+      female {c |}      obs    rank sum    expected
+{hline 13}{c +}{hline 33}
+           0 {c |}{res}{col 17}    665{col 26}    460454{col 38}  437902.5
+           {txt}1 {c |}{res}{col 17}    651{col 26}    406132{col 38}  428683.5
+{txt}{hline 13}{c +}{hline 33}
+    combined {c |}{res}{col 17}   1316{col 26}    866586{col 38}    866586
+
+{txt}unadjusted variance{col 22}{res}  47512421
+{txt}adjustment for ties{col 22}{res} -757677.8
+{txt}{col 22}{hline 10}
+adjusted variance{col 22}{res}  46754743
+
+{txt}Ho: T2Mathse(female==0) = T2Mathse(female==1)
+{col 14}z = {res}  3.298
+{txt}{col 5}Prob > |z| = {res}  0.0010
+
+{com}. sum PeerNetwork, detail
+
+                   {txt}Scores for component 1
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}-2.800085      -3.443649
+{txt} 5%    {res}-2.276615      -3.443649
+{txt}10%    {res}-1.855297      -3.096151       {txt}Obs         {res}       1194
+{txt}25%    {res}-1.855297      -3.096151       {txt}Sum of Wgt. {res}       1194
+
+{txt}50%    {res}-.3081479                      {txt}Mean          {res}-.1227955
+                        {txt}Largest       Std. Dev.     {res}  1.69417
+{txt}75%    {res} 1.090602       3.226806
+{txt}90%    {res} 2.433891       3.226806       {txt}Variance      {res}  2.87021
+{txt}95%    {res} 3.226806       3.226806       {txt}Skewness      {res} .4697612
+{txt}99%    {res} 3.226806       3.226806       {txt}Kurtosis      {res} 2.163291
+
+{com}. qnorm PeerNetwork
+{res}
+{com}. ranksum PeerNetwork, by(female)
+
+{txt}Two-sample Wilcoxon rank-sum (Mann-Whitney) test
+
+      female {c |}      obs    rank sum    expected
+{hline 13}{c +}{hline 33}
+           0 {c |}{res}{col 17}    585{col 26}    325555{col 38}  349537.5
+           {txt}1 {c |}{res}{col 17}    609{col 26}    387860{col 38}  363877.5
+{txt}{hline 13}{c +}{hline 33}
+    combined {c |}{res}{col 17}   1194{col 26}    713415{col 38}    713415
+
+{txt}unadjusted variance{col 22}{res}  35478056
+{txt}adjustment for ties{col 22}{res}-192270.26
+{txt}{col 22}{hline 10}
+adjusted variance{col 22}{res}  35285786
+
+{txt}Ho: PeerNe~k(female==0) = PeerNe~k(female==1)
+{col 14}z = {res} -4.037
+{txt}{col 5}Prob > |z| = {res}  0.0001
+
+{com}. sum SchoolBel, detail
+
+     {txt}RECODE of x1schoolbel (X1 Scale of student's sense
+                    of school belonging)
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}    -2.57          -4.35
+{txt} 5%    {res}    -1.38          -3.85
+{txt}10%    {res}     -.95           -3.6       {txt}Obs         {res}       1295
+{txt}25%    {res}     -.39           -3.6       {txt}Sum of Wgt. {res}       1295
+
+{txt}50%    {res}       .1                      {txt}Mean          {res} .1643861
+                        {txt}Largest       Std. Dev.     {res} .9550628
+{txt}75%    {res}       .9           1.59
+{txt}90%    {res}     1.59           1.59       {txt}Variance      {res}  .912145
+{txt}95%    {res}     1.59           1.59       {txt}Skewness      {res}-.4851571
+{txt}99%    {res}     1.59           1.59       {txt}Kurtosis      {res}  3.70752
+
+{com}. qnorm SchoolBel
+{res}
+{com}. ranksum SchoolBel, by(female)
+
+{txt}Two-sample Wilcoxon rank-sum (Mann-Whitney) test
+
+      female {c |}      obs    rank sum    expected
+{hline 13}{c +}{hline 33}
+           0 {c |}{res}{col 17}    654{col 26}    427304{col 38}    423792
+           {txt}1 {c |}{res}{col 17}    641{col 26}    411856{col 38}    415368
+{txt}{hline 13}{c +}{hline 33}
+    combined {c |}{res}{col 17}   1295{col 26}    839160{col 38}    839160
+
+{txt}unadjusted variance{col 22}{res}  45275112
+{txt}adjustment for ties{col 22}{res}-160248.86
+{txt}{col 22}{hline 10}
+adjusted variance{col 22}{res}  45114863
+
+{txt}Ho: School~l(female==0) = School~l(female==1)
+{col 14}z = {res}  0.523
+{txt}{col 5}Prob > |z| = {res}  0.6011
+
+{com}. sum SchoolEng, detail
+
+        {txt}RECODE of x1schooleng (X1 Scale of student's
+                     school engagement)
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}    -2.59          -3.38
+{txt} 5%    {res}    -1.73          -3.38
+{txt}10%    {res}    -1.26          -3.08       {txt}Obs         {res}       1313
+{txt}25%    {res}     -.52             -3       {txt}Sum of Wgt. {res}       1313
+
+{txt}50%    {res}      .14                      {txt}Mean          {res} .0538918
+                        {txt}Largest       Std. Dev.     {res} .9385207
+{txt}75%    {res}      .71           1.39
+{txt}90%    {res}     1.09           1.39       {txt}Variance      {res}  .880821
+{txt}95%    {res}     1.39           1.39       {txt}Skewness      {res}-.7107171
+{txt}99%    {res}     1.39           1.39       {txt}Kurtosis      {res} 3.286027
+
+{com}. qnorm SchoolEng
+{res}
+{com}. ranksum SchoolEng, by(female)
+
+{txt}Two-sample Wilcoxon rank-sum (Mann-Whitney) test
+
+      female {c |}      obs    rank sum    expected
+{hline 13}{c +}{hline 33}
+           0 {c |}{res}{col 17}    656{col 26}    383942{col 38}    430992
+           {txt}1 {c |}{res}{col 17}    657{col 26}    478699{col 38}    431649
+{txt}{hline 13}{c +}{hline 33}
+    combined {c |}{res}{col 17}   1313{col 26}    862641{col 38}    862641
+
+{txt}unadjusted variance{col 22}{res}  47193624
+{txt}adjustment for ties{col 22}{res}-103485.13
+{txt}{col 22}{hline 10}
+adjusted variance{col 22}{res}  47090139
+
+{txt}Ho: School~g(female==0) = School~g(female==1)
+{col 14}z = {res} -6.856
+{txt}{col 5}Prob > |z| = {res}  0.0000
+
+{com}. sum LearningEnv, detail
+
+                   {txt}Scores for component 1
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}-6.404193      -8.264176
+{txt} 5%    {res}-3.550813      -8.264176
+{txt}10%    {res}-2.364448      -7.693847       {txt}Obs         {res}       1245
+{txt}25%    {res}-1.111985       -7.67186       {txt}Sum of Wgt. {res}       1245
+
+{txt}50%    {res} .1087003                      {txt}Mean          {res}  .276686
+                        {txt}Largest       Std. Dev.     {res} 2.250831
+{txt}75%    {res} 2.275117       3.435619
+{txt}90%    {res} 3.139461       3.435619       {txt}Variance      {res} 5.066239
+{txt}95%    {res} 3.435619       3.435619       {txt}Skewness      {res}-.5786019
+{txt}99%    {res} 3.435619       3.435619       {txt}Kurtosis      {res} 3.366484
+
+{com}. qnorm LearningEnv
+{res}
+{com}. ttest LearningEnv, by(female)
+
+{txt}Two-sample t test with equal variances
+{hline 9}{c TT}{hline 68}
+   Group{col 10}{c |}{col 16}Obs{col 27}Mean{col 35}Std. Err.{col 47}Std. Dev.{col 59}[95% Conf. Interval]
+{hline 9}{c +}{hline 68}
+       0 {c |}{res}{col 12}    624{col 22}  .188957{col 34} .0934134{col 46} 2.333466{col 58} .0055138{col 70} .3724003
+       {txt}1 {c |}{res}{col 12}    621{col 22} .3648388{col 34}  .086795{col 46}  2.16292{col 58}  .194391{col 70} .5352866
+{txt}{hline 9}{c +}{hline 68}
+combined {c |}{res}{col 12}   1245{col 22}  .276686{col 34} .0637908{col 46} 2.250831{col 58} .1515366{col 70} .4018355
+{txt}{hline 9}{c +}{hline 68}
+    diff {c |}{res}{col 22}-.1758818{col 34} .1275358{col 58} -.426091{col 70} .0743274
+{txt}{hline 9}{c BT}{hline 68}
+    diff = mean({res}0{txt}) - mean({res}1{txt})                                      t = {res} -1.3791
+{txt}Ho: diff = 0                                     degrees of freedom = {res}    1243
+
+    {txt}Ha: diff < 0                 Ha: diff != 0                 Ha: diff > 0
+ Pr(T < t) = {res}0.0841         {txt}Pr(|T| > |t|) = {res}0.1681          {txt}Pr(T > t) = {res}0.9159
+
+{com}. ranksum LearningEnv, by(female)
+
+{txt}Two-sample Wilcoxon rank-sum (Mann-Whitney) test
+
+      female {c |}      obs    rank sum    expected
+{hline 13}{c +}{hline 33}
+           0 {c |}{res}{col 17}    624{col 26}  382945.5{col 38}    388752
+           {txt}1 {c |}{res}{col 17}    621{col 26}  392689.5{col 38}    386883
+{txt}{hline 13}{c +}{hline 33}
+    combined {c |}{res}{col 17}   1245{col 26}    775635{col 38}    775635
+
+{txt}unadjusted variance{col 22}{res}  40235832
+{txt}adjustment for ties{col 22}{res}-55967.629
+{txt}{col 22}{hline 10}
+adjusted variance{col 22}{res}  40179864
+
+{txt}Ho: Learni~v(female==0) = Learni~v(female==1)
+{col 14}z = {res} -0.916
+{txt}{col 5}Prob > |z| = {res}  0.3597
+
+{com}. tab mathid_d mathse_d
+{err}variable mathid_d not found
+{txt}{search r(111):r(111);}
+
+{com}. tab Mathid_d Mathse_d
+
+{txt}dichotomou {c |}
+   s T1MID {c |} dichotomous T1MSE var
+ var split {c |}   split at average
+at average {c |}         0          1 {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+         0 {c |}{res}       357        359 {txt}{c |}{res}       716 
+{txt}         1 {c |}{res}        92        554 {txt}{c |}{res}       646 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res}       449        913 {txt}{c |}{res}     1,362 
+
+
+{com}. tab Mathid_d Mathse_d [fweight=w2w1stu], cell row
+{err}may not use noninteger frequency weights
+{txt}{search r(401):r(401);}
+
+{com}. tab Mathid_d Mathse_d [weight=w2w1stu], cell row
+{txt}(frequency weights assumed)
+{err}may not use noninteger frequency weights
+{txt}{search r(401):r(401);}
+
+{com}. tab Mathid_d Mathse_d [w=w2w1stu], cell row
+{txt}(frequency weights assumed)
+{err}may not use noninteger frequency weights
+{txt}{search r(401):r(401);}
+
+{com}. tab Mathid_d Mathse_d [aw=w2w1stu], cell row
+{txt}
+{c TLC}{hline 17}{c TRC}
+{c |} Key{col 19}{c |}
+{c LT}{hline 17}{c RT}
+{c |}{space 4}{it:frequency}{col 19}{c |}
+{c |}{space 1}{it:row percentage}{col 19}{c |}
+{c |}{space 1}{it:cell percentage}{col 19}{c |}
+{c BLC}{hline 17}{c BRC}
+
+dichotomou {c |}
+   s T1MID {c |} dichotomous T1MSE var
+ var split {c |}   split at average
+at average {c |}         0          1 {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+         0 {c |}{res} 369.02995  350.71787 {txt}{c |}{res} 719.74782 
+           {txt}{c |}{res}     51.27      48.73 {txt}{c |}{res}    100.00 
+           {txt}{c |}{res}     27.09      25.75 {txt}{c |}{res}     52.84 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+         1 {c |}{res} 110.51133  531.74084 {txt}{c |}{res} 642.25218 
+           {txt}{c |}{res}     17.21      82.79 {txt}{c |}{res}    100.00 
+           {txt}{c |}{res}      8.11      39.04 {txt}{c |}{res}     47.16 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res} 479.54129  882.45871 {txt}{c |}{res}     1,362 
+           {txt}{c |}{res}     35.21      64.79 {txt}{c |}{res}    100.00 
+           {txt}{c |}{res}     35.21      64.79 {txt}{c |}{res}    100.00 
+
+
+{com}. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}/Users/Nathan/Dropbox/01_Research/0000_Research Resources/Data/Analysis/Regressions-part 2.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}11 Jun 2014, 15:27:54
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

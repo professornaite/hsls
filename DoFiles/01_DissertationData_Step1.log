@@ -1,0 +1,1118 @@
+---------------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Programs\01_DissertationData_Step1.log
+  log type:  text
+ opened on:  19 Oct 2012, 16:27:38
+
+. 
+. ***--END OF NATHAN'S STANDARD DATA ANALYSIS BANNER FOR DISSERTATION STUDY--***
+. 
+. 
+. 
+. 
+. ////
+> **listing the contents of variables to be used
+. 
+. drop if X1RACE==1 | X1RACE==2 | X1RACE==6 | X1RACE==7 | X1RACE==8 | X1RACE==. | X1SES==. | X1TXMQUINT==. | X1DUALLANG==. | X1TX
+> MTSCOR==. | X1SEX==. | X1BLACK==. | X1HISPANIC==.
+(15711 observations deleted)
+
+. 
+. tab X1RACE
+
+  X1 Student's race/ethnicity-composite |      Freq.     Percent        Cum.
+----------------------------------------+-----------------------------------
+   Black/African-American, non-Hispanic |      2,218       38.69       38.69
+            Hispanic, no race specified |        204        3.56       42.25
+               Hispanic, race specified |      3,311       57.75      100.00
+----------------------------------------+-----------------------------------
+                                  Total |      5,733      100.00
+
+. summarize X1RACE
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+      X1RACE |      5733    4.190651    .9634473          3          5
+
+. codebook X1RACE
+
+---------------------------------------------------------------------------------------------------------------------------------
+X1RACE                                                                                      X1 Student's race/ethnicity-composite
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  X1RACE
+
+                 range:  [3,5]                        units:  1
+         unique values:  3                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                          2218         3  Black/African-American,
+                                          non-Hispanic
+                           204         4  Hispanic, no race specified
+                          3311         5  Hispanic, race specified
+
+. 
+. tab X1SEX
+
+                       X1 Student's sex |      Freq.     Percent        Cum.
+----------------------------------------+-----------------------------------
+                                   Male |      2,913       50.81       50.81
+                                 Female |      2,820       49.19      100.00
+----------------------------------------+-----------------------------------
+                                  Total |      5,733      100.00
+
+. summarize X1SEX
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+       X1SEX |      5733    1.491889    .4999778          1          2
+
+. codebook X1SEX
+
+---------------------------------------------------------------------------------------------------------------------------------
+X1SEX                                                                                                            X1 Student's sex
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  X1SEX
+
+                 range:  [1,2]                        units:  1
+         unique values:  2                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                          2913         1  Male
+                          2820         2  Female
+
+. 
+. summarize X1SES
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+       X1SES |      5733   -.3031667    .7333577    -1.9302     2.5668
+
+. codebook X1SES
+
+---------------------------------------------------------------------------------------------------------------------------------
+X1SES                                                                                          X1 Socio-economic status composite
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  X1SES, but 3632 nonmissing values are not labeled
+
+                 range:  [-1.9302,2.5668]             units:  .0001
+         unique values:  3632                     missing .:  0/5733
+
+              examples:  -.9183
+                         -.5621
+                         -.2018
+                         .282  
+
+. 
+. tab X1DUALLANG
+
+         X1 Student dual-first language |
+                              indicator |      Freq.     Percent        Cum.
+----------------------------------------+-----------------------------------
+                                Missing |          8        0.14        0.14
+         First language is English only |      3,781       65.95       66.09
+First language is a non-English languag |      1,268       22.12       88.21
+First language is English and non-Engli |        676       11.79      100.00
+----------------------------------------+-----------------------------------
+                                  Total |      5,733      100.00
+
+. summarize X1DUALLANG
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+  X1DUALLANG |      5733    1.443049    .7976168         -9          3
+
+. codebook X1DUALLANG
+
+---------------------------------------------------------------------------------------------------------------------------------
+X1DUALLANG                                                                               X1 Student dual-first language indicator
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  X1DUALLANG
+
+                 range:  [-9,3]                       units:  1
+         unique values:  4                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                             8        -9  Missing
+                          3781         1  First language is English only
+                          1268         2  First language is a non-English
+                                          language only
+                           676         3  First language is English and
+                                          non-English equally
+
+. 
+. summarize X1TXMTSCOR
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+  X1TXMTSCOR |      5733    47.51617    9.371691    24.0999    82.1876
+
+. codebook X1TXMTSCOR
+
+---------------------------------------------------------------------------------------------------------------------------------
+X1TXMTSCOR                                                                                X1 Mathematics standardized theta score
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  X1TXMTSCOR, but 5677 nonmissing values are not labeled
+
+                 range:  [24.0999,82.1876]            units:  .0001
+         unique values:  5677                     missing .:  0/5733
+
+              examples:  39.3268
+                         45.7369
+                         49.9726
+                         55.3698
+
+. 
+. tab X1TXMQUINT
+
+          X1 Mathematics quintile score |      Freq.     Percent        Cum.
+----------------------------------------+-----------------------------------
+                First (lowest) quintile |      1,511       26.36       26.36
+                        Second quintile |      1,307       22.80       49.15
+                Third (middle) quintile |      1,221       21.30       70.45
+                         Fouth quintile |      1,017       17.74       88.19
+               Fifth (highest) quintile |        677       11.81      100.00
+----------------------------------------+-----------------------------------
+                                  Total |      5,733      100.00
+
+. summarize X1TXMQUINT
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+  X1TXMQUINT |      5733    2.658469    1.347459          1          5
+
+. codebook X1TXMQUINT
+
+---------------------------------------------------------------------------------------------------------------------------------
+X1TXMQUINT                                                                                          X1 Mathematics quintile score
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  X1TXMQUINT
+
+                 range:  [1,5]                        units:  1
+         unique values:  5                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                          1511         1  First (lowest) quintile
+                          1307         2  Second quintile
+                          1221         3  Third (middle) quintile
+                          1017         4  Fouth quintile
+                           677         5  Fifth (highest) quintile
+
+. 
+. **recoding student demographic data to create new variables
+. ***creating dummy variables: black, latino, male, female, seslow, sesmid, seshigh, esl
+. 
+. generate black = X1BLACK
+
+. recode black (-9=.)
+(black: 207 changes made)
+
+. label variable black "black=1 latino=0" 
+
+. 
+. generate latino = X1HISPANIC
+
+. 
+. generate male = X1SEX
+
+. recode male (1=1) (2=0)
+(male: 2820 changes made)
+
+. 
+. generate female = X1SEX
+
+. recode female (2=1) (1=0)
+(female: 5733 changes made)
+
+. 
+. **recoding the SES variable to create three dummy variables (low, mid, high)
+. ***Mean = .0540942 / SD = .7803042 / Min = -1.9302 / Max = 2.8807
+. 
+. gen seslow = X1SES>-2 & X1SES<-0.333333
+
+. tab seslow
+
+     seslow |      Freq.     Percent        Cum.
+------------+-----------------------------------
+          0 |      2,686       46.85       46.85
+          1 |      3,047       53.15      100.00
+------------+-----------------------------------
+      Total |      5,733      100.00
+
+. 
+. gen sesmid = X1SES>-.333332 & X1SES<1.333333
+
+. tab sesmid
+
+     sesmid |      Freq.     Percent        Cum.
+------------+-----------------------------------
+          0 |      3,188       55.61       55.61
+          1 |      2,545       44.39      100.00
+------------+-----------------------------------
+      Total |      5,733      100.00
+
+. 
+. gen seshigh = X1SES>1.333334 & X1SES<3
+
+. tab seshigh
+
+    seshigh |      Freq.     Percent        Cum.
+------------+-----------------------------------
+          0 |      5,592       97.54       97.54
+          1 |        141        2.46      100.00
+------------+-----------------------------------
+      Total |      5,733      100.00
+
+. 
+. **recoding the first language variable (dummy) e = english s = spanish in group labels
+. generate esl = X1DUALLANG
+
+. recode esl (-9=.) (1=0) (2=1) (3=0)
+(esl: 5733 changes made)
+
+. 
+. **standardized theta score
+. generate score = X1TXMTSCOR
+
+. 
+. **quintile scores (1 = lowest, 5 = highest)
+. generate score_q = X1TXMQUINT
+
+. 
+. 
+. **running some basic crosstabs for table generation (note: these values will change)
+. 
+. tabulate black male
+
+   black=1 |         male
+  latino=0 |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,428      1,384 |     2,812 
+         1 |     1,302      1,412 |     2,714 
+-----------+----------------------+----------
+     Total |     2,730      2,796 |     5,526 
+
+
+. tabulate black female
+
+   black=1 |        female
+  latino=0 |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,384      1,428 |     2,812 
+         1 |     1,412      1,302 |     2,714 
+-----------+----------------------+----------
+     Total |     2,796      2,730 |     5,526 
+
+
+. 
+. tabulate latino male
+
+           |         male
+    latino |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,069      1,149 |     2,218 
+         1 |     1,751      1,764 |     3,515 
+-----------+----------------------+----------
+     Total |     2,820      2,913 |     5,733 
+
+
+. tabulate latino female
+
+           |        female
+    latino |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,149      1,069 |     2,218 
+         1 |     1,764      1,751 |     3,515 
+-----------+----------------------+----------
+     Total |     2,913      2,820 |     5,733 
+
+
+. 
+. tabulate black esl
+
+   black=1 |          esl
+  latino=0 |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,867        943 |     2,810 
+         1 |     2,500        210 |     2,710 
+-----------+----------------------+----------
+     Total |     4,367      1,153 |     5,520 
+
+
+. tabulate latino esl
+
+           |          esl
+    latino |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     2,144         70 |     2,214 
+         1 |     2,313      1,198 |     3,511 
+-----------+----------------------+----------
+     Total |     4,457      1,268 |     5,725 
+
+
+. 
+. tabulate male seslow
+
+           |        seslow
+      male |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,346      1,474 |     2,820 
+         1 |     1,340      1,573 |     2,913 
+-----------+----------------------+----------
+     Total |     2,686      3,047 |     5,733 
+
+
+. tabulate male sesmid
+
+           |        sesmid
+      male |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,547      1,273 |     2,820 
+         1 |     1,641      1,272 |     2,913 
+-----------+----------------------+----------
+     Total |     3,188      2,545 |     5,733 
+
+
+. tabulate male seshigh
+
+           |        seshigh
+      male |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     2,747         73 |     2,820 
+         1 |     2,845         68 |     2,913 
+-----------+----------------------+----------
+     Total |     5,592        141 |     5,733 
+
+
+. 
+. tabulate female seslow
+
+           |        seslow
+    female |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,340      1,573 |     2,913 
+         1 |     1,346      1,474 |     2,820 
+-----------+----------------------+----------
+     Total |     2,686      3,047 |     5,733 
+
+
+. tabulate female sesmid
+
+           |        sesmid
+    female |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,641      1,272 |     2,913 
+         1 |     1,547      1,273 |     2,820 
+-----------+----------------------+----------
+     Total |     3,188      2,545 |     5,733 
+
+
+. tabulate female seshigh
+
+           |        seshigh
+    female |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     2,845         68 |     2,913 
+         1 |     2,747         73 |     2,820 
+-----------+----------------------+----------
+     Total |     5,592        141 |     5,733 
+
+
+. 
+. tabulate black seslow
+
+   black=1 |        seslow
+  latino=0 |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,189      1,623 |     2,812 
+         1 |     1,441      1,273 |     2,714 
+-----------+----------------------+----------
+     Total |     2,630      2,896 |     5,526 
+
+
+. tabulate black sesmid
+
+   black=1 |        sesmid
+  latino=0 |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,690      1,122 |     2,812 
+         1 |     1,346      1,368 |     2,714 
+-----------+----------------------+----------
+     Total |     3,036      2,490 |     5,526 
+
+
+. tabulate black seshigh
+
+   black=1 |        seshigh
+  latino=0 |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     2,745         67 |     2,812 
+         1 |     2,641         73 |     2,714 
+-----------+----------------------+----------
+     Total |     5,386        140 |     5,526 
+
+
+. 
+. tabulate latino seslow
+
+           |        seslow
+    latino |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,241        977 |     2,218 
+         1 |     1,445      2,070 |     3,515 
+-----------+----------------------+----------
+     Total |     2,686      3,047 |     5,733 
+
+
+. tabulate latino sesmid
+
+           |        sesmid
+    latino |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     1,045      1,173 |     2,218 
+         1 |     2,143      1,372 |     3,515 
+-----------+----------------------+----------
+     Total |     3,188      2,545 |     5,733 
+
+
+. tabulate latino seshigh
+
+           |        seshigh
+    latino |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     2,150         68 |     2,218 
+         1 |     3,442         73 |     3,515 
+-----------+----------------------+----------
+     Total |     5,592        141 |     5,733 
+
+
+. 
+. tabulate esl seslow
+
+           |        seslow
+       esl |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     2,323      2,134 |     4,457 
+         1 |       362        906 |     1,268 
+-----------+----------------------+----------
+     Total |     2,685      3,040 |     5,725 
+
+
+. tabulate esl sesmid
+
+           |        sesmid
+       esl |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     2,258      2,199 |     4,457 
+         1 |       923        345 |     1,268 
+-----------+----------------------+----------
+     Total |     3,181      2,544 |     5,725 
+
+
+. tabulate esl seshigh
+
+           |        seshigh
+       esl |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     4,333        124 |     4,457 
+         1 |     1,251         17 |     1,268 
+-----------+----------------------+----------
+     Total |     5,584        141 |     5,725 
+
+
+. 
+. 
+. 
+. /////
+> **generating variables for the various groups
+. 
+. *****A COMPLETE LISTING OF GROUPS
+. 
+. *black (done)
+. *latino (done)
+. 
+. *black male
+. *black female
+. *latino male
+. *latino female
+. 
+. *black male efl
+. *black male esl
+. *black female efl
+. *black female esl
+. 
+. *latino male efl
+. *latino male esl
+. *latino female efl
+. *latino female esl
+. 
+. *black male efl seslow
+. *black male efl sesmid
+. *black male efl seshigh
+. 
+. *black male esl seslow
+. *black male esl sesmid
+. *black male esl seshigh
+. 
+. *black female efl seslow
+. *black female efl sesmid
+. *black female efl seshigh
+. 
+. *black female esl seslow
+. *black female esl sesmid
+. *black female esl seshigh
+. 
+. *latino male efl seslow
+. *latino male efl sesmid
+. *latino male efl seshigh
+. 
+. *latino male esl seslow
+. *latino male esl sesmid
+. *latino male esl seshigh
+. 
+. *latina female efl seslow
+. *latina female efl sesmid
+. *latina female efl seshigh
+. 
+. *latina female esl seslow
+. *latina female esl sesmid
+. *latina female esl seshigh
+. 
+. 
+. 
+. 
+. 
+. /////
+> *****CREATING THE GROUPS
+. 
+. *black (CREATED)
+. *latino (CREATED)
+. 
+. *black male
+. gen bm = black==1 & male==1
+
+. 
+. *black female
+. gen bf = black==1 & female==1
+
+. 
+. *latino male
+. gen lm = latino==1 & male==1
+
+. 
+. *latino female
+. gen lf = latino==1 & female==1
+
+. 
+. *black male seslow
+. gen bmlow = black==1 & male==1 & seslow==1
+
+. 
+. *black male sesmid
+. gen bmmid = black==1 & male==1 & sesmid==1
+
+. 
+. *black male seshigh
+. gen bmhigh = black==1 & male==1 & seshigh==1
+
+. 
+. *black female seslow
+. gen bflow = black==1 & female==1 & seslow==1
+
+. 
+. *black female sesmid
+. gen bfmid = black==1 & female==1 & sesmid==1
+
+. 
+. *black female seshigh
+. gen bfhigh = black==1 & female==1 & seshigh==1
+
+. 
+. *latino male seslow
+. gen lmlow = latino==1 & male==1 & seslow==1
+
+. 
+. *latino male sesmid
+. gen lmmid = latino==1 & male==1 & sesmid==1
+
+. 
+. *latino male seshigh
+. gen lmhigh = latino==1 & male==1 & seshigh==1
+
+. 
+. *latina female seslow
+. gen lflow = latino==1 & female==1 & seslow==1
+
+. 
+. *latina female sesmid
+. gen lfmid = latino==1 & female==1 & sesmid==1
+
+. 
+. *latina female seshigh
+. gen lfhigh = latino==1 & female==1 & seshigh==1
+
+. 
+. *black male efl
+. gen bme = black==1 & male==1 & esl==0
+
+. 
+. *black male esl
+. gen bms = black==1 & male==1 & esl==1
+
+. 
+. *black female efl
+. gen bfe = black==1 & female==1 & esl==0
+
+. 
+. *black female esl
+. gen bfs = black==1 & female==1 & esl==1
+
+. 
+. *latino male efl
+. gen lme = latino==1 & male==1 & esl==0
+
+. 
+. *latino male esl
+. gen lms = latino==1 & male==1 & esl==1
+
+. 
+. *latino female efl
+. gen lfe = latino==1 & female==1 & esl==0
+
+. 
+. *latino female esl
+. gen lfs = latino==1 & female==1 & esl==1
+
+. 
+. *black male efl seslow
+. gen bmelow = black==1 & male==1 & esl==0 & seslow==1
+
+. 
+. *black male efl sesmid
+. gen bmemid = black==1 & male==1 & esl==0 & sesmid==1
+
+. 
+. *black male efl seshigh
+. gen bmehigh = black==1 & male==1 & esl==0 & seshigh==1
+
+. 
+. *black male esl seslow
+. gen bmslow = black==1 & male==1 & esl==1 & seslow==1
+
+. 
+. *black male esl sesmid
+. gen bmsmid = black==1 & male==1 & esl==1 & sesmid==1
+
+. 
+. *black male esl seshigh
+. gen bmshigh = black==1 & male==1 & esl==1 & seshigh==1
+
+. 
+. *black female efl seslow
+. gen bfelow = black==1 & female==1 & esl==0 & seslow==1
+
+. 
+. *black female efl sesmid
+. gen bfemid = black==1 & female==1 & esl==0 & sesmid==1
+
+. 
+. *black female efl seshigh
+. gen bfehigh = black==1 & female==1 & esl==0 & seshigh==1
+
+. 
+. *black female esl seslow
+. gen bfslow = black==1 & female==1 & esl==1 & seslow==1
+
+. 
+. *black female esl sesmid
+. gen bfsmid = black==1 & female==1 & esl==1 & sesmid==1
+
+. 
+. *black female esl seshigh
+. gen bfshigh = black==1 & female==1 & esl==1 & seshigh==1
+
+. 
+. *latino male efl seslow
+. gen lmelow = latino==1 & male==1 & esl==0 & seslow==1
+
+. 
+. *latino male efl sesmid
+. gen lmemid = latino==1 & male==1 & esl==0 & sesmid==1
+
+. 
+. *latino male efl seshigh
+. gen lmehigh = latino==1 & male==1 & esl==0 & seshigh==1
+
+. 
+. *latino male esl seslow
+. gen lmslow = latino==1 & male==1 & esl==1 & seslow==1
+
+. 
+. *latino male esl sesmid
+. gen lmsmid = latino==1 & male==1 & esl==1 & sesmid==1
+
+. 
+. *latino male esl seshigh
+. gen lmshigh = latino==1 & male==1 & esl==1 & seshigh==1
+
+. 
+. *latina female efl seslow
+. gen lfelow = latino==1 & female==1 & esl==0 & seslow==1
+
+. 
+. *latina female efl sesmid
+. gen lfemid = latino==1 & female==1 & esl==0 & sesmid==1
+
+. 
+. *latina female efl seshigh
+. gen lfehigh = latino==1 & female==1 & esl==0 & seshigh==1
+
+. 
+. *latina female esl seslow
+. gen lfslow = latino==1 & female==1 & esl==1 & seslow==1
+
+. 
+. *latina female esl sesmid
+. gen lfsmid = latino==1 & female==1 & esl==1 & sesmid==1
+
+. 
+. *latina female esl seshigh
+. gen lfshigh = latino==1 & female==1 & esl==1 & seshigh==1
+
+. 
+. 
+. 
+. /////
+> *******CHECKING THE CONTENTS & IF ANY OVERLAPS EXIST
+. 
+. tabulate black latino
+
+   black=1 |        latino
+  latino=0 |         0          1 |     Total
+-----------+----------------------+----------
+         0 |         0      2,812 |     2,812 
+         1 |     2,215        499 |     2,714 
+-----------+----------------------+----------
+     Total |     2,215      3,311 |     5,526 
+
+
+. 
+. tabulate male female
+
+           |        female
+      male |         0          1 |     Total
+-----------+----------------------+----------
+         0 |         0      2,820 |     2,820 
+         1 |     2,913          0 |     2,913 
+-----------+----------------------+----------
+     Total |     2,913      2,820 |     5,733 
+
+
+. 
+. tabulate bmlow bmmid
+
+           |         bmmid
+     bmlow |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     4,357        707 |     5,064 
+         1 |       669          0 |       669 
+-----------+----------------------+----------
+     Total |     5,026        707 |     5,733 
+
+
+. 
+. tabulate bmmid bmhigh
+
+           |        bmhigh
+     bmmid |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     4,990         36 |     5,026 
+         1 |       707          0 |       707 
+-----------+----------------------+----------
+     Total |     5,697         36 |     5,733 
+
+
+. 
+. tabulate bmhigh bmlow
+
+           |         bmlow
+    bmhigh |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     5,028        669 |     5,697 
+         1 |        36          0 |        36 
+-----------+----------------------+----------
+     Total |     5,064        669 |     5,733 
+
+
+. 
+. tabulate lmlow lmmid
+
+           |         lmmid
+     lmlow |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     4,004        668 |     4,672 
+         1 |     1,061          0 |     1,061 
+-----------+----------------------+----------
+     Total |     5,065        668 |     5,733 
+
+
+. 
+. tabulate lmmid lmhigh
+
+           |        lmhigh
+     lmmid |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     5,030         35 |     5,065 
+         1 |       668          0 |       668 
+-----------+----------------------+----------
+     Total |     5,698         35 |     5,733 
+
+
+. 
+. tabulate lmhigh lmlow
+
+           |         lmlow
+    lmhigh |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     4,637      1,061 |     5,698 
+         1 |        35          0 |        35 
+-----------+----------------------+----------
+     Total |     4,672      1,061 |     5,733 
+
+
+. 
+. tabulate bflow bfmid
+
+           |         bfmid
+     bflow |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     4,468        661 |     5,129 
+         1 |       604          0 |       604 
+-----------+----------------------+----------
+     Total |     5,072        661 |     5,733 
+
+
+. 
+. tabulate bfmid bfhigh
+
+           |        bfhigh
+     bfmid |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     5,035         37 |     5,072 
+         1 |       661          0 |       661 
+-----------+----------------------+----------
+     Total |     5,696         37 |     5,733 
+
+
+. 
+. tabulate bfhigh bflow
+
+           |         bflow
+    bfhigh |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     5,092        604 |     5,696 
+         1 |        37          0 |        37 
+-----------+----------------------+----------
+     Total |     5,129        604 |     5,733 
+
+
+. 
+. tabulate lflow lfmid
+
+           |         lfmid
+     lflow |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     4,020        704 |     4,724 
+         1 |     1,009          0 |     1,009 
+-----------+----------------------+----------
+     Total |     5,029        704 |     5,733 
+
+
+. 
+. tabulate lfmid lfhigh
+
+           |        lfhigh
+     lfmid |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     4,991         38 |     5,029 
+         1 |       704          0 |       704 
+-----------+----------------------+----------
+     Total |     5,695         38 |     5,733 
+
+
+. 
+. tabulate lfhigh lflow
+
+           |         lflow
+    lfhigh |         0          1 |     Total
+-----------+----------------------+----------
+         0 |     4,686      1,009 |     5,695 
+         1 |        38          0 |        38 
+-----------+----------------------+----------
+     Total |     4,724      1,009 |     5,733 
+
+
+. 
+. local varlist "score score_q black latino male female esl bmlow bmmid bmhigh bflow bfmid bfhigh lmlow lmmid lmhigh lflow lfmid 
+> lfhigh"
+
+. 
+. summarize `varlist'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+       score |      5733    47.51617    9.371691    24.0999    82.1876
+     score_q |      5733    2.658469    1.347459          1          5
+       black |      5526    .4911328    .4999666          0          1
+      latino |      5733     .613117     .487079          0          1
+        male |      5733    .5081109    .4999778          0          1
+-------------+--------------------------------------------------------
+      female |      5733    .4918891    .4999778          0          1
+         esl |      5725    .2214847    .4152823          0          1
+       bmlow |      5733    .1166928    .3210819          0          1
+       bmmid |      5733    .1233211    .3288341          0          1
+      bmhigh |      5733    .0062794    .0790006          0          1
+-------------+--------------------------------------------------------
+       bflow |      5733     .105355     .307037          0          1
+       bfmid |      5733    .1152974    .3194084          0          1
+      bfhigh |      5733    .0064539    .0800833          0          1
+       lmlow |      5733    .1850689    .3883873          0          1
+       lmmid |      5733    .1165184    .3208735          0          1
+-------------+--------------------------------------------------------
+      lmhigh |      5733     .006105    .0779025          0          1
+       lflow |      5733    .1759986    .3808522          0          1
+       lfmid |      5733    .1227978    .3282336          0          1
+      lfhigh |      5733    .0066283    .0811511          0          1
+
+. 
+. local varlist2 "bm bme bms bmelow bmemid bmehigh bmslow bmsmid bmshigh lm lme lms lmelow lmemid lmehigh lmslow lmsmid lmshigh b
+> f bfe bfs bfelow bfemid bfehigh bfslow bfsmid bfshigh lf lfe lfs lfelow lfemid lfehigh lfslow lfsmid lfshigh"
+
+. 
+. summarize `varlist2'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+          bm |      5733    .2462934     .430889          0          1
+         bme |      5733    .2244898    .4172823          0          1
+         bms |      5733    .0212803    .1443298          0          1
+      bmelow |      5733    .1039595    .3052347          0          1
+      bmemid |      5733    .1142508    .3181434          0          1
+-------------+--------------------------------------------------------
+     bmehigh |      5733    .0062794    .0790006          0          1
+      bmslow |      5733      .01221    .1098318          0          1
+      bmsmid |      5733    .0090703    .0948135          0          1
+     bmshigh |      5733           0           0          0          0
+          lm |      5733    .3076923    .4615787          0          1
+-------------+--------------------------------------------------------
+         lme |      5733    .2028606    .4021647          0          1
+         lms |      5733    .1043084    .3056868          0          1
+      lmelow |      5733     .107797    .3101509          0          1
+      lmemid |      5733    .0907029    .2872113          0          1
+     lmehigh |      5733    .0043607    .0658973          0          1
+-------------+--------------------------------------------------------
+      lmslow |      5733    .0769231    .2664926          0          1
+      lmsmid |      5733     .025641    .1580757          0          1
+     lmshigh |      5733    .0017443    .0417319          0          1
+          bf |      5733    .2271062    .4189983          0          1
+         bfe |      5733    .2115821    .4084657          0          1
+-------------+--------------------------------------------------------
+         bfs |      5733    .0153497    .1229502          0          1
+      bfelow |      5733     .095587    .2940496          0          1
+      bfemid |      5733    .1095413    .3123443          0          1
+     bfehigh |      5733    .0064539    .0800833          0          1
+      bfslow |      5733    .0095936    .0974844          0          1
+-------------+--------------------------------------------------------
+      bfsmid |      5733    .0057561    .0756572          0          1
+     bfshigh |      5733           0           0          0          0
+          lf |      5733    .3054247    .4606273          0          1
+         lfe |      5733    .2005931     .400479          0          1
+         lfs |      5733    .1046572     .306138          0          1
+-------------+--------------------------------------------------------
+      lfelow |      5733      .09925    .2990234          0          1
+      lfemid |      5733    .0959358    .2945289          0          1
+     lfehigh |      5733    .0054073    .0733416          0          1
+      lfslow |      5733    .0765742    .2659379          0          1
+      lfsmid |      5733     .026862    .1616942          0          1
+-------------+--------------------------------------------------------
+     lfshigh |      5733     .001221    .0349245          0          1
+
+. 
+. 
+. /// generating URBANICITY INFORMATION
+> 
+. sum X1LOCALE
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+    X1LOCALE |      5733    2.283447    1.129784          1          4
+
+. codebook X1LOCALE
+
+---------------------------------------------------------------------------------------------------------------------------------
+X1LOCALE                                                                                            X1 School locale (urbanicity)
+---------------------------------------------------------------------------------------------------------------------------------
+
+                  type:  numeric (double)
+                 label:  X1LOCALE
+
+                 range:  [1,4]                        units:  1
+         unique values:  4                        missing .:  0/5733
+
+            tabulation:  Freq.   Numeric  Label
+                          1693         1  City
+                          2105         2  Suburb
+                           552         3  Town
+                          1383         4  Rural
+
+. 
+. generate rural = X1LOCALE==4
+
+. generate suburban = X1LOCALE==3 | X1LOCALE==2
+
+. generate urban = X1LOCALE==1
+
+. 
+. local urbanicity "rural suburban urban"
+
+. summarize `urbanicity'
+
+    Variable |       Obs        Mean    Std. Dev.       Min        Max
+-------------+--------------------------------------------------------
+       rural |      5733     .241235    .4278698          0          1
+    suburban |      5733    .4634572    .4987063          0          1
+       urban |      5733    .2953079    .4562208          0          1
+
+. 
+. 
+. 
+. 
+. 
+. ////////
+> **--SAVING DATA SET TO ANALYSIS FOLDER--** 
+. 
+. *HOME
+. *save "/Users/Nathan/Dropbox/Nathan's Dissertation/Data/Analysis/01_DissertationData_Step1", replace
+. 
+. *WORK
+. save "C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Analysis\01_DissertationData_Step1", replace
+file C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Analysis\01_DissertationData_Step1.dta saved
+
+. 
+. log close
+      name:  <unnamed>
+       log:  C:\Users\nalexander\Dropbox\Nathan's Dissertation\Data\Programs\01_DissertationData_Step1.log
+  log type:  text
+ closed on:  19 Oct 2012, 16:27:40
+---------------------------------------------------------------------------------------------------------------------------------

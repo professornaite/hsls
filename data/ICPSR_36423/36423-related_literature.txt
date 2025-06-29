@@ -1,0 +1,2128 @@
+Bibliography
+High School Longitudinal Study, 2009-2013 [United States]
+
+This bibliography includes published and unpublished works that are related 
+to ICPSR study 36423. It includes works that are based on primary
+or secondary analysis of the data, or which describe or critique those
+data or the collection methodology. 
+
+If you publish a work or know of other works that are based on these data,
+please send the complete citation and name of the ICPSR study used to:
+icpsr-biblio-notify@umich.edu 
+
+
+1. Ackert, Elizabeth, "Segregation paradox? School racial/ethnic and
+socioeconomic composition and racial/ethnic differences in engagement."
+Social Science Research. 2018, 70, 144 - 162. DOI:
+10.1016/j.ssresearch.2017.10.010
+
+2. Al-Taher, Eman Basil, "Immigrant Educational Achievement: The Roles of
+Bilingualism Expectations and Generation." Thesis, University of North
+Carolina at Charlotte, 2017.
+
+3. Alexander, Nathan N., "Statistical Models of Identity and Self-efficacy
+in Mathematics on a National Sample of Black Adolescents From HSLS: 09."
+Dissertation, Columbia University, 2015.
+
+4. Alhadabi, Amal, "Individual and contextual effects on science identity
+among American ninth-grade students (HSLS:09): hierarchical linear
+modeling." Research in Science and Technological Education. In Press 2021,.
+DOI: 10.1080/02635143.2021.1972959
+
+5. Alhadabi, Amal, "Science interest, utility, self-efficacy, identity, and
+science achievement among high school students: An application of SEM
+tree." Frontiers in Psychology. 2021, 12,. DOI: 10.3389/fpsyg.2021.634120
+
+6. Alleyne, Akilah S., "Comparing U.S. Born and Immigrant Youth: The
+Effects of Social Capital on Plans to Attend College." dissertation,
+University of Delaware, 2017.
+
+7. Alvarado, Steven Elias; An, Brian P., "Race, friends, and college
+readiness: Evidence from the High School Longitudinal Study." Race and
+Social Problems. 2015, 150 - 167. DOI: 10.1007/s12552-015-9146-5
+
+8. Alvarado, Steven Elias; Muniz, Paul, "Racial and ethnic heterogeneity in
+the effect of MESA on AP STEM coursework and college STEM major
+aspirations." Research in Higher Education. Jan 20, 2018, 59, (7), 933 -
+957. DOI: 10.1007/s11162-018-9493-3
+
+9. Alzahrani, Asma; Beh, Eric J.; Stojanovski, Elizabeth, "Exploring the
+association between self-efficacy and future utility beliefs in
+mathematics: A practical tutorial on correspondence analysis." PLOS One.
+2023, 18, (3),. DOI: 10.1371/journal.pone.0282696
+
+10. Ames, T., "Does career and technical education in high school increase
+the odds of college enrollment?." Journal of Career and Technical
+Education. 2021, 36, (1),. DOI: 10.21061/jtce.v35i1.a4
+
+11. Anderman, Eric M.; Ha, Seung Yon; Liu, Xingfeiyue, "Academic
+achievement and postsecondary educational attainment of domestically and
+internationally adopted youth." Adoption Quarterly. In Press 2021,. DOI:
+10.1080/10926755.2021.1978025
+
+12. Anderman, Eric M.; Koenka, Alison C.; Anderman, Lynley H.; Won,
+Sungjun, "Math and science motivation in internationally adopted
+adolescents." School Psychology Quarterly. Sep 2018, 33, (3), 469 - 481.
+DOI: 10.1037/spq0000276
+
+13. Andersen, Lori; Chen, Jason A., "Do high-ability students disidentify
+with science? A descriptive study of U.S. ninth graders in 2009." Science
+Education. 2015, 100, (1), 57 - 77. DOI: 10.1002/sce.21197
+
+14. Andersen, Lori; Cross, Tracy L., "Are students with high ability in
+math more motivated in math and science than other students?." Roeper
+Review. 2014, 36, (4), 221 - 234. DOI: 10.1080/02783193.2014.945221
+
+15. Andersen, Lori; Ward, Thomas J., "Expectancy-value models for the STEM
+persistence plans of ninth-grade, high-ability students: A comparison
+between Black, Hispanic, and White students." Science Education. 2014, 98,
+(2), 216 - 242. DOI: 10.1002/sce.21092
+
+16. Anderson, Kenneth Alonzo, "Examining organizational practices that
+predict persistence among high-achieving Black males in high school."
+Teachers College Record. 2016, 118, (6), 1 - 26.
+Abstract: https://eric.ed.gov/?id=EJ1100382
+
+17. Arthur, Alfred Nunoo, "Three Essays on Education and Labor Market
+Outcomes of High School Experiences." Dissertation, Iowa State University,
+2022.
+Abstract: https://eric.ed.gov/?id=EJ1100382
+
+18. Ashford, Shetay N.; Lanehart, Rheta E.; Kersaint, Gladis K.; Lee,
+Reginald S.; Kromrey, Jeffrey D., "STEM pathways: Examining persistence in
+rigorous math and science course taking." Journal of Science Education and
+Technology. Nov 11, 2016, 25, 961 - 975. DOI: 10.1007/s10956-016-9654-0
+Abstract: https://eric.ed.gov/?id=EJ1100382
+
+19. Asker, Erdal; Brunner, Eric; Ross, Stephen, "The Impact of School
+Spending on Civic Engagement: Evidence from School Finance Reforms." NBER
+Working Paper No. 30711. Cambridge, MA: National Bureau of Economic
+Research, 2022. DOI: 10.3386/w30711
+Abstract: https://www.nber.org/papers/w30711
+Full text PDF: https://www.nber.org/system/files/working_papers/w30711/w30711.pdf
+
+20. Baker, Audrea, "Are There Effects of Self-Efficacy, Interest, and
+Outcome Expectancy in STEM High Schools?." Dissertation, University of
+Memphis, 2021.
+Abstract: https://www.nber.org/papers/w30711
+Full text PDF: https://www.nber.org/system/files/working_papers/w30711/w30711.pdf
+
+21. Baker, Dominique J.; Bastedo, Michael N., "What if we leave it up to
+chance? Admissions lotteries and equitable access at selective colleges."
+Educational Researcher. In Press 2021,. DOI: 10.3102/0013189X211055494
+Abstract: https://www.nber.org/papers/w30711
+Full text PDF: https://www.nber.org/system/files/working_papers/w30711/w30711.pdf
+
+22. Barr, Ashley B., "Family socioeconomic status, family health, and
+changes in students' math achievement across high school: A mediational
+model." Social Science and Medicine. 2015, 140, 27 - 34. DOI:
+10.1016/j.socscimed.2015.06.028
+Abstract: https://www.nber.org/papers/w30711
+Full text PDF: https://www.nber.org/system/files/working_papers/w30711/w30711.pdf
+
+23. Bean, Nathan; Gnadt, Amanda; Maupin, Nicole; White, Sherry A.;
+Andersen, Lori, "Mind the gap: Student researchers use secondary data to
+explore disparities in STEM education." Prairie Journal of Educational
+Research. 2016, 1, (1), 32 - 53. DOI: 10.4148/2373-0994.1002
+Abstract: https://www.nber.org/papers/w30711
+Full text PDF: https://www.nber.org/system/files/working_papers/w30711/w30711.pdf
+
+24. Benitez, Julieth Diaz, "Relationships among Behavioral Engagement,
+Self-Efficacy, Academic Achievement, and Career Choice among Middle School
+Mathematics Students." thesis, Florida State University, 2017.
+Full text: https://diginole.lib.fsu.edu/islandora/object/fsu%3A552054/
+
+25. Berkowitz, Kelsey L., "The Relationship Between Participation in Career
+Exploration Activities and High School Graduation." Thesis, Georgetown
+University, 2018.
+Full text: https://diginole.lib.fsu.edu/islandora/object/fsu%3A552054/
+
+26. Bible, Jacqueline; Lardier, David T.; Perrone, Frank; van Eeden-
+Moorefield, Brad, "Stepfamily involvement in and out of school and
+(step)children's college preparation behaviors: A latent cluster analysis."
+Journal of Family Issues. 2021,. DOI: 10.1177/0192513X21993874
+Full text: https://diginole.lib.fsu.edu/islandora/object/fsu%3A552054/
+
+27. Bittinger, Joshua D., "STEM Pipeline for Students with Disabilities:
+From High School to Intentions to Major in STEM." Dissertation, University
+of Massachusetts Amherst, 2018.
+Full text: https://diginole.lib.fsu.edu/islandora/object/fsu%3A552054/
+
+28. Bohrnstedt, George W.; Cohen, Emma D.; Yee, Darrick; Broer, Markus,
+"Mathematics identity and discrepancies between self-and reflected
+appraisals: Their relationships with grade 12 mathematics achievement using
+new evidence from a U.S. national study." Social Psychology of Education.
+2021, 24, 763 - 788. DOI: 10.1007/s11218-021-09631-0
+Full text: https://diginole.lib.fsu.edu/islandora/object/fsu%3A552054/
+
+29. Bolds, Tashera, "A Structural and Intersectional Analysis of High
+School Students' STEM Career Development Using a Social Cognitive Career
+Theory Framework." Dissertation, Syracuse University, 2017.
+Full text: https://diginole.lib.fsu.edu/islandora/object/fsu%3A552054/
+
+30. Boyce, Serena, "Disparities within School Discipline: An Examination of
+Race, English Language Learner Status, and Suspension." Thesis, Minnesota
+State University, Mankato, 2020.
+Full text: https://diginole.lib.fsu.edu/islandora/object/fsu%3A552054/
+
+31. Bozick, Robert; Malchiodi, Alessandro; Miller, Trey, "Premigration
+school quality, time spent in the United States, and the math achievement
+of Immigrant high school students." Demography. 2016, 53, (5), 1477 - 1498.
+DOI: 10.1007/s13524-016-0497-3
+Full text: https://diginole.lib.fsu.edu/islandora/object/fsu%3A552054/
+
+32. Bradley-Lambright, Portia E., "Examining School Counselor Influence on
+the Placement of Ninth-Grade Students into Mathematics Courses: An Analysis
+of the High School Longitudinal Study of 2009." Dissertation, North
+Carolina State University, 2016.
+Abstract: https://repository.lib.ncsu.edu/handle/1840.16/10954
+
+33. Briggs, Calvin, "Mathematics: Self-efficacy, Identity, and Achievement
+Among African American Males from the High School Longitudinal Study."
+Dissertation, Alabama State University, 2014.
+Full text: https://search.proquest.com/docview/1557817457?pq-origsite=gscholar
+
+34. Bromberg, Marni; Theokas, Christina, "Meandering toward Graduation:
+Transcript Outcomes of High School Graduates." Washington, D.C.: Education
+Trust, April 2016.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED566663.pdf
+Graduation rates have reached an all-time high and postsecondary enrollment
+rates are steadily rising in this country. However, thousands of those new
+college students are testing into remedial reading, writing, or math
+courses because they don't have the foundation to perform at the levels
+demanded in college classes. Employers, too, report that high school
+graduates don't have the basic foundational skills to start in entry-level
+positions. Are students being exposed to the foundational content that
+would prepare them to achieve their postsecondary goals? Are they being
+afforded experiences that groom them to problem solve, study effectively,
+and work productively in teams? To get better answers to these questions,
+the authors dug into the most recent national database of high school
+transcripts to find out what information it could provide about the
+experiences and preparation of this nation's graduates. How many young
+people are completing a full college- and career-prep curriculum? How many
+also have grades that show evidence of mastery? And how do those patterns
+differ by race and socioeconomic status as well as students' own
+aspirations? The data suggest that students are meandering toward
+graduation. Rather than ensuring students have access to a cohesive
+curriculum that aligns high school coursework and students' future goals,
+high schools are prioritizing credit accrual, which treats graduation as
+the end goal. These data call attention to how far the nation has yet to
+travel to assure that all students--and most especially students from
+disadvantages backgrounds and students of color--are fully prepared to take
+advantage of the full range of opportunities that await them after high
+school. Instead of being prepared for college "and" career, many of the
+nation's students turn out to have been prepared for neither.
+
+35. Brookover, Dana, "The Relationship between Access to School Counseling
+and Students' Attainment and Persistence in Postsecondary and STEM
+Education Outcomes." Dissertation, Virginia Commonwealth University, 2020.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED566663.pdf
+Graduation rates have reached an all-time high and postsecondary enrollment
+rates are steadily rising in this country. However, thousands of those new
+college students are testing into remedial reading, writing, or math
+courses because they don't have the foundation to perform at the levels
+demanded in college classes. Employers, too, report that high school
+graduates don't have the basic foundational skills to start in entry-level
+positions. Are students being exposed to the foundational content that
+would prepare them to achieve their postsecondary goals? Are they being
+afforded experiences that groom them to problem solve, study effectively,
+and work productively in teams? To get better answers to these questions,
+the authors dug into the most recent national database of high school
+transcripts to find out what information it could provide about the
+experiences and preparation of this nation's graduates. How many young
+people are completing a full college- and career-prep curriculum? How many
+also have grades that show evidence of mastery? And how do those patterns
+differ by race and socioeconomic status as well as students' own
+aspirations? The data suggest that students are meandering toward
+graduation. Rather than ensuring students have access to a cohesive
+curriculum that aligns high school coursework and students' future goals,
+high schools are prioritizing credit accrual, which treats graduation as
+the end goal. These data call attention to how far the nation has yet to
+travel to assure that all students--and most especially students from
+disadvantages backgrounds and students of color--are fully prepared to take
+advantage of the full range of opportunities that await them after high
+school. Instead of being prepared for college "and" career, many of the
+nation's students turn out to have been prepared for neither.
+
+36. Brookover, Dana L., "Access to school counseling and the connection to
+postsecondary STEM outcomes." Professional Counselor. 2021, 11, (4), 383 -
+399. DOI: 10.15241/dlb.11.4.383
+Full text PDF: https://files.eric.ed.gov/fulltext/ED566663.pdf
+Graduation rates have reached an all-time high and postsecondary enrollment
+rates are steadily rising in this country. However, thousands of those new
+college students are testing into remedial reading, writing, or math
+courses because they don't have the foundation to perform at the levels
+demanded in college classes. Employers, too, report that high school
+graduates don't have the basic foundational skills to start in entry-level
+positions. Are students being exposed to the foundational content that
+would prepare them to achieve their postsecondary goals? Are they being
+afforded experiences that groom them to problem solve, study effectively,
+and work productively in teams? To get better answers to these questions,
+the authors dug into the most recent national database of high school
+transcripts to find out what information it could provide about the
+experiences and preparation of this nation's graduates. How many young
+people are completing a full college- and career-prep curriculum? How many
+also have grades that show evidence of mastery? And how do those patterns
+differ by race and socioeconomic status as well as students' own
+aspirations? The data suggest that students are meandering toward
+graduation. Rather than ensuring students have access to a cohesive
+curriculum that aligns high school coursework and students' future goals,
+high schools are prioritizing credit accrual, which treats graduation as
+the end goal. These data call attention to how far the nation has yet to
+travel to assure that all students--and most especially students from
+disadvantages backgrounds and students of color--are fully prepared to take
+advantage of the full range of opportunities that await them after high
+school. Instead of being prepared for college "and" career, many of the
+nation's students turn out to have been prepared for neither.
+
+37. Bryan, Julia; Kim, Jungnam; Liu, Chang, "School Counseling College-
+Going Culture: Counselors' Influence on Students' College-Going Decisions."
+Preprint. 2021..
+Full text PDF: https://www.researchgate.net/profile/Julia-Bryan/publication/353467330_School_Counseling_College-Going_Culture_Counselors'_Influence_on_Students'_College-Going_Decisions_PREPRINT/links/60ff50401e95fe241a8e751a/School-Counseling-College-Going-Culture-Counselors-Influence-on-Students-College-Going-Decisions-PREPRINT.pdf
+
+38. Butler, Marilyn L., "Untying the Double Bind: The Role of Personal and
+Environmental Characteristics in the Institutional Selectivity of African
+American Women." Dissertation, Gwynedd Mercy University, 2021.
+Full text PDF: https://www.researchgate.net/profile/Julia-Bryan/publication/353467330_School_Counseling_College-Going_Culture_Counselors'_Influence_on_Students'_College-Going_Decisions_PREPRINT/links/60ff50401e95fe241a8e751a/School-Counseling-College-Going-Culture-Counselors-Influence-on-Students-College-Going-Decisions-PREPRINT.pdf
+
+39. Cahalan, M.; Perna, L.W.; Yamashita, M.; Wright, J.; Santillan, M.,
+"Indicators of Higher Education Equity in the United States: 2018
+Historical Trend Report." Philadelphia, PA: The Pell Institute for the
+Study of Opportunity in
+Higher Education, 2018.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED583543.pdf
+
+40. Carcirieri, Ava T., "Grade Expectations: The Interaction of Race,
+Gender, School Culture, and Students' Scholastic Expectations." Thesis,
+University of Delaware, 2015.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED583543.pdf
+
+41. Carlson, Susan E., "Identifying Students at Risk of Dropping out:
+Indicators and Thresholds Using ROC Analysis." Dissertation, George Fox
+University, 2018.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED583543.pdf
+
+42. Carolan, Brian V., "Assessing the adaptation of adolescents'
+educational expectations: Variations by gender." Social Psychology of
+Education. 2017, 20, (2), 237 - 257. DOI: 10.1007/s11218-017-9377-y
+Full text PDF: https://files.eric.ed.gov/fulltext/ED583543.pdf
+
+43. Carolan, Brian V., "Friends' plans for college and adolescents'
+educational expectations: An instrumental variable approach." International
+Journal of Adolescence and Youth. 2018, 23, (3), 334 - 346. DOI:
+10.1080/02673843.2017.1371615
+Full text PDF: https://files.eric.ed.gov/fulltext/ED583543.pdf
+
+44. Champion, Joe; Mesa, Vilma, "Factors Affecting Calculus Completion
+Among U.S High School Students." The Role of Calculus in the Transition
+from High School to College Mathematics. Washington, DC: Mathematical
+Association of America; National Council of Teachers of Mathematics, March
+17-19, 2016.
+Full text PDF: https://www.maa.org/sites/default/files/RoleOfCalc_rev_0.pdf#page=15
+
+45. Chen, Han, "Statistical Methods for Genetic Association Studies: Multi-
+cohort and Rare Genetic Variants Approaches." dissertation, Boston
+University, 2013.
+Full text PDF: https://www.maa.org/sites/default/files/RoleOfCalc_rev_0.pdf#page=15
+
+46. Chen, X.; Duprey, M.A.; Ritchie, N.S.; Caves, L.R.; Pratt, D.J.;
+Wilson, D.H.; Brown, F.S.; Leu, K., "High School Longitudinal Study of 2009
+(HSLS:09): A First Look at the Postsecondary Transcripts and Student
+Financial Aid Records of Fall 2009 Ninth Graders." Washington, DC: National
+Center for Education Statistics, 2020.
+Full text PDF: https://nces.ed.gov/pubs2020/2020003.pdf
+
+47. Cheng, Dorothy A., "Three Essays on K-12 School Discipline."
+Dissertation, University of Wisconsin-Madison, 2017.
+Full text PDF: https://nces.ed.gov/pubs2020/2020003.pdf
+
+48. Childs, Davinah S., "Effects of Math Identity and Learning
+Opportunities on Racial Differences in Math Engagement, Advanced Course-
+Taking, and STEM Aspiration." Dissertation, Temple University, 2017.
+Full text PDF: https://nces.ed.gov/pubs2020/2020003.pdf
+
+49. Cholewa, Blaire; Burkhardt, Christina K.; Hull, Michael F., "Are school
+counselors impacting underrepresented students' thinking about
+postsecondary education? A nationally representative study." Professional
+School Counseling. 2015, 19, (1), 144 - 154. DOI: 10.5330/1096-2409-
+19.1.144
+Full text PDF: https://nces.ed.gov/pubs2020/2020003.pdf
+
+50. Cholewa, Blaire; Hull, Michael F.; Babcock, Catherine R.; Smith,
+Alexandre D., "Predictors and academic outcomes associated with in-school
+suspension." School Psychology Quarterly. Jun 2018, 33, (2), 191 - 199.
+DOI: 10.1037/spq0000213
+Full text PDF: https://nces.ed.gov/pubs2020/2020003.pdf
+
+51. Conger, Dylan; Long, Mark C.; McGhee, Raymond, "Advanced Placement and
+Initial College Enrollment: Evidence from an Experiment." EdWorkingPaper
+No. 20-340. Providence, RI: Brown University, Annenberg Institute, Dec
+2020.
+Abstract: https://eric.ed.gov/?id=ED610263
+Full text PDF: https://files.eric.ed.gov/fulltext/ED610263.pdf
+
+52. Cooper, Michael; Farkas, George, "High school math and motivation for
+autistic students." Journal of Autism and Developmental Disorders. In Press
+2022,. DOI: 10.1007/s10803-022-05522-1
+Abstract: https://eric.ed.gov/?id=ED610263
+Full text PDF: https://files.eric.ed.gov/fulltext/ED610263.pdf
+
+53. Crispin, Laura M.; Beck, Molly I., "Disparities in museum attendance
+among youth over two decades: An empirical analysis of who attends and how
+often." Arts Education Policy Review. In Press 2023,. DOI:
+10.1080/10632913.2023.2187499
+Abstract: https://eric.ed.gov/?id=ED610263
+Full text PDF: https://files.eric.ed.gov/fulltext/ED610263.pdf
+
+54. Cruze, Angela N., "Latinx High School Students' Math/Science
+Motivational Beliefs Predicting AP Math and AP Science Enrollment and the
+Role of Educators." Dissertation, University of Arizona, 2022.
+Abstract: https://repository.arizona.edu/handle/10150/664974
+
+55. Dalton, Ben; Ingels, Steven J.; Fritch, L., "High School Longitudinal
+Study of 2009 (HSLS:09): 2013 Update and High School Transcript Study: A
+First Look at Fall 2009 Ninth-Graders in 2013." NCES 2015-037rev.
+Washington, DC: U.S. Department of Education, National Center for Education
+Statistics (NCES), Aug 2016.
+Abstract: https://eric.ed.gov/?id=ED578883
+Full text PDF: https://files.eric.ed.gov/fulltext/ED578883.pdf
+
+56. Davison, Mark L.; Davenport,  Ernest C., Jr.; Kohli, Nidhi; Kang, Yi;
+Park, Kyungin, "Addressing quantitative and qualitative hypotheses using
+regression models with equality restrictions and predictors measured in
+common units." Multivariate Behavioral Research. 2020, 55, (2),. DOI:
+10.1080/00273171.2020.1754154
+Abstract: https://eric.ed.gov/?id=ED578883
+Full text PDF: https://files.eric.ed.gov/fulltext/ED578883.pdf
+
+57. DeVigal, Alexis J., "Stereotype Threat and Effects of Students'
+Perception of Their Math Teacher's Fairness on Their Math Self-Efficacy."
+Thesis, Portland State University, 2017. DOI: 10.15760/etd.5883
+Abstract: https://eric.ed.gov/?id=ED578883
+Full text PDF: https://files.eric.ed.gov/fulltext/ED578883.pdf
+
+58. Degner, Katherine Marie, "Demography as Destiny the Role of Parental
+Connoisseurship and Mathematics Course Taking Patterns Among High School
+Students." Dissertation, University of Iowa, 2012.
+Abstract: https://eric.ed.gov/?id=ED578883
+Full text PDF: https://files.eric.ed.gov/fulltext/ED578883.pdf
+
+59. DiStefano, Christine; Odero, Geophrey; Starrett, Angela, "An
+introduction to machine learning for educational researchers." In Machine
+Learning in Educational Sciences. 11 - 30, Singapore: Springer Nature,2024.
+DOI: 10.1007/978-981-99-9379-6_2
+Abstract: https://eric.ed.gov/?id=ED578883
+Full text PDF: https://files.eric.ed.gov/fulltext/ED578883.pdf
+
+60. Diaz, Julieth P., "Relationships Among Behavioral Engagement, Self-
+Efficacy, Academic Achievement, And Career Choice Among Middle
+Schoolmathematics Students: Race And Gender Differences." thesis, Florida
+State University, 2017.
+Full text: https://search.proquest.com/docview/1985676192?pq-origsite=gscholar
+
+61. Dominguez, Roopa P., "Perceived Barriers to Higher Education Among
+First-Generation and Non-First-Generation Latino Male High School
+Students." Dissertation, University of Miami, 2015.
+Full text: https://search.proquest.com/docview/1985676192?pq-origsite=gscholar
+
+62. Dong, Han; Cirillo, Cinzia; Diana, Marco, "Activity involvement and
+time spent on computers for leisure: an econometric analysis on the
+American Time Use Survey dataset." Transportation. 2018, 45, (2), 429 -
+449. DOI: 10.1007/s11116-017-9789-8
+Full text: https://search.proquest.com/docview/1985676192?pq-origsite=gscholar
+
+63. Duppong Hurley, Kristin; Lambert, Matthew C.; January, Stacy-Ann A.;
+Huscroft D'Angelo, Jacqueline, "Confirmatory factor analyses comparing
+parental involvement frameworks with secondary students." Psychology in the
+Schools. 2017, 54, (9), 947 - 964. DOI: 10.1002/pits.22039
+Full text: https://search.proquest.com/docview/1985676192?pq-origsite=gscholar
+
+64. Edosomwan, Kristian; Williams, John A., III, "Double jeopardy?
+Examining the influence of mathematics tracking on in-school suspensions
+through an intersectionality framework." School Science and Mathematics. In
+Press 2024,. DOI: 10.1111/ssm.12607
+Full text: https://search.proquest.com/docview/1985676192?pq-origsite=gscholar
+
+65. Edwin, Mary; Prescod, Diandra J.; Bryan, Julia, "Profiles of high
+school students' STEM career aspirations." Career Development Quarterly.
+2019, 67, (3), 255 - 263. DOI: 10.1002/cdq.12194
+Full text: https://search.proquest.com/docview/1985676192?pq-origsite=gscholar
+
+66. Elpus, Kenneth, "Access to arts education in America: The availability
+of visual art, music, dance, and theater courses in U.S. high schools."
+Arts Education Policy Review. in press 2020,. DOI:
+10.1080/10632913.2020.1773365
+Full text: https://search.proquest.com/docview/1985676192?pq-origsite=gscholar
+
+67. Elpus, Kenneth, "Understanding the Availability of Arts Education in
+U.S. High Schools." n.d...
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+68. Elpus, Kenneth; Abril, Carlos R., "Who enrolls in high school music? A
+national profile of U.S. students, 2009-2013." Journal of Research in Music
+Education. 2019, 1 - 16. DOI: 10.1177/0022429419862837
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+69. Engberg, Mark E.; Gilbert, Aliza J., "The counseling opportunity
+structure: Examining correlates of four-year college-going rates." Research
+in Higher Education. 2014, 55, 219 - 244. DOI: 10.1007/s11162-013-9309-4
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+70. Ephraim, Louis, "An Examination of the Relationships among High School
+Students' School Engagement, Socioeconomic Status, Mathematics Self-
+Efficacy, and Mathematics Achievement." Dissertation, Hampton University,
+2021.
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+71. Fajardo, I.; Hernandez, J.M.; Munoz, J., "Latino male high school math
+achievement: The influential role of psychosociocultural factors." In
+Saenz, V.B.; Ponjuan, L.; Lopez Figueroa, J., Ensuring the Success of
+Latino Males in Higher Education: A National Imperative. Sterling, VA:
+Stylus Publishing, LLC,2016.
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+72. Fernandez, Luis Miguel; Nguyen, Ursula; Callahan, Rebecca, "Learners'
+mathematics identity and achievement: Where does the teacher come in?."
+International Journal of Mathematical Education in Science and Technology.
+In Press 2022,. DOI: 10.1080/0020739X.2022.2117657
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+73. Fidan, Perihan, "The Mediating Effect of High School Students'
+Mathematics Interest on the Relationship Between Mathematics Self-Efficacy
+and Student-Level Factors." Dissertation, Tennessee Technological
+University, 2017.
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+74. Fitzpatrick, Dan, "Challenges mitigating a Darwinian application of
+social capital: How specific advising activities by high school counselors
+shift measures of college readiness but not college-going." Research in
+Higher Education. Sep 3, 2019,. DOI: 10.1007/s11162-019-09575-7
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+75. Flaster, Allyson, "Kids, college, and capital: Parental financial
+support and college choice." Research in Higher Education. 2018, 59, 979 -
+1020. DOI: 10.1007/s11162-018-9496-0
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+76. Fong, Carlton J.; Kremer, Kristen P.; Hill-Troglin Cox, Christie;
+Lawson, Christie A., "Expectancy-value profiles in math and science: A
+person-centered approach to cross-domain motivation with academic and STEM-
+related outcomes." Contemporary Educational Psychology. 2021, 65,. DOI:
+10.1016/j.cedpsych.2021.101962
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+77. Forbes, Erin R.T., "Steam Education in High School and Beyond: A
+Quantitative Investigation of Arts and STEM Using the High School
+Longitudinal Study of 2009." Dissertation, University of Houston-Clear
+Lake, 2018.
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+78. Ford, James M., Jr., "Revising Middleton's Model of Mathematics
+Achievement and Exploring Ethnic Differences Across White, Black, and
+Hispanic Adolescents." Dissertation, University of Memphis, 2017.
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+79. Froiland, J.M; Davison, M.L.; Worrell, F.C., "Aloha teachers: Teacher
+autonomy support promotes Native Hawaiian and Pacific Islander students'
+motivation, school belonging, course-taking and math achievement." Social
+Psychology of Education. 2016, 19, (4), 879 - 894. DOI: 10.1007/s11218-016-
+9355-9
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+80. Froiland, John M.; Davison, Mark L., "The longitudinal influences of
+peers, parents, motivation, and mathematics course-taking on high school
+math achievement." Learning and Individual Differences. 2016, 50, 252 -
+259. DOI: 10.1016/j.lindif.2016.07.012
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+81. Garza, Jennifer M., "Academic and Nonacademic Validating Agents on
+Latinas' Mathematics and Science Self Concept." Dissertation, Claremont
+Graduate University and San Diego State University, 2017.
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+82. George Mwangi, Chrystal A.; Cabrera, Alberto F.; Kurban, Elizabeth R.,
+"Connecting school and home: Examining parental and school involvement in
+readiness for college through multilevel SEM." Research in Higher
+Education. In press 2018,. DOI: 10.1007/s11162-018-9520-4
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+83. Gerasimova, Daria; Miller, Angela D.; Hjalmarson, Margret A.,
+"Conceptual and procedural teaching: Does one teaching approach moderate
+the relationship between the other teaching approach and algebra
+achievement?." Educational Studies in Mathematics. In Press 2023,. DOI:
+10.1007/s10649-023-10219-y
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+84. Giano, Zachary; Williams, Amanda L.; Becnel, Jennifer N., "Grade
+retention and school dropout: Comparing specific grade levels across
+childhood and early adolescence." Journal of Early Adolescence. 2022, 42,
+(1), 33 - 57. DOI: 10.1177/02724316211010332
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+85. Gonzalez, Lidia; Lucas, Nicole; Battle, Juan, "A quantitative study of
+mathematics identity and achievement among LatinX secondary school
+students." Journal of Latinos and Education. In Press 2022,. DOI:
+10.1080/15348431.2022.2073231
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+86. Goodman-Scott, Emily; Sink, Christopher A.; Cholewa, Blaire E; Burgess,
+Melanie, "An ecological view of school counselor ratios and student
+academic outcomes: A national investigation." Journal of Counseling and
+Development. In press 2018,. DOI: 10.1002/jcad.12221
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+87. Goodwin, Ryan N.; Li, Wei; Broda, Michael; Johnson, Heather L.;
+Schneider, Barbara, "Improving college enrollment of at-risk students at
+the school level." Journal of Education for Students Placed at Risk. 2016,
+143 - 156. DOI: 10.1080/10824669.2016.1182027
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+88. Gottlieb, Jessica J., "STEM career aspirations in Black, Hispanic, and
+White ninth-grade students." Journal of Research in Science Teaching. In
+press 2018,. DOI: 10.1002/tea.21456
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+89. Grey, Lorise D.; Vannest, Jason L.; Vannest, Rebecca J.; Smith, Julia
+B., "Is humanism the antidote? School counselor conversations disrupting
+the impact of systemic racism on college attendance." Journal of Humanistic
+Counseling. 2022, 61, (2), 128 - 138. DOI: 10.1002/johc.12176
+Full text PDF: https://www.arts.gov/sites/default/files/Research-Art-Works-Maryland6.pdf
+
+90. Guistwite, Nicole Rocchio, "Heterogeneous Effects of High School
+College Counselors on College Access and Choice." Dissertation, North
+Carolina State University, 2022.
+Abstract: https://repository.lib.ncsu.edu/handle/1840.20/40097
+
+91. Hale, Ryan C., "Predictors of College Mathematics Readiness: A Mixed
+Methods Study." Dissertation, Barry University, 2017.
+Abstract: https://repository.lib.ncsu.edu/handle/1840.20/40097
+
+92. Harmon, Willie C.; James, Marlon; Young, Jamaal; Scott, Lawrence,
+"Black fathers rising: A QuantCrit analysis of Black fathers' paternal
+influence on sons' engagement and sense of school belonging in high
+school." Equity and Excellence in Education. In Press 2022,. DOI:
+10.1080/10665684.2022.2100011
+Abstract: https://repository.lib.ncsu.edu/handle/1840.20/40097
+
+93. Harrison-Surgeon, Adrianne, "Online Credit Recovery Programs Offered in
+U.S. High Schools Effect on Society: A Quantitative Study." Dissertation,
+Drexel University, 2021.
+Abstract: https://repository.lib.ncsu.edu/handle/1840.20/40097
+
+94. Havard, D.D., "Beta Drift: Forecasting the Manifold Relationships
+between Students and their Pursuit of STEM Careers." Dissertation, Chapman
+University, 2022.
+Abstract: https://digitalcommons.chapman.edu/education_dissertations/59/
+
+95. Heard, Bre'Ahn, "The Role of Race and Gender in Determining College
+Major Choice." Thesis, University of West Georgia, 2019.
+Abstract: https://digitalcommons.chapman.edu/education_dissertations/59/
+
+96. Henderson, Linda, "Poverty and High School Graduation: What are the
+Associated Variables?." Dissertation, University of Houston-Clear Lake,
+2017.
+Abstract: https://digitalcommons.chapman.edu/education_dissertations/59/
+
+97. Henke, R.R.; Spagnardi, C.; Chen, X.; Bradby, D., "Considerations for
+Using the School Courses for the Exchange of Data (SCED) Classification
+System in High School Transcript Studies: Applications for Converting
+Course Codes from the Classification of Secondary School Courses (CSSC)."
+NCES 2019-417. Washington, DC: U.S. Department of Education, National
+Center for Education Statistics, 2019.
+Full text PDF: https://nces.ed.gov/pubs2019/2019417.pdf
+The National Center for Education Statistics (NCES) began collecting high
+school transcripts with the High School and Beyond (HS&B) longitudinal
+study of students who were in the 10th grade in 1980. NCES has continued to
+collect transcripts for a secondary-level cohort in each subsequent decade.
+This report describes the two high school course-coding systems used by
+NCES and the development of a crosswalk that allows data coded with the
+first system to be translated into the second system. It then provides
+tables with estimates generated using the two different systems.
+
+98. Hill, Jason G.; Dalton, Ben, "Student math achievement and out-of-field
+teaching." Educational Researcher. 2013, 42, (7), 403 - 405. DOI:
+10.3102/0013189X13505682
+Full text PDF: https://nces.ed.gov/pubs2019/2019417.pdf
+The National Center for Education Statistics (NCES) began collecting high
+school transcripts with the High School and Beyond (HS&B) longitudinal
+study of students who were in the 10th grade in 1980. NCES has continued to
+collect transcripts for a secondary-level cohort in each subsequent decade.
+This report describes the two high school course-coding systems used by
+NCES and the development of a crosswalk that allows data coded with the
+first system to be translated into the second system. It then provides
+tables with estimates generated using the two different systems.
+
+99. Hillman, N.; Cast, M.J.; George-Jackson, C., "When to begin?
+Socioeconomic and racial/ethnic differences in financial planning,
+preparing, and saving for college." Teachers College Record. Aug 2015, 117,
+(8), 1 - 28.
+Full text PDF: https://nces.ed.gov/pubs2019/2019417.pdf
+The National Center for Education Statistics (NCES) began collecting high
+school transcripts with the High School and Beyond (HS&B) longitudinal
+study of students who were in the 10th grade in 1980. NCES has continued to
+collect transcripts for a secondary-level cohort in each subsequent decade.
+This report describes the two high school course-coding systems used by
+NCES and the development of a crosswalk that allows data coded with the
+first system to be translated into the second system. It then provides
+tables with estimates generated using the two different systems.
+
+100. Ho, Phoebe; Park, Hyunjoon; Kao, Grace, "Racial and ethnic differences
+in student participation in private supplementary education activities."
+Research in Social Stratification and Mobility. Feb 2019, 59, 46 - 59. DOI:
+10.1016/j.rssm.2018.11.004
+Full text PDF: https://nces.ed.gov/pubs2019/2019417.pdf
+The National Center for Education Statistics (NCES) began collecting high
+school transcripts with the High School and Beyond (HS&B) longitudinal
+study of students who were in the 10th grade in 1980. NCES has continued to
+collect transcripts for a secondary-level cohort in each subsequent decade.
+This report describes the two high school course-coding systems used by
+NCES and the development of a crosswalk that allows data coded with the
+first system to be translated into the second system. It then provides
+tables with estimates generated using the two different systems.
+
+101. Holzman, Brian; Klasik, Daniel; Baker, Rachel, "Gaps in the college
+application gauntlet." Research in Higher Education. 2019,. DOI:
+10.1007/s11162-019-09566-8
+Full text PDF: https://nces.ed.gov/pubs2019/2019417.pdf
+The National Center for Education Statistics (NCES) began collecting high
+school transcripts with the High School and Beyond (HS&B) longitudinal
+study of students who were in the 10th grade in 1980. NCES has continued to
+collect transcripts for a secondary-level cohort in each subsequent decade.
+This report describes the two high school course-coding systems used by
+NCES and the development of a crosswalk that allows data coded with the
+first system to be translated into the second system. It then provides
+tables with estimates generated using the two different systems.
+
+102. Howard, Keith E.; Romero, Martin; Scott, Allison; Saddler, Derrick,
+"Success after failure: Academic effects and psychological implications of
+early universal algebra policies." Journal of Urban Mathematics Education.
+July 2015, 8, (1), 31 - 61.
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1085763.pdf
+
+103. Howard, Nicol R., "The Influences of Mathematics Self-Efficacy,
+Identity, Interest, and Parental Involvement on STEM Achievement in Algebra
+for Female High School Students." Dissertation, Chapman University, 2015.
+DOI: 10.36837/chapman.000004
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1085763.pdf
+
+104. Howard, Nicol R.; Howard, Keith E.; Busse, R.T.; Hunt, Christine,
+"Let's talk: An examination of parental involvement as a predictor of STEM
+achievement in math for high school girls." Urban Education. 2019,. DOI:
+10.1177/0042085919877933
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1085763.pdf
+
+105. Howard, Nicol R.; Joseph, Nicole M., "Black girls in mathematics:
+(Re)envisioning an inclusive parent involvement measure." Educational
+Policy. 2022, 36, (7), 1901 - 1928. DOI: 10.1177/08959048211015622
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1085763.pdf
+
+106. Hsieh, Ta-Yang; Simpkins, Sandra D., "Longitudinal associations
+between parent degree/occupation, parent support, and adolescent
+motivational beliefs in STEM." Journal of Adolescence. In Press 2022,. DOI:
+10.1002/jad.12059
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1085763.pdf
+
+107. Hsieh, Ta-yang, "Three Studies on the Patterns and Contextual
+Predictors of Adolescents' STEM Motivational Beliefs." Dissertation,
+University of California, Irvine, 2021.
+Abstract: https://escholarship.org/uc/item/3v83g0qz
+
+108. Hsieh, Ta-yang; Simpkins, Sandra D.; Eccles, Jacquelynne S., "Gender
+by racial/ethnic intersectionality in the patterns of adolescents' math
+motivation and their math achievement and engagement." Contemporary
+Educational Psychology. 2021, 66, (101974),. DOI:
+10.1016/j.cedpsych.2021.101974
+Abstract: https://escholarship.org/uc/item/3v83g0qz
+
+109. Hu, Meng, "Does mother's involvement matter for the cognitive
+development of interracial children? Testing the race of the mother
+hypothesis." OpenPsych. In Press 2022,. DOI: 10.26775/OP.2022.09.08
+Abstract: https://openpsych.net/paper/68/
+
+110. Hudson, Lisa, "Career and Technical Education Coursetaking in 2013, by
+Locale." Data Point. Washington, DC: U.S. Department of Education, National
+Center for Education Statistics, 2019.
+Full text: https://eric.ed.gov/?id=ED598198
+Full text PDF: https://files.eric.ed.gov/fulltext/ED598198.pdf
+This Data Point examines the career and technical education (CTE)
+coursetaking of high school students from different locales--city, suburb,
+town, and rural--using data from the High School Longitudinal Study of 2009
+(HSLS:09). The HSLS:09 initially surveyed a national sample of more than
+23,000 grade 9 students in 2009, with follow-up surveys in 2012 and 2013,
+and a high school transcript collection in 2013. The analysis in this
+report is based on 11,499 HSLS:09 ninth-graders who graduated from public
+high schools by 2013 and who had complete transcripts.
+
+111. Hunt, Rebecca Griffith Aubuchon, "Beyond College Readiness: First-
+Generation College Student Persistence Through the K-16 Educational
+Pipeline." Dissertation, University of Miami, 2021.
+Full text: https://eric.ed.gov/?id=ED598198
+Full text PDF: https://files.eric.ed.gov/fulltext/ED598198.pdf
+This Data Point examines the career and technical education (CTE)
+coursetaking of high school students from different locales--city, suburb,
+town, and rural--using data from the High School Longitudinal Study of 2009
+(HSLS:09). The HSLS:09 initially surveyed a national sample of more than
+23,000 grade 9 students in 2009, with follow-up surveys in 2012 and 2013,
+and a high school transcript collection in 2013. The analysis in this
+report is based on 11,499 HSLS:09 ninth-graders who graduated from public
+high schools by 2013 and who had complete transcripts.
+
+112. Ingels, Steven J.; Dalton, Ben, "High School Longitudinal Study of
+2009 (HSLS:09) First Follow-Up: A First Look at Fall 2009 Ninth-Graders in
+2012." NCES #2014-360. Washington, DC: U.S. Department of Education,
+National Center for Education Statistics, Institute of Education Sciences,
+Oct 2013.
+Full text PDF: https://nces.ed.gov/pubs2014/2014360.pdf
+
+113. Ingels, Steven J; Dalton, Ben; Holder Jr, Tommy E; Lauff, Erich;
+Burns, Laura J, "The High School Longitudinal Study of 2009 (HSLS: 09): A
+First Look at Fall 2009 Ninth-Graders." NCES 2011-327. Dissertation.
+Washington, DC: National Center for Education Statistics (NCES), June 2011.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED521115.pdf
+This First Look presents findings from the base-year survey of the newly
+launched High School Longitudinal Study of 2009 (HSLS:09), the first round
+of a study that will follow a ninth-grade cohort through high school and
+into their postsecondary years. HSLS:09 is the fifth in a series of
+National Center for Education Statistics (NCES) high school longitudinal
+studies that began in 1972 and have been continued with each new decade.
+The purpose of this report is to introduce new data, marking the release of
+the HSLS:09 base-year dataset, through the presentation of select
+descriptive tables. The findings presented here represent only a small
+sample of the relationships between data elements in a study that gathered
+extensive information from school administrators, counselors, teachers, and
+parents, in addition to students who were both surveyed and given a
+mathematics assessment focused on algebraic reasoning. This report provides
+a first look at selected findings from the base year of the High School
+Longitudinal Study of 2009 (HSLS:09). The HSLS:09 project focuses on
+understanding students' trajectories from the beginning of high school into
+higher education and the workforce. The core research questions for the
+study explore secondary to postsecondary transition plans and the evolution
+of those plans; the paths into and out of science, technology, engineering,
+and mathematics (STEM) fields of study and careers; and the educational and
+social experiences that are related to these shifts in plans or paths.
+Appended are: (1) Technical Notes and Methodology; and (2) Standard Error
+Tables. (Contains 20 tables and 4 footnotes.)
+
+114. Irizarry, Yasmiyn, "On track or derailed? Race, advanced math, and the
+transition to high school." Socius. In Press 2021,. DOI:
+10.1177/2378023120980293
+Full text PDF: https://files.eric.ed.gov/fulltext/ED521115.pdf
+This First Look presents findings from the base-year survey of the newly
+launched High School Longitudinal Study of 2009 (HSLS:09), the first round
+of a study that will follow a ninth-grade cohort through high school and
+into their postsecondary years. HSLS:09 is the fifth in a series of
+National Center for Education Statistics (NCES) high school longitudinal
+studies that began in 1972 and have been continued with each new decade.
+The purpose of this report is to introduce new data, marking the release of
+the HSLS:09 base-year dataset, through the presentation of select
+descriptive tables. The findings presented here represent only a small
+sample of the relationships between data elements in a study that gathered
+extensive information from school administrators, counselors, teachers, and
+parents, in addition to students who were both surveyed and given a
+mathematics assessment focused on algebraic reasoning. This report provides
+a first look at selected findings from the base year of the High School
+Longitudinal Study of 2009 (HSLS:09). The HSLS:09 project focuses on
+understanding students' trajectories from the beginning of high school into
+higher education and the workforce. The core research questions for the
+study explore secondary to postsecondary transition plans and the evolution
+of those plans; the paths into and out of science, technology, engineering,
+and mathematics (STEM) fields of study and careers; and the educational and
+social experiences that are related to these shifts in plans or paths.
+Appended are: (1) Technical Notes and Methodology; and (2) Standard Error
+Tables. (Contains 20 tables and 4 footnotes.)
+
+115. Jackson, Lawrence; Ford, Jesse; Randolph, Chelynn; Schleiden, Cydney;
+Harris-McKoy, DeAnna; McWey, Lenore, "School climate as a link between high
+school Black males' math identity and outcomes." Education and Urban
+Society. 2021, 53, (4), 469 - 487. DOI: 10.1177/0013124520931453
+Full text PDF: https://files.eric.ed.gov/fulltext/ED521115.pdf
+This First Look presents findings from the base-year survey of the newly
+launched High School Longitudinal Study of 2009 (HSLS:09), the first round
+of a study that will follow a ninth-grade cohort through high school and
+into their postsecondary years. HSLS:09 is the fifth in a series of
+National Center for Education Statistics (NCES) high school longitudinal
+studies that began in 1972 and have been continued with each new decade.
+The purpose of this report is to introduce new data, marking the release of
+the HSLS:09 base-year dataset, through the presentation of select
+descriptive tables. The findings presented here represent only a small
+sample of the relationships between data elements in a study that gathered
+extensive information from school administrators, counselors, teachers, and
+parents, in addition to students who were both surveyed and given a
+mathematics assessment focused on algebraic reasoning. This report provides
+a first look at selected findings from the base year of the High School
+Longitudinal Study of 2009 (HSLS:09). The HSLS:09 project focuses on
+understanding students' trajectories from the beginning of high school into
+higher education and the workforce. The core research questions for the
+study explore secondary to postsecondary transition plans and the evolution
+of those plans; the paths into and out of science, technology, engineering,
+and mathematics (STEM) fields of study and careers; and the educational and
+social experiences that are related to these shifts in plans or paths.
+Appended are: (1) Technical Notes and Methodology; and (2) Standard Error
+Tables. (Contains 20 tables and 4 footnotes.)
+
+116. James, Anthony G.; Rudy, Duane; Dotterer, Aryn, "Longitudinal
+examination of relations between school- and home-based parent involvement
+and GPA across ethnic groups." Journal of Child and Family Studies. Nov
+2019, 28, (11), 3000 - 3010. DOI: 10.1007/s10826-019-01475-9
+Full text: https://link.springer.com/article/10.1007/s10826-019-01475-9#Sec1
+
+117. Jang, Sung Tae, "Sense of school belonging among Asian American and
+Pacific Islander students in U.S. high schools: A critical quantitative
+intersectionality analysis." Teachers College Record. In Press 2023,. DOI:
+10.1177/01614681231173019
+Full text: https://link.springer.com/article/10.1007/s10826-019-01475-9#Sec1
+
+118. Jeong, Haewon; Wang, Hao; Calmon, Flavio P., "Fairness without
+Imputation: A Decision Tree Approach for Fair Prediction with Missing
+Values." arXiv, Sep 2021..
+Abstract: https://arxiv.org/abs/2109.10431
+Full text PDF: https://arxiv.org/pdf/2109.10431.pdf
+
+119. Jeong, Haewon; Wu, Michael D.; Dasgupta, Nilanjana; Medard, Muriel,
+Calmon, Flavio, "Who Gets the Benefit of the Doubt? Racial Bias in Machine
+Learning Algorithms Applied to Secondary School Math Education." Presented
+at the 35th Conference on Neural Information Processing Systems, Neural
+Information Processing Systems Foundation, Virtual, Dec 7-14, 2021.
+Full text PDF: https://mathai4ed.github.io/papers/papers/paper_9.pdf
+
+120. Jewett, Elizabeth C., "AP STEM Course-Taking and College STEM Major
+Selection: An Examination of the Relationship and How It Differs by Gender
+and Race/Ethnicity." Dissertation, Seton Hall University, 2019.
+Full text PDF: https://mathai4ed.github.io/papers/papers/paper_9.pdf
+
+121. Jewett, Elizabeth C.; Chen, Rong, "Examining the relationship between
+AP STEM course-taking and college major selection: Gender and racial
+differences." Journal of Engineering Education. In Press 2022,. DOI:
+10.1002/jee.20464
+Full text PDF: https://mathai4ed.github.io/papers/papers/paper_9.pdf
+
+122. John, Tyrone, "The Impact of Teacher Perception of Professional
+Learning Communities on Student Algebraic Achievement." Dissertation, The
+City University of New York, 2017.
+Full text PDF: https://mathai4ed.github.io/papers/papers/paper_9.pdf
+
+123. Junlong, J.J., "Relationship among U.S. Mathematics Teachers' Beliefs,
+Teaching Strategies and Performance of Ninth Grade Ethnically Diverse
+Students." Dissertation, Texas Tech University, 2020.
+Full text PDF: https://mathai4ed.github.io/papers/papers/paper_9.pdf
+
+124. Kang, C.; Jo, H.; Han, S.W.; Weis, L., "Complexifying Asian American
+student pathways to STEM majors: Differences by ethnic subgroups and
+college selectivity." Journal of Diversity in Higher Education. In Press
+2021,. DOI: 10.1037/dhe0000326
+Full text PDF: https://mathai4ed.github.io/papers/papers/paper_9.pdf
+
+125. Kelly, Sean; Zhang, Yuan, "Teacher support and engagement in math and
+science: Evidence from the high school longitudinal study." High School
+Journal. 2016, 99, (2), 141 - 165.
+Full text PDF: https://www.jstor.org/stable/pdf/44075288.pdf?refreqid=excelsior%3Ae98c292b136d8a87d901e2aa5d61b7fd
+
+126. Kihara, Tate, "The life course origins of the immigrant advantage?
+Parental nativity, parental education, and academic achievement gaps from
+kindergarten to high school in the United States." International Migration
+Review. In Press 2021,. DOI: 10.1177/01979183211041543
+Full text PDF: https://www.jstor.org/stable/pdf/44075288.pdf?refreqid=excelsior%3Ae98c292b136d8a87d901e2aa5d61b7fd
+
+127. Kim, Jungnam; Bryan, Julia Green; Griffin, Dana; Sharma, Gitima,
+"Hidden behind the model minority stereotype: Exploring disparities and the
+role of parent empowerment in Asian students' college enrollment."
+Multicultural Counseling and Development. Oct 2022, 50, (4), 183 - 194.
+DOI: 10.1002/jmcd.12266
+Full text PDF: https://www.jstor.org/stable/pdf/44075288.pdf?refreqid=excelsior%3Ae98c292b136d8a87d901e2aa5d61b7fd
+
+128. Kim, Jungnam; Geesa, Rachel Louise; McDonald, Kaylee, "School
+principals' and counselors' focus on college going: The impact of school
+leader expectations and primary counseling goals on postsecondary
+education." Journal of College Access. Dec 2020, 5, (2), 32 - 51.
+Full text PDF: https://www.jstor.org/stable/pdf/44075288.pdf?refreqid=excelsior%3Ae98c292b136d8a87d901e2aa5d61b7fd
+
+129. Kim, Sunha; Faith, Myles S., "Cyberbullying and ICT use by immigrant
+youths: A serial multiple-mediator SEM analysis." Children and Youth
+Services Review. 2020, 110,. DOI: 10.1016/j.childyouth.2019.104621
+Full text PDF: https://www.jstor.org/stable/pdf/44075288.pdf?refreqid=excelsior%3Ae98c292b136d8a87d901e2aa5d61b7fd
+
+130. Knepfle, Chuck, "Using Multinomial Regression to Examine the Mediating
+Effect of Parental Knowledge About College Tuition on Postsecondary
+Attendance Expectations." Dissertation, Clemson University, 2018.
+Full text PDF: https://www.jstor.org/stable/pdf/44075288.pdf?refreqid=excelsior%3Ae98c292b136d8a87d901e2aa5d61b7fd
+
+131. Kotok, Stephen, "Unfulfilled potential: High-achieving minority
+students and the high school achievement gap in math." High School Journal.
+2017, 100, (3), 183 - 202. DOI: 10.1353/hsj.2017.0007
+Full text PDF: https://www.jstor.org/stable/pdf/44075288.pdf?refreqid=excelsior%3Ae98c292b136d8a87d901e2aa5d61b7fd
+
+132. Kotok, Stephen; Ikoma, Sakiko; Bodovski, Katerina, "School climate and
+dropping out of school in the era of accountability." American Journal of
+Education. 2016, 122, (4), 569 - 599. DOI: 10.1086/687275
+Full text PDF: https://www.jstor.org/stable/pdf/44075288.pdf?refreqid=excelsior%3Ae98c292b136d8a87d901e2aa5d61b7fd
+
+133. Kremer, Kristen P., "Developmental Pathways of College Expectations
+and Enrollment: Differential Effects by Race and Socioeconomic Status."
+Dissertation, Saint Louis University, 2018.
+Full text PDF: https://www.jstor.org/stable/pdf/44075288.pdf?refreqid=excelsior%3Ae98c292b136d8a87d901e2aa5d61b7fd
+
+134. Kremer, Kristen P., "Predictors of college success outcomes in
+emerging adults: The role of high school dual enrollment courses." Emerging
+Adulthood. 2022, 10, (1),. DOI: 10.1177/2167696820916639
+Full text PDF: https://www.jstor.org/stable/pdf/44075288.pdf?refreqid=excelsior%3Ae98c292b136d8a87d901e2aa5d61b7fd
+
+135. Kremer, Kristen P.; Vaughn, Michael G.; Loux, Travis M., "Parent and
+peer social norms and youth's post-secondary attitudes: A latent class
+analysis." Children and Youth Services Review. Oct 2018, 93(C), 411 - 417.
+DOI: 10.1016/j.childyouth.2018.08.026
+Full text PDF: https://www.jstor.org/stable/pdf/44075288.pdf?refreqid=excelsior%3Ae98c292b136d8a87d901e2aa5d61b7fd
+
+136. Kromrey, J.D.; Kersaint, G.; Lanehart, R.E.; Rodrigez de Gil, P.;
+Dixon, M.P., "The Impact of Career Academies on STEM Coursetaking: Moving
+to the Next  Level." Presented at the Joint Statistical Meetings, American
+Statistical Association, Boston, MA, Aug 6, 2014.
+Abstract: https://ww2.amstat.org/meetings/jsm/2014/onlineprogram/AbstractDetails.cfm?abstractid=310776
+Full text PDF: https://stelar.edc.org/sites/default/files/Laneheart%202015%20The%20Impact%20of%20Career%20Academies%20on%20STEM%20Coursetaking%20Moving%20to%20the%20Next%20Level.pdf
+
+137. Kupchik, Aaron; Alleyne, Akilah, "School punishment and the school-to-
+prison pipeline." Handbook on Punishment Decisions: Locations of Disparity.
+2,.
+Full text: https://books.google.com/books?hl=en&lr=&id=8yA6DwAAQBAJ&oi=fnd&pg=PT124&dq=%22High+School+Longitudinal+Study%22&ots=ML2PdJqaGc&sig=hBb79RzvbCkfkgCSoNTQRBze-t8#v=onepage&q=%22High%20School%20Longitudinal%20Study%22&f=false
+
+138. Kurban, Elizabeth R., "Building Readiness and Intention towards STEM
+Fields of Study among High School Students." Dissertation, University of
+Maryland, College Park, 2017.
+Abstract: https://drum.lib.umd.edu/handle/1903/20740
+
+139. Kurban, Elizabeth R.; Cabrera, Alberto F., "Building readiness and
+intention towards STEM fields of study: Using HSLS:09 and SEM to examine
+this complex process among high school students." Journal of Higher
+Education. 2020, 91, (4), 620 - 650. DOI: 10.1080/00221546.2019.1681348
+Abstract: https://drum.lib.umd.edu/handle/1903/20740
+
+140. Lambert, Matthew C.; Duppong Hurley, Kristin; January, Stacy-Ann;
+Huscroft D'Angelo, Jacqueline, "The role of parental involvement in
+narrowing the academic achievement gap for high school students with
+elevated emotional and behavioral risks." Journal of Emotional and
+Behavioral Disorders. 2022, 30, (1), 54 - 66. DOI:
+10.1177/10634266211020256
+Abstract: https://drum.lib.umd.edu/handle/1903/20740
+
+141. Lee, Glona; Simpkins, Sandra D., "Ability self-concepts and parental
+support may protect adolescents when they experience low support from their
+math teachers." Journal of Adolescence. 2021, 88, 48 - 57. DOI:
+10.1016/j.adolescence.2021.01.008
+Abstract: https://drum.lib.umd.edu/handle/1903/20740
+
+142. Lee, Matthew H., "Faith-based Education and Civic Value Formation."
+Dissertation, University of Arkansas, Fayetteville, 2021.
+Abstract: https://scholarworks.uark.edu/etd/3952
+
+143. Lee, Matthew H.; Cheng, Albert, "The preparation and practice of
+Protestant school leadership: Evidence from a nationally representative
+U.S. sample." Journal of Research on Christian Education. 2021, 30, (3),.
+DOI: 10.1080/10656219.2021.1986443
+Abstract: https://scholarworks.uark.edu/etd/3952
+
+144. Lee, Se W.; Mao, Xinyi, "Algebra by the eighth grade: The association
+between early study of algebra I and students' academic success."
+International Journal of Science and Mathematics Education. 2020,. DOI:
+10.1007/s10763-020-10116-3
+Abstract: https://scholarworks.uark.edu/etd/3952
+
+145. Leopold, Carrie, "Girls in Stem." Dissertation, University of North
+Dakota, 2021.
+Abstract: https://scholarworks.uark.edu/etd/3952
+
+146. Li, Jiaqi; Wei-Cheng, Joseph Mau; Bray, Susan, "Examining the role and
+practices of high school counselors in helping students make career
+transitions." Research in the Schools. 2017, 24, (2), 57 - 67.
+Full text PDF: http://web.b.ebscohost.com/ehost/pdfviewer/pdfviewer?vid=9&sid=2e8f6843-4848-47f3-bab6-eed34920fc6a%40sessionmgr103
+
+147. Li, Xiao, "Challenging both rural advantage and disadvantage
+narratives: The effects of family factors on American
+student college expectations in the early 2010s." 2019, 35, (5), 1 - 16.
+Full text PDF: http://web.b.ebscohost.com/ehost/pdfviewer/pdfviewer?vid=9&sid=2e8f6843-4848-47f3-bab6-eed34920fc6a%40sessionmgr103
+
+148. Liu, Yuan; Hau, Kit-Tai; Zheng, Xin, "Do both intrinsic and identified
+motivations have long-term effects?." Journal of Psychology. 2019, 288 -
+306. DOI: 10.1080/00223980.2018.1516611
+Full text PDF: http://web.b.ebscohost.com/ehost/pdfviewer/pdfviewer?vid=9&sid=2e8f6843-4848-47f3-bab6-eed34920fc6a%40sessionmgr103
+
+149. Liu, Zhen; White, Michael J., "Education outcomes of immigrant youth:
+The role of parental engagement." Annals of the American Academy of
+Political and Social Science. 2017, 674, (1), 27 - 58. DOI:
+10.1177/0002716217730009
+Full text PDF: http://web.b.ebscohost.com/ehost/pdfviewer/pdfviewer?vid=9&sid=2e8f6843-4848-47f3-bab6-eed34920fc6a%40sessionmgr103
+
+150. LoGerfo, Laura; Christopher, Elise M.; Flanagan, Kristin D., "High
+School Longitudinal Study of 2009 (HSLS: 09): A First Look at Fall 2009
+Ninth-Graders' Parents, Teachers, School Counselors, and School
+Administrators." NCES 2011-355. Washington, DC: National Center for
+Education Statistics (NCES), Sept 2011.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED523764.pdf
+The focus of this First Look report is on base-year contextual data from
+the High School Longitudinal Study of 2009 (HSLS:09). This First Look is
+intended as a companion to the report, "High School Longitudinal Study of
+2009 (HSLS:09): A First Look at Fall 2009 Ninth-Graders (NCES 2011327)"
+(ED521115), which focuses on the mathematics assessment and student
+beliefs, expectations, and exposure to different mathematics and science
+courses. This companion report introduces the contextual data provided by
+ninth-graders' parents, mathematics and science teachers, school
+counselors, and school administrators. The analyses examine parents'
+educational expectations for their ninth-graders as well as savings for
+postsecondary education; teachers' preparation and experience; and school
+administrators' challenges in managing students' schools across students'
+socioeconomic and academic backgrounds. The findings presented here are a
+small sample of the rich and extensive data that are part of the High
+School Longitudinal Study of 2009 (HSLS:09). Appended are: (1) Technical
+Notes and Methodology; and (2) Standard Error Tables. (Contains 26 tables
+and 3 footnotes.)
+
+151. Locklear, Rayshawn, "Impact of Teachers Quality on High School
+Student's Performance in Mathematics." Dissertation, North Carolina A and T
+State University, 2018.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED523764.pdf
+The focus of this First Look report is on base-year contextual data from
+the High School Longitudinal Study of 2009 (HSLS:09). This First Look is
+intended as a companion to the report, "High School Longitudinal Study of
+2009 (HSLS:09): A First Look at Fall 2009 Ninth-Graders (NCES 2011327)"
+(ED521115), which focuses on the mathematics assessment and student
+beliefs, expectations, and exposure to different mathematics and science
+courses. This companion report introduces the contextual data provided by
+ninth-graders' parents, mathematics and science teachers, school
+counselors, and school administrators. The analyses examine parents'
+educational expectations for their ninth-graders as well as savings for
+postsecondary education; teachers' preparation and experience; and school
+administrators' challenges in managing students' schools across students'
+socioeconomic and academic backgrounds. The findings presented here are a
+small sample of the rich and extensive data that are part of the High
+School Longitudinal Study of 2009 (HSLS:09). Appended are: (1) Technical
+Notes and Methodology; and (2) Standard Error Tables. (Contains 26 tables
+and 3 footnotes.)
+
+152. Long, Carol Xuan; Hsu, Hsiang; Alghamdi, Wael; Calmon, Flavio P.,
+"Arbitrariness Lies Beyond the Fairness-Accuracy Frontier." arXiv, Jun
+2023.. DOI: 10.48550/arXiv.2306.09425
+Full text PDF: https://arxiv.org/pdf/2306.09425.pdf
+
+153. Long, Melanie G., "The relationship between debt aversion and college
+enrollment by gender, race, and ethnicity: A propensity scoring approach."
+Studies in Higher Education. 2022, 47, (9), 1 - 19. DOI:
+10.1080/03075079.2021.1968367
+Full text PDF: https://arxiv.org/pdf/2306.09425.pdf
+
+154. Mackin Freeman, Daniel, "An Investigation of the Impact of High School
+Student Fine Arts Course Accumulation on Mathematics Course Achievement."
+Thesis, Portland State University, 2019.
+Full text PDF: https://arxiv.org/pdf/2306.09425.pdf
+
+155. Mackin Freeman, Daniel; Shifrer, Dara, "Arts for whose sake? Arts
+course-taking and math achievement in US high schools." Sociological
+Perspectives. In Press 2022,. DOI: 10.1177/07311214221124537
+Full text PDF: https://arxiv.org/pdf/2306.09425.pdf
+
+156. Mangu, D.M.; Lee, A.R.; Middleton, J.A.; Nelson, J.K., "Motivational
+Factors Predicting STEM and Engineering Career Intentions for High School
+Students." Presented at the 2015 IEEE Frontiers in Education Conference
+(FIE), IEEE Xplore, El Paso, Texas, 21-24 Oct, 2015. DOI:
+10.1109/FIE.2015.7344065
+Abstract: https://ieeexplore.ieee.org/document/7344065
+Full text PDF: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7344065
+
+157. Marsh, Dalton D., "Underrepresented Students' Motivational Attitudes
+in Mathematics." Presented at the Annual Conference of the North American
+Chapter of the International Group for the Psychology of Mathematics
+Education (PME-NA 2023), University of Nevada, Reno, Reno, Nevada, Oct 1-4,
+2023.
+Abstract: https://www.researchgate.net/publication/371173566_Underrepresented_Students'_Motivational_Attitudes_in_Mathematics
+Full text PDF: https://www.researchgate.net/profile/Dalton-Marsh-2/publication/371173566_Underrepresented_Students'_Motivational_Attitudes_in_Mathematics/links/6477c1ddd702370600c51a2c/Underrepresented-Students-Motivational-Attitudes-in-Mathematics.pdf
+
+158. Marsh, Dalton Dayne, "Am I a Math or Science Person? How High School
+Students' Attitudes towards Mathematics and Science Influence Their
+Decision to Major in STEM." Dissertation, University of New Hampshire,
+2020.
+Abstract: https://www.researchgate.net/publication/371173566_Underrepresented_Students'_Motivational_Attitudes_in_Mathematics
+Full text PDF: https://www.researchgate.net/profile/Dalton-Marsh-2/publication/371173566_Underrepresented_Students'_Motivational_Attitudes_in_Mathematics/links/6477c1ddd702370600c51a2c/Underrepresented-Students-Motivational-Attitudes-in-Mathematics.pdf
+
+159. Marto, Ricardo; Wittman, Yaacov, "College Admissions and the
+(Mis)Allocation of Talent." Nov 2021..
+Full text PDF: https://ywittman.github.io/wittman_jmp_upenn.pdf
+
+160. Mau, Wei-Cheng J.; Li, Jiaqi, "Factors influencing STEM career
+aspirations of underrepresented high school students." Career Development
+Quarterly. 2018, 66, (3), 246 - 258. DOI: 10.1002/cdq.12146
+Full text PDF: https://ywittman.github.io/wittman_jmp_upenn.pdf
+
+161. Mau, Wei-Cheng J.; Li, Jiaqi; Hoetmer, Kimberly, "Transforming high
+school counseling: Counselors' roles, practices, and expectations for
+students' success." Administrative Issues Journal. 2016, 6, (2), 83 - 95.
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1137537.pdf
+
+162. Mauel, Lauren, "Gender Differences in High School Students'
+Perceptions of Math and Science Identity, Self-Efficacy, and Utility."
+Dissertation, Bethel University, 2022.
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1137537.pdf
+
+163. McElrath, Kevin, "Social class and parental involvement in transition
+activities during high school." Sociological Focus. 2020, 53, (4), 359 -
+377. DOI: 10.1080/00380237.2020.1823288
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1137537.pdf
+
+164. McFarland, Joel; Stark, Patrick; Cui, Jiashan, "Trends in High School
+Dropout and Completion Rates in the United States: 2013." Compendium
+Report. Washington, DC: National Center for Education Statistics, Oct 2016.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED569943.pdf
+
+165. McLendon, Matthew, "More than Money: An Examination of the
+Relationship of Cultural Capital Variables on Four-Year College
+Enrollment." Dissertation, Mercer University, 2017.
+Full text: https://search.proquest.com/docview/1943821873?pq-origsite=gscholar
+
+166. McQuillen, Galen, "Conceptually -and Procedurally- Oriented
+Mathematics Instruction, Achievement, and Equity: Results From the High
+School Longitudinal Study (HSLS:2009)." Dissertation, Harvard Graduate
+School of Education, 2017.
+Full text: https://search.proquest.com/docview/1943821873?pq-origsite=gscholar
+
+167. Meissner, Lynn, "Career and Technical Education (Cte) in the 21st
+Century: Do Different Fields of Cte Reduce, Reproduce, or Exacerbate
+Socioeconomic Inequality?." Dissertation, Northwestern University, 2021.
+Full text: https://search.proquest.com/docview/1943821873?pq-origsite=gscholar
+
+168. Merkin, Rebecca S.; Shipp, Sigmund, "Educational discrimination of
+honor culture men and the impact of sports, key demographics, and
+affiliations." Health Behavior and Policy Review. 2022, 9, (4), 961 - 971.
+DOI: 10.14485/HBPR.9.4.4
+Full text PDF: https://www.researchgate.net/profile/Rebecca-Merkin/publication/362236022_HBPR_Ed_Discrim_Final/links/62debc9782bb472992a1d05e/HBPR-Ed-Discrim-Final.pdf
+
+169. Middleton, James A.; Mangu, Daniel; Lee, Andrew, "A longitudinal study
+of mathematics and science motivation patterns for STEM-intending high
+schoolers in the US." In Hannula, Markku S.; Leder, Gilah C.; Morselli,
+Francesca; Vollstedt, Maike; Zhang, Qiaoping, Affect and Mathematics
+Education: Fresh Perspectives on Motivation, Engagement, and Identity.
+ICME-13 Monographs. 89 - 105, Cham, Switzerland: Springer,2019. DOI:
+10.1007/978-3-030-13761-8_5
+Full text PDF: https://www.researchgate.net/profile/Rebecca-Merkin/publication/362236022_HBPR_Ed_Discrim_Final/links/62debc9782bb472992a1d05e/HBPR-Ed-Discrim-Final.pdf
+
+170. Millsaps-Graham, Lisa R., "Mentorship and Support Matters: A Praxis of
+Resilience for Black and Latinx Males in an Academic Context."
+Dissertation, City University of New York, 2021.
+Full text PDF: https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=5498&context=gc_etds
+
+171. Min, Sookweon; Goff, Peter T., "The relations of a school's capacity
+for institutional diversity to student achievement in socio-economically,
+ethnically, and linguistically diverse schools." International Journal of
+Inclusive Education. 2016, 20, (12), 1310 - 1325. DOI:
+10.1080/13603116.2016.1168876
+Full text PDF: https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=5498&context=gc_etds
+
+172. Miranda, Adrianna V., "The Effects of Parental Involvement on Academic
+Self-Efficacy Across Racial and Ethnic Groups." Thesis, University of Texas
+at San Antonio, 2021.
+Full text PDF: https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=5498&context=gc_etds
+
+173. Montelongo, Ricardo, "Ensuring success of Latino males in higher
+education: A national imperative." In Saenz, Victor V.; Ponjuan, Louis;
+Lopez Figueroa, Julia, Review of Higher Education. 319 - 322, Baltimore,
+MD: John Hopkins University Press,2018. DOI: 10.1353/rhe.2018.0009
+Full text PDF: https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=5498&context=gc_etds
+
+174. Morales-Chicas, Jessica; Agger, Charlotte, "The effects of teacher
+collective responsibility on the mathematics achievement of students who
+repeat algebra." Journal of Urban Mathematics Education. Jul 2017, 10, (1),
+52 - 73.
+Full text PDF: http://ed-osprey.gsu.edu/ojs/index.php/JUME/article/view/287/209
+
+175. Morgan, Stephen L.; Shackelford, Daniel T., "Overconfidence and
+Uncertainty: High School Students' Beliefs About College Tuition and Their
+Subsequent College-entry Rates." Working Paper. Baltimore, MD: Johns
+Hopkins University, 2017. DOI: 10.31235/osf.io/6xtym
+Full text PDF: http://ed-osprey.gsu.edu/ojs/index.php/JUME/article/view/287/209
+
+176. Murillo, Anarina L.; Tiwari, Hemant K.; Affuso, Olivia, "Analysis of
+the High School Longitudinal Study to evaluate associations among
+mathematics achievement, mentorship and student participation in STEM
+programs." In Zhao, Yichuan; Chen, Ding-Geng, New Frontiers of
+Biostatistics and Bioinformatics. ICSA Book Series in Statistics. 269 -
+290, New York, NY: Springer International Publishing,2018. DOI:
+10.1007/978-3-319-99389-8_13
+Full text: https://link.springer.com/chapter/10.1007/978-3-319-99389-8_13
+
+177. Nienhusser, H.K.; Oshio, T., "High school students' accuracy in
+estimating the cost of college: A proposed methodological approach and
+differences among racial/ethnic groups and college financial-related
+factors." Research in Higher Education. 2017, 58, (7), 723 - 745. DOI:
+10.1007/s11162-017-9447-1
+Full text: https://link.springer.com/chapter/10.1007/978-3-319-99389-8_13
+
+178. Northrop, Laura; Kelly, Sean, "AYP status, urbanicity, and sector:
+School-to-school variation in instruction." Urban Education. Dec 2015, 53,
+(5), 591 - 620. DOI: 10.1177/0042085915618710
+Full text: https://link.springer.com/chapter/10.1007/978-3-319-99389-8_13
+
+179. O'Connor, Michael J., "School Belonging and Its Effect on Academic
+Achievement and Dropout Gaps: Could a Sense of School Belonging Influence
+Racial Gaps in High School Students?." Dissertation, University of Buffalo,
+2018.
+Full text: https://link.springer.com/chapter/10.1007/978-3-319-99389-8_13
+
+180. Obach, Heidi; Li, Angran; Cheng, Simon, "Boys, girls, and the second
+shift: Paid and unpaid labor in high school and adolescents' enrollment in
+college." Social Currents. Apr 2018, 5, (2), 173 - 192. DOI:
+10.1177/2329496517725328
+Full text: https://link.springer.com/chapter/10.1007/978-3-319-99389-8_13
+
+181. Obinna, Denise N.; Ohanian, Michelle M.Z., "Uncertain aspirations:
+Latino students and dropout in the United States." Race, Ethnicity and
+Education. in press 2018, 21, 1 - 19. DOI: 10.1080/13613324.2018.1497967
+Full text: https://link.springer.com/chapter/10.1007/978-3-319-99389-8_13
+
+182. Odle, Taylor K., "The Power of 'Free' College: Reducing Racial and
+Socioeconomic Inequalities in College Expectations." EdWorkingPaper No. 22-
+565. Providence, RI: Brown University, Annenberg Institute, Apr 2022. DOI:
+10.26300/0wkw-wd50
+Abstract: https://www.edworkingpapers.com/ai22-565
+
+183. Ogut, Burhan; Bohrnstedt, George; Broer, Markus, "College Enrollment
+Benchmarks for the NAEP Grade 12 Mathematics Assessment." AIR - NAEP
+Working Paper #2021-04. Washington, DC: American Institute for Research
+(AIR), Dec 2021.
+Abstract: https://www.air.org/resource/report/college-enrollment-benchmarks-naep-grade-12-mathematics-assessment
+Full text PDF: https://www.air.org/sites/default/files/2021-11/College-Enrollment-Benchmarks-for-the-NAEP-Grade-12-Mathematics-Assessment-Dec-2021.pdf
+
+184. Park, Joo-Ho; Byun, Soo-yong, "Principal support, professional
+learning community, and group-level teacher expectations." School
+Effectiveness and School Improvement. 2021, 32, (1), 1 - 23. DOI:
+10.1080/09243453.2020.1764061
+Abstract: https://www.air.org/resource/report/college-enrollment-benchmarks-naep-grade-12-mathematics-assessment
+Full text PDF: https://www.air.org/sites/default/files/2021-11/College-Enrollment-Benchmarks-for-the-NAEP-Grade-12-Mathematics-Assessment-Dec-2021.pdf
+
+185. Park, Joo-Ho; Lee, In Heok; Cooc, North, "The role of school-level
+mechanisms: How principal support, professional learning communities,
+collective responsibility, and group-level teacher expectations affect
+student achievement." Educational Administration Quarterly. 2019, 55, (5),
+742 - 780. DOI: 10.1177/0013161X18821355
+Abstract: https://www.air.org/resource/report/college-enrollment-benchmarks-naep-grade-12-mathematics-assessment
+Full text PDF: https://www.air.org/sites/default/files/2021-11/College-Enrollment-Benchmarks-for-the-NAEP-Grade-12-Mathematics-Assessment-Dec-2021.pdf
+
+186. Paterson, Sonia, "The interaction of disability status and family
+income level as a predictor of STEM achievement for youth in U.S. high
+schools." Rehabilitation Professional. 2021, 29, (2), 95 - 110.
+Abstract: https://www.air.org/resource/report/college-enrollment-benchmarks-naep-grade-12-mathematics-assessment
+Full text PDF: https://www.air.org/sites/default/files/2021-11/College-Enrollment-Benchmarks-for-the-NAEP-Grade-12-Mathematics-Assessment-Dec-2021.pdf
+
+187. Peterson, Sonia, "Recommendations to Increase Access at the Doctoral
+Level in Academia for Traditionally Underrepresented Students."
+Dissertation, University of Arizona, 2017.
+Abstract: https://www.air.org/resource/report/college-enrollment-benchmarks-naep-grade-12-mathematics-assessment
+Full text PDF: https://www.air.org/sites/default/files/2021-11/College-Enrollment-Benchmarks-for-the-NAEP-Grade-12-Mathematics-Assessment-Dec-2021.pdf
+
+188. Peytchev, Andy; Pratt, Daniel; Duprey, Michael, "Responsive and
+adaptive survey design: Use of bias propensity during data collection to
+reduce nonresponse bias." Journal of Survey Statistics and Methodology. Dec
+2020,. DOI: 10.1093/jssam/smaa013
+Abstract: https://www.air.org/resource/report/college-enrollment-benchmarks-naep-grade-12-mathematics-assessment
+Full text PDF: https://www.air.org/sites/default/files/2021-11/College-Enrollment-Benchmarks-for-the-NAEP-Grade-12-Mathematics-Assessment-Dec-2021.pdf
+
+189. Plasman, Jay S.; Gottfried, Michael; Freeman, Jennifer; Dougherty,
+Shaun, "Promoting persistence: Can computer science career and technical
+education courses support educational advancement for students with
+learning disabilities?." Policy Futures in Education. In Press 2022,. DOI:
+10.1177/14782103211049913
+Abstract: https://www.air.org/resource/report/college-enrollment-benchmarks-naep-grade-12-mathematics-assessment
+Full text PDF: https://www.air.org/sites/default/files/2021-11/College-Enrollment-Benchmarks-for-the-NAEP-Grade-12-Mathematics-Assessment-Dec-2021.pdf
+
+190. Plasman, Jay Stratte, "Career/education plans and student engagement
+in secondary school." American Journal of Education. 2018, 124, (2), 217 -
+246. DOI: 10.1086/695608
+Abstract: https://www.air.org/resource/report/college-enrollment-benchmarks-naep-grade-12-mathematics-assessment
+Full text PDF: https://www.air.org/sites/default/files/2021-11/College-Enrollment-Benchmarks-for-the-NAEP-Grade-12-Mathematics-Assessment-Dec-2021.pdf
+
+191. Ponjuan, L., "Latino males in American high schools: An examination of
+the 2012 High School Longitudinal Study." In Saenz, V.B.; Ponjuan, L.;
+Lopez Figueroa, J., Ensuring the Success of Latino Males in Higher
+Education: A National Imperative. Sterling, VA: Stylus Publishing,
+LLC,2016.
+Abstract: https://www.air.org/resource/report/college-enrollment-benchmarks-naep-grade-12-mathematics-assessment
+Full text PDF: https://www.air.org/sites/default/files/2021-11/College-Enrollment-Benchmarks-for-the-NAEP-Grade-12-Mathematics-Assessment-Dec-2021.pdf
+
+192. Ponjuan, Luis; Palomin, Leticia; Calise, Angela, "Latino male ethnic
+subgroups: Patterns in college enrollment and degree completion." New
+Directions for Higher Education. 2015, 2015, (172), 59 - 69. DOI:
+10.1002/he.20153
+Abstract: https://www.air.org/resource/report/college-enrollment-benchmarks-naep-grade-12-mathematics-assessment
+Full text PDF: https://www.air.org/sites/default/files/2021-11/College-Enrollment-Benchmarks-for-the-NAEP-Grade-12-Mathematics-Assessment-Dec-2021.pdf
+
+193. Pray, Kalle T., "Examining What Factors Affect High School Students'
+Educational Aspirations." thesis, Georgia Southern University, 2017.
+Full text PDF: https://digitalcommons.georgiasouthern.edu/cgi/viewcontent.cgi?article=2715&context=etd
+
+194. Pretlow, Joshua; Henderson, Mihaela; Caves, Lesa, "Dual enrollment: An
+institutional view." Community College Journal of Research and Practice.
+2022, 46, (10), 763 - 767. DOI: 10.1080/10668926.2021.1991858
+Full text PDF: https://digitalcommons.georgiasouthern.edu/cgi/viewcontent.cgi?article=2715&context=etd
+
+195. Pruitt, Tanisha S., "A Fight for Equity: School Desegregation, Public
+High Schools, and Why African-American Males Have Lower Academic
+Achievement." Thesis, Wright State University, 2015.
+Full text: https://corescholar.libraries.wright.edu/cgi/viewcontent.cgi?article=2763&context=etd_all
+
+196. Pruitt, Tanisha S., "An Examination of the Relationship between School
+Attendance and Youth Contact with the Criminal Justice System among Low-
+Income Black Males in the United States." Dissertation, Southern University
+and Agricultural and Mechanical College, 2020.
+Full text: https://corescholar.libraries.wright.edu/cgi/viewcontent.cgi?article=2763&context=etd_all
+
+197. Pruitt, Tanisha S.; Nicholas-Omoregbe, Sharon O.; Bergdahl,
+Jacqueline; Nomoregbe, Nicholas; Mbarika, Victor, "Effects of economic
+inequality on academic achievement: The Black boy dilemma." Eurasia Journal
+of Mathematics, Science and Technology Education. 2019, 15, (3), 1 - 11.
+Full text PDF: http://eprints.covenantuniversity.edu.ng/12455/1/Effects%20of%20Economic.pdf
+
+198. Puente, Kayla, "Examining the Development of Latinx Adolescents'
+Science Intrinsic and Utility Values: A Family Systems Approach."
+Dissertation, University of California, Irvine, 2022.
+Abstract: https://escholarship.org/uc/item/6vr7x906
+
+199. Puente, Kayla; Starr, Christine R.; Eccles, Jacquelynne S.; Simpkins,
+Sandra D., "Developmental trajectories of science identity beliefs: within-
+group differences among Black, Latinx, Asian, and White students." Journal
+of Youth and Adolescence. 2021, 50, (2394), 2411. DOI: 10.1007/s10964-021-
+01493-1
+Abstract: https://escholarship.org/uc/item/6vr7x906
+
+200. Quadlin, Natasha; Conwell, Jordan A., "Race, gender, and parental
+college savings: Assessing economic and academic factors." Sociology of
+Education. 2020, 94, (1), 20 - 42. DOI: 10.1177/0038040720942927
+Abstract: https://escholarship.org/uc/item/6vr7x906
+
+201. Radford, Alexandria W.; Ifill, Nicole, "Preparing Students for
+College: What High Schools Are Doing and How Their Actions Influence Ninth
+Graders' College Attitudes, Aspirations and Plans." Arlington, VA: National
+Association for College Admission Counseling (NACAC), 2012.
+Full text PDF: https://www.nacacnet.org/globalassets/documents/publications/research/pub_hsls-_-preparing-students-for-college_.pdf
+
+202. Radford, Alexandria W.; Ifill, Nicole; Lew, Terry, "A National Look at
+the High School Counseling Office: What Is It Doing and What Role Can It
+Play in Facilitating Students' Paths to College?." National Association for
+College Admission Counseling (NACAC). Arlington, VA: National Association
+for College Admission Counseling (NACAC), 2016.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED578183.pdf
+
+203. Reasenberg, Lang, "Preparing for a Future in STEM: Supporting
+Adolescent Girls and Advanced Level Math Enrollment in High School."
+Dissertation, California State University, Sacramento, 2017.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED578183.pdf
+
+204. Rivera, Luis E., "Dual Enrollment Participation in the United States:
+Findings from the High School Longitudinal Study of 2009." Dissertation,
+University of Texas at El Paso, 2017.
+Full text PDF: https://files.eric.ed.gov/fulltext/ED578183.pdf
+
+205. Rivera, Luis E.; Kotok, Stephen; Ashby, Nathan, "Access to dual
+enrollment in the United States: Implications for equity and
+stratification." Texas Education Review. 2019, 7, (2), 14 - 29. DOI:
+10.26153/tsw/2282
+Abstract: https://hdl.handle.net/2152/75176
+
+206. Rodgers, Selena T.; Bayne, Gillian U.; Archimandritis, Jason, "The
+color of education: Discriminacion y comportamientos." Journal of Latinos
+and Education. 2023, 22, (3),. DOI: 10.1080/15348431.2021.1935259
+Abstract: https://hdl.handle.net/2152/75176
+
+207. Rose, Kristopher W., "Special Education Integration in U.S. Secondary
+Schools: Investigating How Teacher Perceptions Relate to Academic Outcomes
+for Students Without Disabilities." Dissertation, Georgetown University,
+2018.
+Abstract: https://hdl.handle.net/2152/75176
+
+208. Rosen, Jeffrey A.; Chen, Xianglei; Ingels, Steven, "Early High School
+Dropouts: What Are Their Characteristics?." NCES #2015-066. Washington, DC:
+U.S. Department of Education, National Center for Education Statistics,
+Institute of Education Sciences, Feb 2015.
+Full text PDF: https://nces.ed.gov/pubs2015/2015066.pdf
+
+209. Rosen, Jeffrey A.; Porter, Stephen R.; Rogers, Jim, "Understanding
+student self-reports of academic performance and course-taking behavior."
+AERA Open. 2017, 3, (2), 1 - 14. DOI: 10.1177/2332858417711427
+Full text PDF: https://nces.ed.gov/pubs2015/2015066.pdf
+
+210. Rosen, Jeffrey A.; Warkentien, Siri; Rotermund, Susan, "Stopping out
+versus dropping out: The role of educational resilience in explaining on-
+time completion of high school." American Journal of Education. 2019, 125,
+(2), 259 - 287. DOI: 10.1086/701248
+Full text PDF: https://nces.ed.gov/pubs2015/2015066.pdf
+
+211. Rosenblatt, Lucas; Herman, Bernease; Holovenko, Anastasia; Lee,
+Wonkwon; Loftus, Joshua; McKinnie, Elizabeth; Rumezhak, Taras; Stadnik,
+Andrii; Howe, Bill; Stoyanovich, Julia, "Epistemic parity: Reproducibility
+as an evaluation metric for differential privacy." Proceedings of the VLDB
+Endowment. Jul 2023, 16, (11), 3178 - 3191. DOI: 10.14778/3611479.3611517
+Full text PDF: https://nces.ed.gov/pubs2015/2015066.pdf
+
+212. Rosenblatt, Lucas; Holovenko, Anastasia; Rumezhak, Taras; Stadnik,
+Andrii; Herman, Bernease; Stoyanovich, Julia; Howe, Bill, "Epistemic
+Parity: Reproducibility as an Evaluation Metric for Differential Privacy."
+arXiv, Preprint. Aug 26, 2022.. DOI: 10.48550/arXiv.2208.12700
+Full text PDF: https://nces.ed.gov/pubs2015/2015066.pdf
+
+213. Rothstein, Jesse, "Inequality of Educational Opportunity? Schools as
+Mediators of the Intergenerational Transmission of Income." NBER Working
+Paper No. 24537. Cambridge, MA: National Bureau of Economic Research, Apr
+2018. DOI: 10.3386/w24537
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+214. Runnalls, Cristina, "The Secondary Mathematics Experiences of English
+Language Learners." Dissertation, University of Iowa, 2018. DOI:
+10.17077/etd.hj110e0h
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+215. Saenz, Victor B.; Drake, Anna P.; Grace-Louis, Claudia; Ryu, Wonsun
+J.; Ponjuan, Luis, "Conceptualizing Latina/o college-going behavior in high
+school." Journal of College Access. Jun 2018, 4, (1), 20 - 39.
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+216. Sakellariou, Chris, "The reciprocal relationship between mathematics
+self-efficacy and mathematics performance in US high school students:
+Instrumental variables estimates and gender differences." Frontiers in
+Psychology. In Press 2022,. DOI: 10.3389/fpsyg.2022.941253
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+217. Sanchez Ordaz, Arnold E., "The Mediating Effect of Peers, Teachers,
+and English-Language Status on the Belongingness-Achievement Relationship
+Among Mexican and Filipino Immigrant High School Students." Dissertation,
+University of California, Santa Cruz, 2018.
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+218. Sansone, Dario, "Why does teacher gender matter?." Economics of
+Education Review. 2017, 61, 9 - 18. DOI: 10.1016/j.econedurev.2017.09.004
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+219. Saw, Guan K.; Agger, Charlotte A., "STEM pathways of rural and small-
+town students: Opportunities to learn, aspirations, preparation, and
+college enrollment." Educational Researcher. 2021, 50, (9), 595 - 606. DOI:
+10.3102/0013189X211027528
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+220. Saw, Guan; Chang, Chi-Ning, "Cross-lagged models of mathematics
+achievement and motivational factors among Hispanic and non-Hispanic high
+school students." Hispanic Journal of Behavioral Sciences. 2018, 40, (2),
+240 - 256. DOI: 10.1177/0739986318766511
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+221. Saw, Guan; Chang, Chi-Ning; Chan, Hsun-Yu, "Cross-sectional and
+longitudinal disparities in STEM career aspirations at the intersection of
+gender, race/ethnicity, and socioeconomic status." Educational Researcher.
+In press 2018,. DOI: 10.3102/0013189X18787818
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+222. Sawyer, Dorinda, "Analyzing the Relative Influence of Social Capital
+on Math Achievement Via Student Engagement: A Structural Equation Model."
+Dissertation, Manhattanville College, 2021.
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+223. Schneider, Barbara; Kim, Soobin; Klager, Christopher, "Co-development
+of education aspirations and postsecondary enrollment especially among
+students who are low income and minority." Research in Human Development.
+Apr 2017, 14, (2), 143 - 160. DOI: 10.1080/15427609.2017.1305811
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+224. Schneider, Barbara; Saw, Guan, "Racial and ethnic gaps in
+postsecondary aspirations and enrollment." RSF: The Russell Sage Foundation
+Journal of the Social Sciences. 2016, 2, (5), 58 - 82. DOI:
+10.7758/RSF.2016.2.5.04
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+225. Seo, Daeryong; Taherbhai, Husein, "What makes Asian English language
+learners tick?." Asia-Pacific Education Researcher. Aug 2018, 27, (4), 291
+- 302. DOI: 10.1007/s40299-018-0386-1
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+226. Sharp, Amy M., "The Unique Contributions of Math and Science
+Motivation to STEM Outcomes for High School Students: A Model Comparison
+Study." Dissertation, University of Washington, 2017.
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+227. Sharpe, Sheree T.; Marsh, Dalton D., "A systematic review of factors
+associated with high schoolers' algebra achievement according to HSLS:09
+results." Educational Studies in Mathematics. In Press 2022,. DOI:
+10.1007/s10649-021-10130-4
+Abstract: http://www.nber.org/papers/w24537.pdf
+Full text: http://www.nber.org/papers/w24537.pdf
+
+228. Sheng, Yue, "The Relationship Between Parental Involvement and High
+School Students' Academic Achievement: Parent Gender as A Moderator."
+Thesis, Ohio State University, 2021.
+Abstract: http://rave.ohiolink.edu/etdc/view?acc_num=osu1619064085041391
+
+229. Shi, Qi, "Immigrant Versus Nonimmigrant 9th Graders' Use of School
+Counseling Services." Dissertation, Loyola University Maryland, 2018.
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1191016.pdf
+
+230. Shi, Qi; Goings, Ramon, "What do African American ninth graders
+discuss during individual school counseling sessions? A national study."
+Professional School Counseling. 2017, 21, (1),. DOI:
+10.1177/2156759X18778803
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1191016.pdf
+
+231. Shi, Ying, "The puzzle of missing female engineers: Academic
+preparation, ability beliefs, and preferences." Economics of Education
+Review. Jun 2018, 64, 129 - 143. DOI: 10.1016/j.econedurev.2018.04.005
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1191016.pdf
+
+232. Shifrer, Dara, "The Gender Gap in Postsecondary Enrollment Intentions:
+The Mediating Role of Student Attitudes and Behaviors." Dissertation,
+Portland State University, 2018.
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1191016.pdf
+
+233. Shifrer, Dara; Appleton, C.J., "Delineating differences in how US high
+schools are racialized." Youth and Society. In Press 2022,. DOI:
+10.1177/0044118X221138878
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1191016.pdf
+
+234. Shifrer, Dara; Phillippo, Kate; Tilbrook, Ned; Morton, Karisma, "The
+relationship between ninth graders' perceptions of teacher equity and their
+math identity: Differences by student race and school racial composition."
+Sociology of Education. In Press 2023,. DOI: 10.1177/00380407221149016
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1191016.pdf
+
+235. Smiley, CalvinJohn; Browne, Anthony; Battle, Juan, "Latinx parents,
+Latinx students, and in-school suspension: A quantitative study of school
+discipline." Journal of Latinos and Education. In Press 2022,. DOI:
+10.1080/15348431.2022.2026223
+Full text PDF: https://files.eric.ed.gov/fulltext/EJ1191016.pdf
+
+236. Staff, Jeremy; Ramirez, Nayan; Cundiff, Kelsey, "The vanishing teenage
+worker in the United States." In Schoon, Ingrid; Bynner, John, Young
+People's Development and the Great Recession: Uncertain Transitions and
+Precarious Futures. 154 - 176, Cambridge, MA: Cambridge University
+Press,2017. DOI: 10.1017/9781316779507.008
+Abstract: https://pennstate.pure.elsevier.com/en/publications/the-vanishing-teenage-worker-in-the-united-states
+
+237. Staff, Jeremy; Yetter, Alyssa M.; Cundiff, Kelsey; Ramirez, Nayan;
+Vuolo, Mike; Mortimer, Jeylan T., "Is adolescent employment still a risk
+factor for high school dropout?." Journal of Research on Adolescence. 2020,
+30, (2), 406 - 422. DOI: 10.1111/jora.12533
+Abstract: https://pennstate.pure.elsevier.com/en/publications/the-vanishing-teenage-worker-in-the-united-states
+
+238. Stanic, Donna, "How Important are Accommodations? Examining the
+Retention of Students with Specific Learning Disabilities in Higher
+Education." Dissertation, Seton Hall University, 2022.
+Full text: https://scholarship.shu.edu/dissertations/2963
+
+239. Starr, C.R.; Gao, Y.; Rubach, C.; Lee, G.; Safavian, N.; Dicke, A-L.;
+Eccles, J.S.; Simpkins, S.D., "'Who's better at math, boys or girls?':
+Changes in adolescents' math gender stereotypes and their motivational
+beliefs from early to late adolescence." Education Sciences. 2023, 13,
+(9),. DOI: 10.3390/educsci13090866
+Full text: https://scholarship.shu.edu/dissertations/2963
+
+240. Starr, Christine R.; Ramos Carranza, Perla; Simpkins, Sandra D.,
+"Stability and changes in high school students' STEM career expectations:
+Variability based on STEM support and parent education." Journal of
+Adolescence. 2022, 94, (6), 906 - 919. DOI: 10.1002/jad.12067
+Full text: https://scholarship.shu.edu/dissertations/2963
+
+241. Starr, Christine R.; Simpkins, Sandra D., "High school students' math
+and science gender stereotypes: Relations with their STEM outcomes and
+socializers' stereotypes." Social Psychology of Education. 2021, 24, 273 -
+298. DOI: 10.1007/s11218-021-09611-4
+Full text: https://scholarship.shu.edu/dissertations/2963
+
+242. Sublett, Cameron; Chang, Yi-Chun, "Logging in to press on: An
+examination of high school dropout and completion among students with
+Disabilities in online courses." Journal of Special Education. 2019, 34,
+(2), 106 - 119. DOI: 10.1177/0162643418795841
+Full text: https://scholarship.shu.edu/dissertations/2963
+
+243. Sublett, Cameron; Griffith, David, "How Aligned Is Career and
+Technical Education to Local Labor Markets?." Washington, DC: Thomas B.
+Fordham Institute, Apr 2019.
+Abstract: https://eric.ed.gov/?id=ED598867
+Full text PDF: https://files.eric.ed.gov/fulltext/ED598867.pdf
+The recent reauthorization of the Carl D. Perkins Career and Technical
+Education Act--the principal federal education program supporting career
+and technical education (CTE)--expressly aims to "align workforce skills
+with labor market needs." "How Aligned is Career and Technical Education to
+Local Labor Markets?", co-authored by Pepperdine University associate
+professor Cameron Sublett and Fordham Institute senior research and policy
+associate David Griffith, examines whether students in high school CTE
+programs are more likely to take courses in high-demand and/or high-wage
+industries, both nationally and locally. By linking CTE course-taking data
+from the High School Longitudinal Survey to employment data from the Bureau
+of Labor Statistics, it seeks to answer three central research questions:
+(1) To what extent do "national" CTE course-taking patterns at the high
+school level reflect the current distribution of jobs across fields and
+industries? (2) To what extent is CTE course-taking in high school linked
+to local employment and industry wages? (3) How do patterns of CTE course-
+taking differ by student race and gender? Overall, the study finds that
+many fields that support a significant number of U.S. jobs see little CTE
+course-taking in high school, suggesting the potential for greater
+alignment in these areas. Students are also more likely to take courses in
+fields that support more local jobs, but less likely to do so when those
+jobs are high-paying, suggesting that today's CTE is connecting kids with
+jobs that are plentiful but low-paying by industry standards. Finally,
+although national CTE course-taking patterns differ significantly by race
+and gender, all student groups exhibit similar responses to local labor
+market demand. Because numerous studies suggest that Americans have become
+less mobile in recent decades, it's more imperative than ever that the
+local business, postsecondary, and K-12 education sectors join hands to
+strengthen the connection between high school CTE programs and the local
+job market. Only then will labor market "alignment" become more than a
+buzzword. [Foreword and Executive Summary by Amber M. Northern and Michael
+J. Petrilli]
+
+244. Suter, Larry E., "Visiting science museums during middle and high
+school: A longitudinal analysis of student performance in science." Science
+Education. Sep 2014, 98, (5), 815 - 839. DOI: 10.1002/sce.21116
+Abstract: https://eric.ed.gov/?id=ED598867
+Full text PDF: https://files.eric.ed.gov/fulltext/ED598867.pdf
+The recent reauthorization of the Carl D. Perkins Career and Technical
+Education Act--the principal federal education program supporting career
+and technical education (CTE)--expressly aims to "align workforce skills
+with labor market needs." "How Aligned is Career and Technical Education to
+Local Labor Markets?", co-authored by Pepperdine University associate
+professor Cameron Sublett and Fordham Institute senior research and policy
+associate David Griffith, examines whether students in high school CTE
+programs are more likely to take courses in high-demand and/or high-wage
+industries, both nationally and locally. By linking CTE course-taking data
+from the High School Longitudinal Survey to employment data from the Bureau
+of Labor Statistics, it seeks to answer three central research questions:
+(1) To what extent do "national" CTE course-taking patterns at the high
+school level reflect the current distribution of jobs across fields and
+industries? (2) To what extent is CTE course-taking in high school linked
+to local employment and industry wages? (3) How do patterns of CTE course-
+taking differ by student race and gender? Overall, the study finds that
+many fields that support a significant number of U.S. jobs see little CTE
+course-taking in high school, suggesting the potential for greater
+alignment in these areas. Students are also more likely to take courses in
+fields that support more local jobs, but less likely to do so when those
+jobs are high-paying, suggesting that today's CTE is connecting kids with
+jobs that are plentiful but low-paying by industry standards. Finally,
+although national CTE course-taking patterns differ significantly by race
+and gender, all student groups exhibit similar responses to local labor
+market demand. Because numerous studies suggest that Americans have become
+less mobile in recent decades, it's more imperative than ever that the
+local business, postsecondary, and K-12 education sectors join hands to
+strengthen the connection between high school CTE programs and the local
+job market. Only then will labor market "alignment" become more than a
+buzzword. [Foreword and Executive Summary by Amber M. Northern and Michael
+J. Petrilli]
+
+245. Tak, Sangdong; Catsambis, Sophia, "'Video games for boys and chatting
+for girls?': Gender, screen time activities and academic achievement in
+high school." Education and Information Technologies. In Press 2023,. DOI:
+10.1007/s10639-023-11638-3
+Abstract: https://eric.ed.gov/?id=ED598867
+Full text PDF: https://files.eric.ed.gov/fulltext/ED598867.pdf
+The recent reauthorization of the Carl D. Perkins Career and Technical
+Education Act--the principal federal education program supporting career
+and technical education (CTE)--expressly aims to "align workforce skills
+with labor market needs." "How Aligned is Career and Technical Education to
+Local Labor Markets?", co-authored by Pepperdine University associate
+professor Cameron Sublett and Fordham Institute senior research and policy
+associate David Griffith, examines whether students in high school CTE
+programs are more likely to take courses in high-demand and/or high-wage
+industries, both nationally and locally. By linking CTE course-taking data
+from the High School Longitudinal Survey to employment data from the Bureau
+of Labor Statistics, it seeks to answer three central research questions:
+(1) To what extent do "national" CTE course-taking patterns at the high
+school level reflect the current distribution of jobs across fields and
+industries? (2) To what extent is CTE course-taking in high school linked
+to local employment and industry wages? (3) How do patterns of CTE course-
+taking differ by student race and gender? Overall, the study finds that
+many fields that support a significant number of U.S. jobs see little CTE
+course-taking in high school, suggesting the potential for greater
+alignment in these areas. Students are also more likely to take courses in
+fields that support more local jobs, but less likely to do so when those
+jobs are high-paying, suggesting that today's CTE is connecting kids with
+jobs that are plentiful but low-paying by industry standards. Finally,
+although national CTE course-taking patterns differ significantly by race
+and gender, all student groups exhibit similar responses to local labor
+market demand. Because numerous studies suggest that Americans have become
+less mobile in recent decades, it's more imperative than ever that the
+local business, postsecondary, and K-12 education sectors join hands to
+strengthen the connection between high school CTE programs and the local
+job market. Only then will labor market "alignment" become more than a
+buzzword. [Foreword and Executive Summary by Amber M. Northern and Michael
+J. Petrilli]
+
+246. Tan, Dongyao; Maeda, Yukiko, "Perceptions of science teachers' growth-
+mindset practices and U.S. high school students' initial science identity
+and its development." International Journal of Science Education. 2021, 43,
+(13),. DOI: 10.1080/09500693.2021.1958021
+Abstract: https://eric.ed.gov/?id=ED598867
+Full text PDF: https://files.eric.ed.gov/fulltext/ED598867.pdf
+The recent reauthorization of the Carl D. Perkins Career and Technical
+Education Act--the principal federal education program supporting career
+and technical education (CTE)--expressly aims to "align workforce skills
+with labor market needs." "How Aligned is Career and Technical Education to
+Local Labor Markets?", co-authored by Pepperdine University associate
+professor Cameron Sublett and Fordham Institute senior research and policy
+associate David Griffith, examines whether students in high school CTE
+programs are more likely to take courses in high-demand and/or high-wage
+industries, both nationally and locally. By linking CTE course-taking data
+from the High School Longitudinal Survey to employment data from the Bureau
+of Labor Statistics, it seeks to answer three central research questions:
+(1) To what extent do "national" CTE course-taking patterns at the high
+school level reflect the current distribution of jobs across fields and
+industries? (2) To what extent is CTE course-taking in high school linked
+to local employment and industry wages? (3) How do patterns of CTE course-
+taking differ by student race and gender? Overall, the study finds that
+many fields that support a significant number of U.S. jobs see little CTE
+course-taking in high school, suggesting the potential for greater
+alignment in these areas. Students are also more likely to take courses in
+fields that support more local jobs, but less likely to do so when those
+jobs are high-paying, suggesting that today's CTE is connecting kids with
+jobs that are plentiful but low-paying by industry standards. Finally,
+although national CTE course-taking patterns differ significantly by race
+and gender, all student groups exhibit similar responses to local labor
+market demand. Because numerous studies suggest that Americans have become
+less mobile in recent decades, it's more imperative than ever that the
+local business, postsecondary, and K-12 education sectors join hands to
+strengthen the connection between high school CTE programs and the local
+job market. Only then will labor market "alignment" become more than a
+buzzword. [Foreword and Executive Summary by Amber M. Northern and Michael
+J. Petrilli]
+
+247. Tessler, Hannah, "Is rejection a more common experience for Asian
+Americans? How differences in college application strategy affect
+admissions results." Journal of Higher Education. In Press 2022,. DOI:
+10.1080/00221546.2022.2042158
+Abstract: https://eric.ed.gov/?id=ED598867
+Full text PDF: https://files.eric.ed.gov/fulltext/ED598867.pdf
+The recent reauthorization of the Carl D. Perkins Career and Technical
+Education Act--the principal federal education program supporting career
+and technical education (CTE)--expressly aims to "align workforce skills
+with labor market needs." "How Aligned is Career and Technical Education to
+Local Labor Markets?", co-authored by Pepperdine University associate
+professor Cameron Sublett and Fordham Institute senior research and policy
+associate David Griffith, examines whether students in high school CTE
+programs are more likely to take courses in high-demand and/or high-wage
+industries, both nationally and locally. By linking CTE course-taking data
+from the High School Longitudinal Survey to employment data from the Bureau
+of Labor Statistics, it seeks to answer three central research questions:
+(1) To what extent do "national" CTE course-taking patterns at the high
+school level reflect the current distribution of jobs across fields and
+industries? (2) To what extent is CTE course-taking in high school linked
+to local employment and industry wages? (3) How do patterns of CTE course-
+taking differ by student race and gender? Overall, the study finds that
+many fields that support a significant number of U.S. jobs see little CTE
+course-taking in high school, suggesting the potential for greater
+alignment in these areas. Students are also more likely to take courses in
+fields that support more local jobs, but less likely to do so when those
+jobs are high-paying, suggesting that today's CTE is connecting kids with
+jobs that are plentiful but low-paying by industry standards. Finally,
+although national CTE course-taking patterns differ significantly by race
+and gender, all student groups exhibit similar responses to local labor
+market demand. Because numerous studies suggest that Americans have become
+less mobile in recent decades, it's more imperative than ever that the
+local business, postsecondary, and K-12 education sectors join hands to
+strengthen the connection between high school CTE programs and the local
+job market. Only then will labor market "alignment" become more than a
+buzzword. [Foreword and Executive Summary by Amber M. Northern and Michael
+J. Petrilli]
+
+248. Thompson, Joy A., "High School Math Course Enrollment among High Math
+Ability Students: Gender, Race/Ethnicity, Motivation, and Context."
+Dissertation, University of Maryland, Baltimore County, 2020.
+Abstract: https://eric.ed.gov/?id=ED598867
+Full text PDF: https://files.eric.ed.gov/fulltext/ED598867.pdf
+The recent reauthorization of the Carl D. Perkins Career and Technical
+Education Act--the principal federal education program supporting career
+and technical education (CTE)--expressly aims to "align workforce skills
+with labor market needs." "How Aligned is Career and Technical Education to
+Local Labor Markets?", co-authored by Pepperdine University associate
+professor Cameron Sublett and Fordham Institute senior research and policy
+associate David Griffith, examines whether students in high school CTE
+programs are more likely to take courses in high-demand and/or high-wage
+industries, both nationally and locally. By linking CTE course-taking data
+from the High School Longitudinal Survey to employment data from the Bureau
+of Labor Statistics, it seeks to answer three central research questions:
+(1) To what extent do "national" CTE course-taking patterns at the high
+school level reflect the current distribution of jobs across fields and
+industries? (2) To what extent is CTE course-taking in high school linked
+to local employment and industry wages? (3) How do patterns of CTE course-
+taking differ by student race and gender? Overall, the study finds that
+many fields that support a significant number of U.S. jobs see little CTE
+course-taking in high school, suggesting the potential for greater
+alignment in these areas. Students are also more likely to take courses in
+fields that support more local jobs, but less likely to do so when those
+jobs are high-paying, suggesting that today's CTE is connecting kids with
+jobs that are plentiful but low-paying by industry standards. Finally,
+although national CTE course-taking patterns differ significantly by race
+and gender, all student groups exhibit similar responses to local labor
+market demand. Because numerous studies suggest that Americans have become
+less mobile in recent decades, it's more imperative than ever that the
+local business, postsecondary, and K-12 education sectors join hands to
+strengthen the connection between high school CTE programs and the local
+job market. Only then will labor market "alignment" become more than a
+buzzword. [Foreword and Executive Summary by Amber M. Northern and Michael
+J. Petrilli]
+
+249. Tilbrook, Ned; Shifrer, Dara, "Field-specific cultural capital and
+persistence in college majors." Social Science Research. 2022, 103,. DOI:
+10.1016/j.ssresearch.2021.102654
+Abstract: https://eric.ed.gov/?id=ED598867
+Full text PDF: https://files.eric.ed.gov/fulltext/ED598867.pdf
+The recent reauthorization of the Carl D. Perkins Career and Technical
+Education Act--the principal federal education program supporting career
+and technical education (CTE)--expressly aims to "align workforce skills
+with labor market needs." "How Aligned is Career and Technical Education to
+Local Labor Markets?", co-authored by Pepperdine University associate
+professor Cameron Sublett and Fordham Institute senior research and policy
+associate David Griffith, examines whether students in high school CTE
+programs are more likely to take courses in high-demand and/or high-wage
+industries, both nationally and locally. By linking CTE course-taking data
+from the High School Longitudinal Survey to employment data from the Bureau
+of Labor Statistics, it seeks to answer three central research questions:
+(1) To what extent do "national" CTE course-taking patterns at the high
+school level reflect the current distribution of jobs across fields and
+industries? (2) To what extent is CTE course-taking in high school linked
+to local employment and industry wages? (3) How do patterns of CTE course-
+taking differ by student race and gender? Overall, the study finds that
+many fields that support a significant number of U.S. jobs see little CTE
+course-taking in high school, suggesting the potential for greater
+alignment in these areas. Students are also more likely to take courses in
+fields that support more local jobs, but less likely to do so when those
+jobs are high-paying, suggesting that today's CTE is connecting kids with
+jobs that are plentiful but low-paying by industry standards. Finally,
+although national CTE course-taking patterns differ significantly by race
+and gender, all student groups exhibit similar responses to local labor
+market demand. Because numerous studies suggest that Americans have become
+less mobile in recent decades, it's more imperative than ever that the
+local business, postsecondary, and K-12 education sectors join hands to
+strengthen the connection between high school CTE programs and the local
+job market. Only then will labor market "alignment" become more than a
+buzzword. [Foreword and Executive Summary by Amber M. Northern and Michael
+J. Petrilli]
+
+250. Titus, Marvin, "Getting to know thy data." In Titus, Marvin, Higher
+Education Policy Analysis Using Quantitative Techniques: Data, Methods and
+Presentation. Quantitative Methods in the Humanities and Social Sciences.
+53 - 77, Cham, Switzerland: Springer,2021. DOI: 10.1007/978-3-030-60831-6_5
+Full text: https://link.springer.com/chapter/10.1007/978-3-030-60831-6_5#Abs1
+
+251. Titus, Marvin, "Using descriptive statistics and graphs." In Titus,
+Marvin, Higher Education Policy Analysis Using Quantitative Techniques:
+Data, Methods and Presentation. Quantitative Methods in the Humanities and
+Social Sciences. 79 - 102, Cham, Switzerland: Springer,2021. DOI:
+10.1007/978-3-030-60831-6_6
+Full text: https://link.springer.com/chapter/10.1007/978-3-030-60831-6_6#citeas
+
+252. Toldson, Ivory A., "Believing in Black students with disabilities." In
+No BS (Bad Stats): Black People Need People Who Believe in Black People
+Enough Not to Believe Every Bad Thing They Hear about Black People.
+Personal/Public Scholarship. 129 - 137, Leiden, Netherlands: Brill,2019.
+DOI: 10.1163/9789004397040_014
+Full text: https://link.springer.com/chapter/10.1007/978-3-030-60831-6_6#citeas
+
+253. Toldson, Ivory A., "Editor's Comment: How Black boys with disabilities
+end up in honors classes while others without disabilities end up in
+special education." Journal of Negro Education. 2011, 80, (4), 439 - 443.
+Full text PDF: https://www.jstor.org/stable/pdf/41341151.pdf?refreqid=excelsior%3A5f06fbbe692d0b872f964b00b944cc0e
+
+254. Toldson, Ivory A., "Editor's comment: When standardized tests miss the
+mark." Journal of Negro Education. 2012, 81, (3), 181 - 185. DOI:
+10.7709/jnegroeducation.81.3.0181
+Full text PDF: https://www.jstor.org/stable/pdf/41341151.pdf?refreqid=excelsior%3A5f06fbbe692d0b872f964b00b944cc0e
+
+255. Tyler, Marcus; Liu, Alex; Srinivasan, Ravi, "Behavioral phenotyping
+for predictive model equity and interpretability in STEM education." In
+McNamara, Danielle; Sosnovsky, Sergey; Luckin, Rose; Dimitrova, Vania,
+Artificial Intelligence in Education: Lecture Notes in Computer Science.
+Lecture Notes in Artificial Intelligence. 361 - 366, Cham, Switzerland:
+Springer,2021. DOI: 10.1007/978-3-030-78270-2_64
+Full text PDF: https://www.jstor.org/stable/pdf/41341151.pdf?refreqid=excelsior%3A5f06fbbe692d0b872f964b00b944cc0e
+
+256. Tyler, Marcus; Liu, Alex; Srinivasan, Ravi, "Behavioral phenotyping
+for predictive model equity and interpretability in STEM education."
+Presented at the 22nd International Conference of Artificial Intelligence
+in Education, Springer, Utrecht, The Netherlands, Jun 14-18.
+Abstract: https://link.springer.com/chapter/10.1007/978-3-030-78270-2_64
+
+257. Ulmer, Elizabeth, "Girls' Decision to Study STEM as Influenced by
+Maternal Views on Math Ability Based on Gender." Thesis, Georgetown
+University, 2018.
+Abstract: https://link.springer.com/chapter/10.1007/978-3-030-78270-2_64
+
+258. Urick, Angela, "Secondary data analysis in the field of educational
+leadership and policy studies." In Loochmiller, Chad R., Complementary
+Research Methods for Educational Leadership and Policy Studies. 143 - 171,
+Cham, Switzerland: Springer International Publishing,2018. DOI:
+10.1007/978-3-319-93539-3_8
+Full text: https://link.springer.com/chapter/10.1007/978-3-319-93539-3_8#citeas
+
+259. Vannest, Rebecca J.; Grey, Lorise D.; Vannest, Jason L.; Smith, Julia
+B., "Systemic racism and implicit bias influencing US school counseling."
+International Journal for the Advancement of Counselling. In Press 2023,.
+DOI: 10.1007/s10447-023-09527-y
+Full text: https://link.springer.com/chapter/10.1007/978-3-319-93539-3_8#citeas
+
+260. Vaval, Luronne; Bowers, Alex J.; Snodgrass Rangel, Virginia,
+"Identifying a typology of high schools based on their orientation toward
+STEM: A latent class analysis of HSLS:09." Science Education. Sep 2019,
+103, (3), 1151 - 1175.
+Full text: https://link.springer.com/chapter/10.1007/978-3-319-93539-3_8#citeas
+
+261. Velez, Erin D., "How Can High School Counseling Shape Students'
+Postsecondary Attendance?." Exploring the Relationship between the High
+School Counseling Context and Students' Subsequent Postsecondary
+Enrollment. Arlington, VA: National Association for College Admission
+Counseling (NACAC), 2016.
+Full text PDF: https://www.nacacnet.org/globalassets/documents/publications/research/hsls-phase-iii.pdf
+
+262. Warner, Greta, "Ethnicities of English Learners: Implications for
+Postsecondary Readiness as Measured by AP/IB or Dual Credit Courses, or
+Career and Technology Courses Using HSLS:09 and Social Cognitive Career
+Theory." dissertation, University of Texas at San Antonio, 2018.
+Full text PDF: https://search.proquest.com/docview/2158349948?pq-origsite=gscholar
+
+263. Weston, R.E.; Zeng, H.; Battle, J., "Physical activity and GPA:
+Results from a national sample of Black students." Journal of Human
+Behavior in the Social Environment. 2020, 30, (4), 383 - 398. DOI:
+10.1080/10911359.2019.1687387
+Full text PDF: https://search.proquest.com/docview/2158349948?pq-origsite=gscholar
+
+264. Wilkinson, Lindsey; Shifrer, Dara; Pearson, Jennifer, "Educational
+outcomes of gender-diverse youth: A national population-based study."
+Gender and Society. 2021, 35, (5), 806 - 837. DOI:
+10.1177/08912432211038689
+Full text PDF: https://search.proquest.com/docview/2158349948?pq-origsite=gscholar
+
+265. Wu, J.; Uttal, D., "Beyond the leaky pipeline: Developmental pathways
+that lead college students to join or return to STEM majors." Journal of
+Research in STEM Education. 2020, 6, (2), 64 - 90.
+Full text PDF: https://search.proquest.com/docview/2158349948?pq-origsite=gscholar
+
+266. Xing, Xue; Garza, Tiberio; Huerta, Margarita, "Factors influencing
+high school students' career and technical education enrollment patterns."
+Career and Technical Education Research. 2020, 44, (3), 53 - 70. DOI:
+10.5328/cter44.3.53
+Full text PDF: https://search.proquest.com/docview/2158349948?pq-origsite=gscholar
+
+267. Xing, Xue; Gordon, Howard R.D., "Mediating effects of school
+engagement between high school on-time completion and career and technical
+education." Vocations and Learning. 2021, 14, (1), 1 - 21. DOI:
+10.1007/s12186-020-09252-2
+Full text PDF: https://search.proquest.com/docview/2158349948?pq-origsite=gscholar
+
+268. Yee, D.; Ogut, B.; Bohrnstedt, G.; Broer, M.; Circi, R., "Examining
+the Relationship Between STEM Coursetaking in High School and Grade 12 NAEP
+Mathematics Performance." AIR-NAEP Working Paper No. 2021-25. Washington,
+DC: American Institutes for Research, Dec 2021.
+Full text PDF: https://www.air.org/sites/default/files/2021-12/Examining-Relationship-STEM-Coursetaking-NAEP-Performance-December-2021.pdf
+
+269. Yingling, Stephanie A., "A Causal-Comparative Quasi-Experimental
+Study: Self-Efficacy and Underrepresented Minorities (URMs) Success in High
+School STEM Advanced Academic Placement (AAP) Courses." dissertation,
+Northcentral University, 2018.
+Full text PDF: https://search.proquest.com/docview/2153762984?pq-origsite=gscholar
+
+270. Young, Jamaal; Cunningham, Jahneille; Ortiz, Nickolaus; Frank, Toya;
+Hamilton, Christina; Mitchell, Tina, "Mathematics dispositions and the
+mathematics learning Outcomes of Black students: How are they related?."
+Investigations in Mathematics Learning. 2021, 13, (2), 77 - 90. DOI:
+10.1080/19477503.2020.1845537
+Full text PDF: https://search.proquest.com/docview/2153762984?pq-origsite=gscholar
+
+271. Young, Jamaal; Young, Jemimah, "The structural relationship between
+out-of-school time enrichment and Black student participation in advanced
+science." Journal for the Education of the Gifted. 2017, 41, (1), 43 - 59.
+DOI: 10.1177/0162353217745381
+Full text PDF: https://search.proquest.com/docview/2153762984?pq-origsite=gscholar
+
+272. Young, Jamaal; Young, Jemimah Lea, "We can achieve if we receive:
+Examining the effects of out-of-school time activities on black student
+achievement in mathematics." Equity and Excellence in Education. 2018, 51,
+(2), 182 - 198. DOI: 10.1080/10665684.2018.1506952
+Full text PDF: https://search.proquest.com/docview/2153762984?pq-origsite=gscholar
+
+273. Young, Jamaal; Young, Jemimah; Witherspoon, Taajah, "Informing
+informal STEM learning: Implications for mathematics identity in African
+American students." Journal of Mathematics Education. 2019, 12, (1), 39 -
+56. DOI: 10.26711/007577152790037
+Full text PDF: https://search.proquest.com/docview/2153762984?pq-origsite=gscholar
+
+274. Young, Jemimah L., "Access, achievement, and academic resilience: The
+relationship between AVID and Black student participation in advanced
+placement courses." Journal of Multicultural Affairs. 2016, 1, (2),.
+Full text: https://scholarworks.sfasu.edu/jma/vol1/iss2/4
+
+275. Young, Jemimah L.; Ero-Tolliver, Isi; Young, Jamaal R.; Ford, Donna
+Y., "Maximizing opportunities to enroll in advanced high school science
+courses: Examining the scientific dispositions of black girls." Journal of
+Urban Learning, Teaching, and Research. 2017, 13, 174 - 183.
+Abstract: https://eric.ed.gov/?id=EJ1149860
+
+276. Young, Jemimah; Cunningham, Jahneille A., "Repositioning Black girls
+in mathematics disposition research: New perspectives from QuantCrit."
+Investigations in Mathematics Learning. 2021, 13, (1), 29 - 42. DOI:
+10.1080/19477503.2020.1827664
+Abstract: https://eric.ed.gov/?id=EJ1149860
+
+277. Yu, Rongrong; Singh, Kusum, "Teacher support, instructional practices,
+student motivation, and mathematics achievement in high school." Journal of
+Educational Research. 2018, 111, (1), 81 - 94. DOI:
+10.1080/00220671.2016.1204260
+Abstract: https://eric.ed.gov/?id=EJ1149860
+
+278. Zambrana, Ruth; Amaro, Gabriel; Butler, Courtney; DuPont-Reyes,
+Melissa; Parra-Medina, Deborah, "Analysis of Latina/o sociodemographic and
+health data sets in the United States from 1960 to 2019: Findings suggest
+improvements to future data collection efforts." Health Education and
+Behavior. 2021, 48, (3), 320 - 331. DOI: 10.1177/10901981211011047
+Abstract: https://eric.ed.gov/?id=EJ1149860
+
+279. Zeng, H.Z.; Weston, R.E.; Battle, J., "Relationships between sports,
+physical activity participation, and phys-ed GPA: Results and analyses from
+a national sample of Asian American students." Journal of Physical
+Education and Sport. 2021, 21, (3), 1469 - 1478. DOI:
+10.7752/jpes.2021.03187
+Full text PDF: https://efsupit.ro/images/stories/mai2021/Art%20187.pdf
+
+280. Zhang, Anlan; Musu-Gillette, Lauren; Oudekerk, Barbara A., "Indicators
+of School Crime and Safety: 2015." NCJ 249758, Washington, DC: National
+Center for Education Statistics and the Bureau of Justice Statistics, May
+2016.
+Abstract: https://www.ncjrs.gov/app/publications/abstract.aspx?id=271904
+Full text PDF: https://www.bjs.gov/content/pub/pdf/iscs15.pdf
+Data cover such topics as the prevalence of victimization, teacher injury,
+bullying and cyber-bullying, school conditions, fights, weapons, the
+availability of drugs and student use, student perceptions of personal
+safety at school, and criminal incidents at post-secondary institutions.
+Indicators of crime and safety are compared across various population
+subgroups and over time. When available, data on crimes that occur away
+from school grounds are presented for comparison. Preliminary data indicate
+that there were 53 school-associated deaths from July 1, 2012 through June
+30, 2013. In 2014, among students ages 12-18, there were approximately
+850,100 non-fatal victimizations and 486,400 violent victimizations. During
+the 2013-14 school year, there were 1.3 million reported discipline
+incidents in the United States for reasons related to alcohol, drugs,
+violence, or weapons possession. The disciplinary responses included being
+removed from school for at least an entire school day. Of the 781 hate
+crimes reported on college campuses in 2013, the most common type of hate
+crime reported by institutions was destruction, damage, and vandalism,
+followed by intimidation and simple assault. The various data sources used
+in the report are listed. Approximately 60 tables and 70 figures
+
+281. Zhang, Jizhi; Bohrnstedt, George; Park, Bitnara Jasmine; Ikoma,
+Sakiko; Ogut, Burhan; Broer, Markus, "Educational Progress-High School
+Longitudinal Study of 2019 Overlap Sample." AIR-NAEP Working Paper 2021-03.
+Arlington, VA: American Institute for Research (AIR), Jul 2021.
+Full text PDF: https://www.air.org/sites/default/files/2021-08/Mathematics-Motivation-and-its-Relationship-with-Performance-NAEP-working-paper-July-2021.pdf
+
+282. alhoun, Mona, "Parental Involvement as a Moderator for Students with
+Learning Disabilities Aspiring to Attend College." Dissertation, Morgan
+State University, 2021.
+Full text PDF: https://www.air.org/sites/default/files/2021-08/Mathematics-Motivation-and-its-Relationship-with-Performance-NAEP-working-paper-July-2021.pdf
