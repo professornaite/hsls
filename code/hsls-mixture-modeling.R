@@ -9,6 +9,5 @@ View(data)
 
 data %>% select(
   x1race,
-  x1sex,
-  
+  x1sex
   )
