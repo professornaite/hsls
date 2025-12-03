@@ -1,0 +1,213 @@
+---
+title: "Title Goes Here"
+author: 
+  - "Nathan Alexander, PhD"
+  - "Department of Curriculum and Instruction"
+  - "Howard University"
+output:
+  html_document:
+    theme: flatly
+  pdf_document: default
+editor_options:
+  markdown:
+    wrap: sentence
+---
+
+```{r, include=F, warning = FALSE, message = FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+#install.packages("devtools")
+#install.packages("flexmix")
+#install.packages("lcmm")
+#install.packages("MplusAutomation")
+library(devtools)
+library(tidyverse)
+library(dplyr)
+library(ggplot2)
+library(lcmm) # For mixture models
+library(poLCA) # For latent class analysis
+library(flexmix) # For finite mixture regression
+library(kableExtra) # For nice tables
+library(MplusAutomation)
+library(here) #helps with filepaths
+library(gt) # creates tables
+library(DiagrammeR) # create path diagrams
+library(data.table) # use for `melt()` function
+library(tidyverse)
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+library(readr)
+library(janitor)
+#install.packages("poLCA")
+library(poLCA)
+here::i_am("disability.Rmd")
+```
+
+## Introduction
+
+The conversations about disability in mathematics teaching and learning are expanding. As the expansions continue, new questions about the research literature and large-scale reports of the discourses on disability will be necessary. The studies that fill these gaps will need to attend to a diverse body of literature that take into consideration both the social and methodological aspects of the research. From the social perspective, understanding the considerations regarding framing disability: ability, dis/ability, and other frames of references. From a methodological perspective, this body of work will need to attend to heterogeneity and diversity in considerations of disability. This article considers these intersections and takes a 2x3x2 episodal approach to provide a synthesis of the research literature in disability and mathematics education, with a particular emphasis on race and proxies for disability used in research studies, such as Individual Education Plans (IEPs), race, socioeconomic indicators, and language (e.g., monolingual, emergent bilingual, multilingual).
+
+### Research questions
+
+1. What is the nature of the research literature on disability and race in mathematics teaching and learning?
+
+2. To what extent do reports about mathematics teachers differ by race and disability status proxies among high school students?
+
+3. What latent classes of mathematics-identity attitudes, experiences, and teacher perceptions can be identified among high school students, and do the profiles of these classes differ by IEP status, race, or their intersection?
+
+## Data and Methods
+
+```{r, include=F, warning=F, message=F}
+data <- read.csv("../data/w1w2.csv")
+dim(data)
+```
+
+```{r, include=F, warning=F, message=F}
+data %>% 
+  as_tibble() %>% 
+  dplyr::select(
+    stu_id,
+    x1iepflag, # iep flag
+    x1race,
+    x2race,
+    x1sex,
+    x2sex,
+    x1black,
+    x2black,
+    s1mperson1,
+    s2mperson1,
+    s1mperson2,
+    s2mperson2,
+    s1menjoying,
+    s2menjoying,
+    s1mwaste,
+    s2mwaste,
+    s1mboring,
+    s2mboring,
+    s1muselife,
+    s2muselife,
+    s1mskills,
+    s2mskills,
+    s1mtchtreat,
+    s2mtchtreat,
+    s1mtchintrst,
+    s2mtchintrst,
+    s1mtcheasy,
+    s2mtcheasy,
+    w2w1stu # weight for variables for wave 1 and wave 2
+  ) -> df
+```
+
+```{r, include=F, warning=F, message=F}
+# missing data
+neg_codes <- c(-9, -8, -7, -1)
+## replace missing values with NA
+df[] <- lapply(df, function(x) ifelse(x %in% neg_codes, NA, x))
+colSums(is.na(df))
+## omit missing values
+df1 <- na.omit(df)
+colSums(is.na(df1))
+```
+
+```{r, include=F, warning=F, message=F}
+# exclude from factor conversion
+exclude <- c("stu_id", "w2w1stu")
+# columns to convert
+cols_to_factor <- setdiff(names(df1), exclude)
+df1[cols_to_factor] <- lapply(df1[cols_to_factor], as.factor)
+str(df1)
+```
+
+## Research plan and hypotheses
+
+To answer the first research question, we report on the systematic processes undertaken in a scoping review of the peer-reviewed research literature on disability and mathematics teaching and learning. In the Web of Science (WoS) database, studies meeting the review criteria that were published in education journals between 2015 and 2025 were analyzed.
+
+To answer the second and third research questions, we analyze student-level data from the High School Longitudinal Study of 2009 (HSLS:09) where group differences are examined by student disability status (as measured by an IEP) and latent measures of mathematics identity compared with students beliefs about their mathematics teachers. 
+
+### Measures
+
+#### Math Identity Items
+
+There are a total of seven items used for the mathematics identity scale. These items include the two original items included in the measurement of mathematics identity in the HSLS:09 data, and an additional five items that relate generally to students' attitudes and beliefs about mathematics. Collectively, these are used in the mixture modeling analysis to develop studnet profiles. 
+
+```{r, echo=FALSE, eval=TRUE}
+library(gt)
+library(tibble)
+
+tribble(
+  ~Name,              ~Description,                                         ~Values,
+  "s1mperson1",       "Student sees themselves as a math person",           "1 = Strongly Disagree, 4 = Strongly Agree",
+  "s1mperson2",       "Others see student as a math person",                "1 = Strongly Disagree, 4 = Strongly Agree",
+  "s1menjoying",      "Enjoys doing math",                                  "1 = Strongly Disagree, 4 = Strongly Agree",
+  "s1mwaste",         "Math is a waste of time",                            "1 = Strongly Disagree, 4 = Strongly Agree",
+  "s1mboring",        "Finds math boring",                                  "1 = Strongly Disagree, 4 = Strongly Agree",
+  "s1muselife",       "Math is useful in life",                             "1 = Strongly Disagree, 4 = Strongly Agree",
+  "s1mskills",        "Feels confident in math skills",                     "1 = Strongly Disagree, 4 = Strongly Agree"
+) %>%
+  gt() %>%
+  tab_header(title = "Latent Class Analysis (LCA) Math Identity Items") %>%
+  tab_options(table.width = pct(90)) %>%
+  tab_footnote(
+    footnote = "High School Longitudinal Study",
+    location = cells_title()
+  )
+```
+
+#### Teacher Perception Items
+
+A total of three items were used to assess students' perceptions of their mathematics teachers. These item relate to students' perspectives about teachers' fairness, if they find that the teacher makes math interesting, and if the teacher makes math easy to understand.
+
+```{r, echo=FALSE, eval=TRUE}
+
+library(gt)
+library(tibble)
+
+tribble(
+  ~Name,              ~Description,                                         ~Values,
+  "s1mtchtreat",      "Math teacher treats students fairly",                "1 = Strongly Disagree, 4 = Strongly Agree",
+  "s1mtchintrst",     "Math teacher makes math interesting",                "1 = Strongly Disagree, 4 = Strongly Agree",
+  "s1mtcheasy",       "Math teacher makes math easy to understand",         "1 = Strongly Disagree, 4 = Strongly Agree"
+) %>%
+  gt() %>%
+  tab_header(title = "Latent Class Analysis (LCA) Teacher Perception Items") %>%
+  tab_options(table.width = pct(90)) %>%
+  tab_footnote(
+    footnote = "High School Longitudinal Study",
+    location = cells_title()
+  )
+```
+
+## Models
+
+### Cluster analysis
+
+```{r}
+# All column names
+all_vars <- names(df1)
+
+# Student variables: s1m* but not s1mtch*
+identity_vars <- grep("^s1m(?!tch)", all_vars, perl = TRUE, value = TRUE)
+
+# Teacher variables: s1mtch*
+teacher_vars <- grep("^s1mtch", all_vars, value = TRUE)
+```
+
+### Latent class analysis
+
+
+```{r, include=T, warning=F, message=F}
+
+```
+
+
+
+```{r, include=T, warning=F, message=F}
+
+```
+
+
+
+
+```{r, include=T, warning=F, message=F}
+
+```
