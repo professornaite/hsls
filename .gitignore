@@ -1,3 +1,8 @@
+analysis/
+data/
+*.csv
+*.rds
+*.RData
 .Rproj.user
 .Rhistory
 .RData
